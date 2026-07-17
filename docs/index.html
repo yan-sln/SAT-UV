@@ -160,6 +160,7 @@
 <script>
 const CHEMIN_CSV = "./input/input.csv";
 const CLE_STOCKAGE = "sat-uv-selection-v1";
+const CLE_STOCKAGE_REMPLACEMENT = "sat-uv-selection-remplacement-v1";
 const BASE_URL_FICHE_UV = "https://assos.utc.fr/uvweb/web/uv/";
 function urlFicheUV(code) {
     return BASE_URL_FICHE_UV + encodeURIComponent(code);
@@ -372,6 +373,9 @@ function initialiser() {
     controleurPrincipal.renderTableau();
     controleurPrincipal.majInfo();
 
+    // Les UV de remplacement déjà présentes côté principal ne sont pas
+    // rechargées (une UV ne peut pas être dans les deux listes à la fois).
+    selectionRemplacement = chargerSelectionRemplacementSauvegardee().filter(c => !selection.includes(c));
     controleurRemplacement.rafraichir();
     controleurRemplacement.renderTableau();
     controleurRemplacement.majInfo();
@@ -380,7 +384,8 @@ function initialiser() {
 }
 
 // --- Persistance locale (localStorage) ---
-// Seule la sélection principale est persistée : les UV de remplacement sont des essais temporaires.
+// La sélection principale ET la sélection de remplacement sont toutes deux
+// persistées, chacune dans sa propre clé, pour survivre à une fermeture de page.
 
 function chargerSelectionSauvegardee() {
     try {
@@ -397,6 +402,26 @@ function chargerSelectionSauvegardee() {
 function sauvegarderSelection() {
     try {
         localStorage.setItem(CLE_STOCKAGE, JSON.stringify(selection));
+    } catch (err) {
+        // stockage indisponible (navigation privée, quota, etc.) : on ignore silencieusement
+    }
+}
+
+function chargerSelectionRemplacementSauvegardee() {
+    try {
+        const brut = localStorage.getItem(CLE_STOCKAGE_REMPLACEMENT);
+        if (!brut) return [];
+        const codes = JSON.parse(brut);
+        if (!Array.isArray(codes)) return [];
+        return codes.filter(c => Object.prototype.hasOwnProperty.call(enseignements, c));
+    } catch (err) {
+        return [];
+    }
+}
+
+function sauvegarderSelectionRemplacement() {
+    try {
+        localStorage.setItem(CLE_STOCKAGE_REMPLACEMENT, JSON.stringify(selectionRemplacement));
     } catch (err) {
         // stockage indisponible (navigation privée, quota, etc.) : on ignore silencieusement
     }
@@ -690,6 +715,7 @@ const controleurPrincipal = creerControleurSelection({
 // --- Instance "sélection de remplacement" ---
 
 function apresChangementSelectionRemplacement(recalculer = true) {
+    sauvegarderSelectionRemplacement();
     controleurRemplacement.rafraichir();
     controleurRemplacement.renderTableau();
     controleurRemplacement.majInfo();
