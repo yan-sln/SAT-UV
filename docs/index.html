@@ -154,8 +154,8 @@
 </div>
 <script src="model.js?v=3"></script>
 <script src="parser.js?v=4"></script>
-<script src="sat_model.js?v=3"></script>
-<script src="search.js?v=3"></script>
+<script src="sat_model.js?v=4"></script>
+<script src="search.js?v=4"></script>
 <script src="simulateur.js?v=5"></script>
 <script>
 const CHEMIN_CSV = "./input/input.csv";
@@ -904,7 +904,7 @@ function calculerEtAfficherRemplacement() {
         return;
     }
     const combinaison = [...validesPrincipal, ...selectionRemplacement];
-    const { satisfiable, message } = testeEnsemble(enseignements, combinaison);
+    const { satisfiable, message } = testeEnsemble(enseignements, combinaison, true);
     if (!satisfiable) {
         badge.textContent = "UNSAT";
         badge.className = "resultat-badge unsat";
