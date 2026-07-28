@@ -11,14 +11,15 @@ async function charger(cheminCsv) {
     return { enseignements, codesExclus };
 }
 
-function testeEnsemble(enseignements, codes) {
+function testeEnsemble(enseignements, codes, expliquer = false) {
     const message = conflitEntreCours(enseignements, codes);
     if (message) return { satisfiable: false, message };
     const { groupeVersVar } = construireVariables(enseignements, codes);
     const clauses = construireClauses(enseignements, codes, groupeVersVar);
     const nbVariables = Object.keys(groupeVersVar).length;
     const resultat = resoudre(nbVariables, clauses);
-    return { satisfiable: resultat !== null, message: null };
+    if (resultat !== null) return { satisfiable: true, message: null };
+    return { satisfiable: false, message: expliquer ? expliquerUnsat(enseignements, codes) : null };
 }
 
 function validerSelection(enseignements, codesExclus, selection) {

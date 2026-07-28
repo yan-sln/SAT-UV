@@ -4,12 +4,16 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Vérification compatibilités UVs</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg" />
 <link rel="stylesheet" href="style.css?v=14" />
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 </head>
 <body>
 <div class="conteneur">
-    <h1>SAT-UV</h1>
+    <div class="entete-titre">
+        <img src="logo.svg" alt="Logo SAT-UV" class="logo" width="40" height="43" />
+        <h1>SAT-UV</h1>
+    </div>
     <p class="sous-titre">Vérification de compatibilité des UVs (<a href="https://github.com/yan-sln/SAT-UV/blob/main/README.md" target="_blank" rel="noopener noreferrer">documentation</a>).</p>
     <p class="lien-catalogue">
         <a class="bouton-jaune" href="https://webapplis.utc.fr/uvs/index.xhtml" target="_blank" rel="noopener noreferrer">Catalogue officiel des UV de l'UTC ↗</a>
@@ -150,12 +154,13 @@
 </div>
 <script src="model.js?v=3"></script>
 <script src="parser.js?v=4"></script>
-<script src="sat_model.js?v=3"></script>
-<script src="search.js?v=3"></script>
+<script src="sat_model.js?v=4"></script>
+<script src="search.js?v=4"></script>
 <script src="simulateur.js?v=5"></script>
 <script>
 const CHEMIN_CSV = "./input/input.csv";
 const CLE_STOCKAGE = "sat-uv-selection-v1";
+const CLE_STOCKAGE_REMPLACEMENT = "sat-uv-selection-remplacement-v1";
 const BASE_URL_FICHE_UV = "https://assos.utc.fr/uvweb/web/uv/";
 function urlFicheUV(code) {
     return BASE_URL_FICHE_UV + encodeURIComponent(code);
@@ -368,6 +373,9 @@ function initialiser() {
     controleurPrincipal.renderTableau();
     controleurPrincipal.majInfo();
 
+    // Les UV de remplacement déjà présentes côté principal ne sont pas
+    // rechargées (une UV ne peut pas être dans les deux listes à la fois).
+    selectionRemplacement = chargerSelectionRemplacementSauvegardee().filter(c => !selection.includes(c));
     controleurRemplacement.rafraichir();
     controleurRemplacement.renderTableau();
     controleurRemplacement.majInfo();
@@ -376,7 +384,8 @@ function initialiser() {
 }
 
 // --- Persistance locale (localStorage) ---
-// Seule la sélection principale est persistée : les UV de remplacement sont des essais temporaires.
+// La sélection principale ET la sélection de remplacement sont toutes deux
+// persistées, chacune dans sa propre clé, pour survivre à une fermeture de page.
 
 function chargerSelectionSauvegardee() {
     try {
@@ -393,6 +402,26 @@ function chargerSelectionSauvegardee() {
 function sauvegarderSelection() {
     try {
         localStorage.setItem(CLE_STOCKAGE, JSON.stringify(selection));
+    } catch (err) {
+        // stockage indisponible (navigation privée, quota, etc.) : on ignore silencieusement
+    }
+}
+
+function chargerSelectionRemplacementSauvegardee() {
+    try {
+        const brut = localStorage.getItem(CLE_STOCKAGE_REMPLACEMENT);
+        if (!brut) return [];
+        const codes = JSON.parse(brut);
+        if (!Array.isArray(codes)) return [];
+        return codes.filter(c => Object.prototype.hasOwnProperty.call(enseignements, c));
+    } catch (err) {
+        return [];
+    }
+}
+
+function sauvegarderSelectionRemplacement() {
+    try {
+        localStorage.setItem(CLE_STOCKAGE_REMPLACEMENT, JSON.stringify(selectionRemplacement));
     } catch (err) {
         // stockage indisponible (navigation privée, quota, etc.) : on ignore silencieusement
     }
@@ -686,6 +715,7 @@ const controleurPrincipal = creerControleurSelection({
 // --- Instance "sélection de remplacement" ---
 
 function apresChangementSelectionRemplacement(recalculer = true) {
+    sauvegarderSelectionRemplacement();
     controleurRemplacement.rafraichir();
     controleurRemplacement.renderTableau();
     controleurRemplacement.majInfo();
@@ -874,7 +904,7 @@ function calculerEtAfficherRemplacement() {
         return;
     }
     const combinaison = [...validesPrincipal, ...selectionRemplacement];
-    const { satisfiable, message } = testeEnsemble(enseignements, combinaison);
+    const { satisfiable, message } = testeEnsemble(enseignements, combinaison, true);
     if (!satisfiable) {
         badge.textContent = "UNSAT";
         badge.className = "resultat-badge unsat";
