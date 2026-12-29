@@ -483,6 +483,11 @@ function correspondFiltreApprenti(code, apprentiFiltre) {
     return true;
 }
 
+const AUCUNE_BRANCHE = new Set();
+function branchesFiltreEffectives() {
+    return categorieFiltreValeur === "TSH" ? AUCUNE_BRANCHE : branchesSelectionnees;
+}
+
 // Filtre commun "branche(s)" + "diplomante" (partagé entre les deux blocs).
 // `branchesFiltre` est un Set de branches (clés minuscules) ; vide = toutes.
 function correspondFiltreBrancheDiplomante(code, branchesFiltre, diplomanteFiltre) {
@@ -534,7 +539,7 @@ function creerControleurSelection(config) {
             // les UV sans catégorie apparaissent dans les résultats de n'importe quel filtre CS/TM/TSH
             if (cat && cat !== categorieFiltreValeur) return false;
         }
-        if (!correspondFiltreBrancheDiplomante(code, branchesSelectionnees, diplomanteFiltreValeur)) return false;
+        if (!correspondFiltreBrancheDiplomante(code, branchesFiltreEffectives(), diplomanteFiltreValeur)) return false;
         if (!correspondFiltreApprenti(code, apprentiFiltreValeur)) return false;
         return true;
     }
@@ -558,7 +563,7 @@ function creerControleurSelection(config) {
             item.className = "suggestion-item"
                 + (i === suggestionIndex ? " active" : "")
                 + (grise ? " suggestion-incompatible" : "");
-            item.textContent = libelleOption(code, branchesSelectionnees);
+            item.textContent = libelleOption(code, branchesFiltreEffectives());
             if (grise) item.title = "Incompatible avec la sélection actuelle (ajout possible, mais passera l'ensemble en UNSAT)";
             item.addEventListener("mousedown", (e) => {
                 e.preventDefault(); // évite que le blur ne ferme la liste avant le clic
