@@ -1,1290 +1,1290 @@
-Code enseig.,Type UV,ECTS,Spécialité,Diplomante,Activité,Jour,Heure début,Heure fin,Semaine,Lib. créneau
-AC04,CS,5,"GI, IM",Oui,Cours,Mardi,16:30,18:30,,
-AC04,CS,5,"GI, IM",Oui,TD,Mercredi,08:00,10:00,,1
-AC04,CS,5,"GI, IM",Oui,TD,Jeudi,10:15,12:15,,2
-AC04,CS,5,"GI, IM",Oui,TP,Mercredi,10:15,12:15,A,1
-AC04,CS,5,"GI, IM",Oui,TP,Mercredi,10:15,12:15,B,1
-AC04,CS,5,"GI, IM",Oui,TP,Jeudi,08:00,10:00,A,2
-AC04,CS,5,"GI, IM",Oui,TP,Jeudi,08:00,10:00,B,2
-AI21,CS,5,GI,Oui,Cours,Mercredi,08:00,10:00,,
-AI21,CS,5,GI,Oui,TD,Vendredi,16:30,18:30,,1
-AI21,CS,5,GI,Oui,TD,Mardi,16:30,18:30,,2
-AI21,CS,5,GI,Oui,TP,Jeudi,14:15,16:15,,1
-AI21,CS,5,GI,Oui,TP,Vendredi,08:00,10:00,,2
-AI25,CS,5,GI,Oui,Cours,Lundi,16:30,18:30,,
-AI25,CS,5,GI,Oui,TD,Mercredi,14:15,16:15,,
-AI26,CS,4,GI,Oui,Cours,Mardi,10:15,12:15,,
-AI26,CS,4,GI,Oui,TD,Vendredi,16:30,18:30,,
-AI27,CS,4,GI,Oui,Cours,Mardi,08:00,10:00,,
-AI27,CS,4,GI,Oui,TD,Mercredi,16:30,18:30,,
-AI27,CS,4,GI,Oui,TP,Jeudi,16:30,18:30,B,
-AI27,CS,4,GI,Oui,TP,Jeudi,16:30,18:30,A,
-AI28,CS,5,GI,Oui,Cours,Lundi,16:30,19:00,,
-AI28,CS,5,GI,Oui,Cours,Jeudi,10:15,12:45,,
-AI40,CS,4,GI,Oui,Cours,Jeudi,10:15,12:15,,
-AI40,CS,4,GI,Oui,TD,Jeudi,16:30,18:30,,
-AM05,CS,5,IM,Oui,Cours,Lundi,08:00,10:00,,
-AM05,CS,5,IM,Oui,TD,Mardi,10:15,12:15,,1
-AM05,CS,5,IM,Oui,TD,Mercredi,10:15,12:15,,2
-AM05,CS,5,IM,Oui,TP,Lundi,16:30,19:30,B,1
-AM05,CS,5,IM,Oui,TP,Lundi,16:30,19:30,A,1
-AM05,CS,5,IM,Oui,TP,Jeudi,16:30,19:30,B,2
-AM05,CS,5,IM,Oui,TP,Jeudi,16:30,19:30,A,2
-AM07,CS,5,IM,Oui,Cours,Vendredi,08:00,10:00,,
-AM07,CS,5,IM,Oui,TD,Mercredi,14:30,16:00,,1
-AM07,CS,5,IM,Oui,TD,Mercredi,16:30,18:00,,2
-AM07,CS,5,IM,Oui,TP,Mardi,08:00,12:00,A,1
-AM07,CS,5,IM,Oui,TP,Mardi,08:00,12:00,B,1
-AM07,CS,5,IM,Oui,TP,Jeudi,14:30,18:30,B,2
-AM07,CS,5,IM,Oui,TP,Jeudi,14:30,18:30,A,2
-AM18,CS,4,IM,Oui,Cours,Mercredi,16:30,18:30,,
-AM18,CS,4,IM,Oui,TD,Jeudi,08:00,10:00,,1
-AM18,CS,4,IM,Oui,TD,Jeudi,10:15,12:15,,2
-AM18,CS,4,IM,Oui,TP,Mardi,14:30,18:30,A,1
-AM18,CS,4,IM,Oui,TP,Mardi,14:30,18:30,B,1
-AM18,CS,4,IM,Oui,TP,Jeudi,14:30,18:30,A,2
-AM18,CS,4,IM,Oui,TP,Jeudi,14:30,18:30,B,2
-AM25,CS,5,IM,Oui,Cours,Lundi,08:00,10:00,,
-AM25,CS,5,IM,Oui,TD,Mercredi,08:00,10:00,,
-AM40,CS,4,IM,Oui,Cours,Mardi,08:00,10:00,,
-AM40,CS,4,IM,Oui,TD,Mercredi,14:15,16:15,,
-AM40,CS,4,IM,Oui,TP,Mardi,14:15,16:15,,
-AM52,CS,5,IM,Oui,Cours,Mardi,14:15,16:15,,
-AM52,CS,5,IM,Oui,TD,Vendredi,14:15,16:15,,
-BA09,CS,6,GU,Oui,Cours,Vendredi,08:00,10:00,,
-BA09,CS,6,GU,Oui,TD,Vendredi,14:15,16:15,,1
-BA09,CS,6,GU,Oui,TD,Vendredi,16:30,18:30,,2
-BA09,CS,6,GU,Oui,TP,Jeudi,08:00,10:00,A,1
-BA09,CS,6,GU,Oui,TP,Jeudi,08:00,10:00,B,1
-BA09,CS,6,GU,Oui,TP,Jeudi,10:15,12:15,B,2
-BA09,CS,6,GU,Oui,TP,Jeudi,10:15,12:15,A,2
-BI01,CS,6,"GB, Master",Oui,Cours,Mardi,10:15,12:15,,
-BI01,CS,6,"GB, Master",Oui,TD,Mercredi,16:30,18:30,,1
-BI01,CS,6,"GB, Master",Oui,TD,Jeudi,14:15,16:15,,2
-BI01,CS,6,"GB, Master",Oui,TP,Mardi,14:15,16:15,,1
-BI01,CS,6,"GB, Master",Oui,TP,Mercredi,08:00,10:00,,2
-BI01,CS,6,"GB, Master",Oui,TP,Mercredi,14:15,16:15,,3
-BI01,CS,6,"GB, Master",Oui,TP,Jeudi,10:15,12:15,,4
-BL11,CS,6,"GB, GI",Oui,Cours,Lundi,08:00,10:00,,
-BL11,CS,6,"GB, GI",Oui,TD,Mercredi,14:15,16:15,,
-BL22,CS,6,"GB, HuTech",Oui,Cours,Mercredi,16:30,18:30,,
-BL22,CS,6,"GB, HuTech",Oui,TD,Lundi,16:30,18:30,,1
-BL22,CS,6,"GB, HuTech",Oui,TD,Mardi,10:15,12:15,,2
-BL22,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,A,1
-BL22,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,B,1
-BL22,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,A,2
-BL22,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,B,2
-BL30,CS,6,"GB, HuTech, Master",Oui,Cours,Jeudi,13:00,14:00,,
-BL30,CS,6,"GB, HuTech, Master",Oui,Cours,Lundi,10:15,12:15,,
-BL30,CS,6,"GB, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,1
-BL30,CS,6,"GB, HuTech, Master",Oui,TD,Mardi,08:00,10:00,B,2
-BL30,CS,6,"GB, HuTech, Master",Oui,TD,Mardi,08:00,10:00,A,2
-BL30,CS,6,"GB, HuTech, Master",Oui,TP,Jeudi,14:30,18:30,,1
-BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,A,2
-BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,B,2
-BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,A,3
-BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,B,3
-BL40,CS,6,"GB, HuTech",Oui,Cours,Mercredi,10:15,12:15,,
-BL40,CS,6,"GB, HuTech",Oui,TD,Lundi,08:00,10:00,,1
-BL40,CS,6,"GB, HuTech",Oui,TD,Lundi,10:15,12:15,,2
-BL40,CS,6,"GB, HuTech",Oui,TD,Mardi,08:00,10:00,,3
-BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,B,1
-BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,A,1
-BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,14:30,18:30,A,2
-BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,14:30,18:30,B,2
-BL40,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,B,3
-BL40,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,A,3
-BMQ1,CS,6,"GB, Master",Oui,Cours,Mercredi,10:15,12:15,,
-BMQ1,CS,6,"GB, Master",Oui,TD,Mercredi,14:15,16:15,,
-CM11,CS,6,"TC, HuTech",Oui,Cours,Mardi,10:15,12:15,,
-CM11,CS,6,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1
-CM11,CS,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2
-CM11,CS,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,3
-CM11,CS,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,4
-CM11,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:30,18:30,,1
-CM11,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,,2
-CM11,CS,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,,3
-CM11,CS,6,"TC, HuTech",Oui,TP,Vendredi,14:30,18:30,,4
-CM12,CS,6,"TC, HuTech",Oui,Cours,Lundi,10:15,12:15,,
-CM12,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-CM12,CS,6,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2
-CM13,CS,6,"TC, HuTech",Oui,Cours,Jeudi,10:15,12:15,,
-CM13,CS,6,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,
-CM13,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,B,
-CM13,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,A,
-CM15,CS,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",Cours,Jeudi,08:00,10:00,,
-CM15,CS,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,10:15,12:15,,1
-CM15,CS,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,14:15,16:15,,2
-CM40,CS,3,GP,Oui,Cours,Lundi,14:15,16:15,,
-CM40,CS,3,GP,Oui,TD,Lundi,16:30,18:30,,
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Vendredi,08:00,10:00,,
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Lundi,08:30,10:00,,1
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Lundi,16:30,18:00,,2
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,10:15,11:45,,3
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,14:30,18:30,A,1
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,14:30,18:30,B,1
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,08:00,12:00,,2
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,08:00,12:00,B,3
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,08:00,12:00,A,3
-EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,08:00,12:00,,4
-IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",Cours,Mardi,08:00,10:00,,
-IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",TD,Vendredi,14:15,16:15,,
-IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",TP,Jeudi,08:00,10:00,B,
-IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",TP,Jeudi,08:00,10:00,A,
-IDC7,CS,6,Master,Oui,Cours,Jeudi,13:00,14:00,,
-IDC7,CS,6,Master,Oui,Cours,Lundi,10:15,12:15,,
-IDC7,CS,6,Master,Oui,TD,Lundi,16:30,18:30,,
-IS00,CS,2,"TC, HuTech",Oui,Cours,Mercredi,16:30,18:30,,
-IS21,CS,5,"TC, HuTech, Master",Oui,Atelier,Mercredi,18:45,20:45,,
-MC01,CS,6,"IM, Master",Oui,Cours,Lundi,10:15,12:15,,
-MC01,CS,6,"IM, Master",Oui,TD,Lundi,14:15,16:15,,1
-MC01,CS,6,"IM, Master",Oui,TD,Mercredi,08:00,10:00,,2
-MC01,CS,6,"IM, Master",Oui,TP,Jeudi,14:30,18:30,B,1
-MC01,CS,6,"IM, Master",Oui,TP,Jeudi,14:30,18:30,A,1
-MC01,CS,6,"IM, Master",Oui,TP,Vendredi,14:30,18:30,A,2
-MC01,CS,6,"IM, Master",Oui,TP,Vendredi,14:30,18:30,B,2
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",Cours,Mercredi,10:15,12:15,,
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Lundi,08:00,10:00,,1
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Lundi,14:15,16:15,,2
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Lundi,16:30,18:30,,3
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Mardi,08:00,10:00,,4
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Mercredi,08:00,10:00,,5
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Jeudi,08:00,10:00,,6
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Jeudi,10:15,12:15,,7
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Jeudi,16:30,18:30,,8
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Lundi,10:15,13:15,B,1
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Lundi,10:15,13:15,A,1
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mardi,13:00,16:00,B,2
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mardi,13:00,16:00,A,2
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,13:00,16:00,A,3
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,13:00,16:00,B,3
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,16:30,19:30,A,4
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,16:30,19:30,B,4
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Jeudi,13:00,16:00,B,5
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Jeudi,13:00,16:00,A,5
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,11:00,B,6
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,11:00,A,6
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,13:00,16:00,A,7
-MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,13:00,16:00,B,7
-MQ02,CS,6,"IM, Master",Oui,Cours,Lundi,10:15,12:15,,
-MQ02,CS,6,"IM, Master",Oui,TD,Jeudi,14:15,15:45,,
-MQ02,CS,6,"IM, Master",Oui,TP,Mardi,16:30,18:30,A,
-MQ02,CS,6,"IM, Master",Oui,TP,Mardi,16:30,18:30,B,
-MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mercredi,16:30,18:30,,
-MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,10:15,12:15,,1
-MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,08:00,10:00,,2
-MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Lundi,14:30,18:30,,1
-MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,08:00,12:00,A,2
-MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,08:00,12:00,B,2
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,Cours,Mercredi,14:15,16:15,,
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,1
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,2
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,3
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mercredi,08:00,10:00,,4
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,5
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,08:00,12:00,,1
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,14:30,18:30,B,2
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,14:30,18:30,A,2
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Jeudi,14:30,18:30,A,3
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Jeudi,14:30,18:30,B,3
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,A,4
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,B,4
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,A,5
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,B,5
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,08:00,12:00,,6
-MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Jeudi,08:00,12:00,,7
-MQ18,CS,6,"IM, Master",Oui,Cours,Vendredi,10:15,12:15,,
-MQ18,CS,6,"IM, Master",Oui,TD,Lundi,08:30,10:00,,1
-MQ18,CS,6,"IM, Master",Oui,TD,Lundi,10:00,11:30,,1
-MQ18,CS,6,"IM, Master",Oui,TD,Lundi,13:00,14:30,,2
-MQ18,CS,6,"IM, Master",Oui,TD,Lundi,14:30,16:00,,2
-MQ18,CS,6,"IM, Master",Oui,TD,Mercredi,13:00,14:30,,3
-MQ18,CS,6,"IM, Master",Oui,TD,Mercredi,14:30,16:00,,3
-MQ18,CS,6,"IM, Master",Oui,TD,Jeudi,16:30,18:00,,4
-MQ18,CS,6,"IM, Master",Oui,TD,Jeudi,18:00,19:30,,4
-MQ18,CS,6,"IM, Master",Oui,TD,Vendredi,13:15,14:45,,5
-MQ18,CS,6,"IM, Master",Oui,TD,Vendredi,14:45,16:15,,5
-MQ20,CS,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,14:15,16:15,,
-MQ20,CS,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,16:30,18:30,,
-MQ22,CS,6,IM,Oui,Cours,Mardi,14:15,16:15,,
-MQ22,CS,6,IM,Oui,TD,Jeudi,08:00,10:00,,
-MT02,CS,8,"TC, HuTech",Oui,Cours,Lundi,16:30,18:00,,
-MT02,CS,8,"TC, HuTech",Oui,Cours,Jeudi,10:15,11:45,,
-MT02,CS,8,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1
-MT02,CS,8,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2
-MT02,CS,8,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,3
-MT02,CS,8,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,4
-MT02,CS,8,"TC, HuTech",Oui,TD,Lundi,13:00,14:00,,1
-MT02,CS,8,"TC, HuTech",Oui,TD,Mercredi,13:00,14:00,,2
-MT02,CS,8,"TC, HuTech",Oui,TD,Jeudi,13:00,14:00,,3
-MT02,CS,8,"TC, HuTech",Oui,TD,Vendredi,13:00,14:00,,4
-MT03,CS,5,"TC, HuTech",Oui,Cours,Lundi,10:15,11:45,,
-MT03,CS,5,"TC, HuTech",Oui,TD,Mercredi,16:30,18:00,,1
-MT03,CS,5,"TC, HuTech",Oui,TD,Vendredi,14:15,15:45,,2
-MT10,CS,6,"GI, TC","GI: Oui, TC: Non",Cours,Mercredi,08:00,10:00,,
-MT10,CS,6,"GI, TC","GI: Oui, TC: Non",TD,Jeudi,14:15,16:15,,
-MT10,CS,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,16:30,18:30,A,
-MT10,CS,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,16:30,18:30,B,
-MT11,CS,6,"GB, GP, GI, GU, IM, HuTech",Oui,TD,Mardi,10:15,12:15,,
-MT11,CS,6,"GB, GP, GI, GU, IM, HuTech",Oui,TD,Jeudi,10:15,12:15,,
-MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Jeudi,10:15,12:15,,
-MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mercredi,14:15,16:15,,1
-MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,10:15,12:15,,2
-MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,14:15,16:15,B,1
-MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,14:15,16:15,A,1
-MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,16:30,18:30,A,2
-MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,16:30,18:30,B,2
-MT22,CS,6,"TC, HuTech",Oui,Cours,Lundi,10:15,12:15,,1
-MT22,CS,6,"TC, HuTech",Oui,Cours,Jeudi,08:00,10:00,,2
-MT22,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-MT22,CS,6,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,10
-MT22,CS,6,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,11
-MT22,CS,6,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,12
-MT22,CS,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,13
-MT22,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,14
-MT22,CS,6,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,15
-MT22,CS,6,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2
-MT22,CS,6,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,3
-MT22,CS,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,4
-MT22,CS,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,5
-MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,6
-MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,7
-MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,8
-MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,16:30,18:30,,9
-MT23,CS,6,"TC, HuTech",Oui,Cours,Vendredi,14:15,16:15,,
-MT23,CS,6,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1
-MT23,CS,6,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,2
-MT23,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,3
-MT23,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,4
-MT39,CS,5,HuTech,Oui,Cours,Lundi,14:15,16:15,,
-MT39,CS,5,HuTech,Oui,TP,Mardi,08:00,10:00,,
-NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Vendredi,14:15,16:15,,
-NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,14:15,16:15,,1
-NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,08:00,10:00,,2
-NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,08:00,10:00,,3
-NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,12:15,,4
-NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,10:15,12:15,,5
-NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,14:15,16:15,,6
-NF11,CS,6,GI,Oui,Cours,Mercredi,08:00,10:00,,
-NF11,CS,6,GI,Oui,TD,Mercredi,16:30,18:30,,
-NF11,CS,6,GI,Oui,TP,Vendredi,14:15,16:15,A,
-NF11,CS,6,GI,Oui,TP,Vendredi,14:15,16:15,B,
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,Cours,Lundi,08:00,10:00,,
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Mercredi,08:00,10:00,,1
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Vendredi,08:00,10:00,,3
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,4
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mardi,08:00,10:00,A,1
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mardi,08:00,10:00,B,1
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mercredi,10:15,12:15,A,2
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mercredi,10:15,12:15,B,2
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,08:00,10:00,A,3
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,08:00,10:00,B,3
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,10:15,12:15,A,4
-NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,10:15,12:15,B,4
-PS04,CS,6,"TC, HuTech",Oui,Cours,Lundi,08:00,10:00,,
-PS04,CS,6,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1
-PS04,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2
-PS04,CS,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,3
-PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,08:00,12:00,A,1
-PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,08:00,12:00,B,1
-PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:30,18:30,B,2
-PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:30,18:30,A,2
-PS04,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,B,3
-PS04,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,A,3
-PS10,CS,6,IM,Oui,Cours,Mardi,08:00,10:00,,
-PS10,CS,6,IM,Oui,TD,Mercredi,14:15,16:15,,
-PS10,CS,6,IM,Oui,TP,Mardi,14:15,16:15,,
-PS21,CS,6,"TC, HuTech",Oui,Cours,Vendredi,08:30,10:00,,
-PS21,CS,6,"TC, HuTech",Oui,TD,Lundi,08:00,11:00,,1
-PS21,CS,6,"TC, HuTech",Oui,TD,Lundi,13:00,16:00,,2
-PS21,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,13:15,,3
-PS21,CS,6,"TC, HuTech",Oui,TD,Mercredi,13:00,16:00,,4
-PS21,CS,6,"TC, HuTech",Oui,TD,Jeudi,13:00,16:00,,5
-PS21,CS,6,"TC, HuTech",Oui,TD,Jeudi,16:30,19:30,,6
-PS21,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,13:15,,7
-PS21,CS,6,"TC, HuTech",Oui,TD,Vendredi,13:00,16:00,,8
-PS24,CS,6,"TC, HuTech",Oui,Cours,Mercredi,08:00,10:00,,
-PS24,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,
-PS66,CS,6,TC,Oui,Cours,Jeudi,10:15,12:15,,
-PS66,CS,6,TC,Oui,TD,Jeudi,14:15,16:15,,
-PS93,CS,4,"TC, HuTech",Oui,Cours,Lundi,14:15,16:15,,
-PS93,CS,4,"TC, HuTech",Oui,TD,Lundi,16:30,19:30,,1
-PS93,CS,4,"TC, HuTech",Oui,TD,Mardi,10:15,13:15,,2
-PS93,CS,4,"TC, HuTech",Oui,TD,Jeudi,16:30,19:30,,3
-PS93,CS,4,"TC, HuTech",Oui,TD,Vendredi,13:00,16:00,,4
-PS93,CS,4,"TC, HuTech",Oui,TP,Mardi,13:00,16:00,,1
-PS93,CS,4,"TC, HuTech",Oui,TP,Mardi,13:00,16:00,,2
-PS93,CS,4,"TC, HuTech",Oui,TP,Mercredi,13:00,16:00,,3
-PS93,CS,4,"TC, HuTech",Oui,TP,Mercredi,13:00,16:00,,4
-PS93,CS,4,"TC, HuTech",Oui,TP,Jeudi,13:00,16:00,,5
-PS93,CS,4,"TC, HuTech",Oui,TP,Jeudi,13:00,16:00,,6
-PS93,CS,4,"TC, HuTech",Oui,TP,Vendredi,10:15,13:15,,7
-PS93,CS,4,"TC, HuTech",Oui,TP,Vendredi,10:15,13:15,,8
-RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Lundi,16:30,18:30,,
-RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,10:00,,1
-RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,12:15,,2
-RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,08:00,10:00,,3
-RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,16:30,18:30,,4
-RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,5
-RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,14:15,16:15,,6
-RO04,CS,6,"GI, Master",Oui,Cours,Mardi,16:30,18:30,,
-RO04,CS,6,"GI, Master",Oui,TD,Mercredi,16:30,18:30,,1
-RO04,CS,6,"GI, Master",Oui,TD,Jeudi,08:00,10:00,,2
-RR01,CS,6,"GP, TC","GP: Oui, TC: Non",Cours,Lundi,10:15,12:15,,
-RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Mercredi,14:15,16:15,,1
-RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Mercredi,16:30,18:30,,2
-RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Jeudi,14:15,16:15,,3
-RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Jeudi,16:30,18:30,,4
-RR02,CS,6,GP,Oui,Cours,Mercredi,08:00,10:00,,
-RR02,CS,6,GP,Oui,TD,Mercredi,10:15,12:15,,1
-RR02,CS,6,GP,Oui,TD,Vendredi,14:15,16:15,,2
-SR02,CS,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mardi,10:15,12:15,,
-SR02,CS,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,08:00,10:00,,1
-SR02,CS,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,12:15,,2
-SR05,CS,6,GI,Oui,Cours,Mardi,08:00,10:00,,
-SR05,CS,6,GI,Oui,TD,Mardi,10:15,13:15,,1
-SR05,CS,6,GI,Oui,TD,Mardi,16:30,19:30,,2
-SV01,CS,6,"TC, HuTech",Oui,Cours,Jeudi,16:30,18:30,,
-SV01,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-SV01,CS,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2
-SV01,CS,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,B,1
-SV01,CS,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,A,1
-SV01,CS,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,B,2
-SV01,CS,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,A,2
-SV01,CS,6,"TC, HuTech",Oui,TP,Jeudi,08:00,12:00,,3
-SY01,CS,6,"TC, HuTech",Oui,Cours,Vendredi,10:15,12:15,,
-SY01,CS,6,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1
-SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,2
-SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,3
-SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,4
-SY01,CS,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,5
-SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,6
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,18:45,19:15,,
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Vendredi,10:15,12:15,,
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,08:00,10:00,,1
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,14:15,16:15,,2
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,08:00,10:00,,3
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,4
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mercredi,08:00,10:00,A,1
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mercredi,08:00,10:00,B,1
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:15,16:15,B,2
-SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:15,16:15,A,2
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",Cours,Lundi,08:00,10:00,,
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Mardi,08:00,10:00,,1
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Mardi,10:15,12:15,,2
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Jeudi,14:15,16:15,,3
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Vendredi,08:00,10:00,,4
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mardi,14:30,18:30,B,1
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mardi,14:30,18:30,A,1
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,14:30,18:30,A,2
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,14:30,18:30,B,2
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Jeudi,08:00,12:00,,3
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Vendredi,14:30,18:30,A,4
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Vendredi,14:30,18:30,B,4
-SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Jeudi,08:00,12:00,,5
-SY06,CS,6,"GB, GI, IM",Oui,Cours,Jeudi,08:00,10:00,,
-SY06,CS,6,"GB, GI, IM",Oui,TD,Mercredi,10:15,12:15,,1
-SY06,CS,6,"GB, GI, IM",Oui,TD,Jeudi,16:30,18:30,,2
-SY06,CS,6,"GB, GI, IM",Oui,TP,Mercredi,16:30,19:30,B,1
-SY06,CS,6,"GB, GI, IM",Oui,TP,Mercredi,16:30,19:30,A,1
-SY06,CS,6,"GB, GI, IM",Oui,TP,Vendredi,13:15,16:15,B,2
-SY06,CS,6,"GB, GI, IM",Oui,TP,Vendredi,13:15,16:15,A,2
-SY09,CS,6,"GB, GI, Master",Oui,Cours,Mercredi,10:15,12:15,,
-SY09,CS,6,"GB, GI, Master",Oui,TD,Mardi,08:00,10:00,,1
-SY09,CS,6,"GB, GI, Master",Oui,TD,Mercredi,08:00,10:00,,2
-SY09,CS,6,"GB, GI, Master",Oui,TD,Jeudi,10:15,12:15,,3
-SY09,CS,6,"GB, GI, Master",Oui,TP,Lundi,16:30,18:30,A,1
-SY09,CS,6,"GB, GI, Master",Oui,TP,Mardi,14:15,16:15,B,2
-SY09,CS,6,"GB, GI, Master",Oui,TP,Mardi,16:30,18:30,B,3
-SY15,CS,6,"GI, Master",Oui,Cours,Jeudi,10:15,12:15,,
-SY15,CS,6,"GI, Master",Oui,TD,Jeudi,16:30,18:30,,
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Vendredi,08:00,10:00,,
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Lundi,10:15,12:15,,1
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mardi,10:15,12:15,,2
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mercredi,14:15,16:15,,3
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Jeudi,14:15,16:15,,4
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,10:15,12:15,,5
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,13:00,16:00,A,1
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,13:00,16:00,B,1
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,13:00,16:00,A,2
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,13:00,16:00,B,2
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,10:15,13:15,A,3
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,10:15,13:15,B,3
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,10:15,13:15,B,4
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,10:15,13:15,A,4
-TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Vendredi,13:00,16:00,,5
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,08:00,10:00,,
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,10:00,,1
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,10:15,12:15,,2
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,14:15,16:15,,3
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,16:30,18:30,,4
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,10:15,12:15,,5
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,14:15,16:15,,6
-TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,16:30,18:30,,7
-TF11,CS,6,"TC, HuTech",Oui,Cours,Mardi,14:15,16:15,,
-TF11,CS,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1
-TF11,CS,6,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,2
-TF11,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,3
-TF11,CS,6,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,4
-TF11,CS,6,"TC, HuTech",Oui,TD,Vendredi,16:30,18:30,,5
-TN06,CS,6,"TC, HuTech",Oui,Cours,Vendredi,08:00,10:00,,
-TN06,CS,6,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1
-TN06,CS,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2
-TN06,CS,6,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,3
-TN06,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,4
-TN06,CS,6,"TC, HuTech",Oui,TP,Lundi,14:15,18:15,A,1
-TN06,CS,6,"TC, HuTech",Oui,TP,Lundi,14:15,18:15,B,1
-TN06,CS,6,"TC, HuTech",Oui,TP,Mardi,14:15,18:15,B,2
-TN06,CS,6,"TC, HuTech",Oui,TP,Mardi,14:15,18:15,A,2
-TN06,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:15,18:15,B,3
-TN06,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:15,18:15,A,3
-TN06,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,A,4
-TN06,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,B,4
-UB08,CS,6,"GU, HuTech",Oui,Cours,Mardi,08:00,10:00,,
-UB08,CS,6,"GU, HuTech",Oui,TD,Mardi,10:15,12:15,,1
-UB08,CS,6,"GU, HuTech",Oui,TD,Mardi,14:15,16:15,,2
-UB08,CS,6,"GU, HuTech",Oui,TD,Vendredi,08:00,10:00,,3
-UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Vendredi,10:15,12:15,,
-UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Vendredi,14:15,16:15,,1
-UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Vendredi,16:30,18:30,,2
-UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,A,1
-UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,B,1
-UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,B,2
-UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,A,2
-XL22,CS,6,GB,Oui,Cours,Mercredi,16:30,18:30,,
-XL22,CS,6,GB,Oui,TD,Lundi,16:30,18:30,,1
-XL22,CS,6,GB,Oui,TD,Mardi,10:15,12:15,,2
-AI06,TM,5,GI,Oui,Cours,Mercredi,10:15,12:15,,
-AI06,TM,5,GI,Oui,TD,Mardi,10:15,12:15,,
-AI06,TM,5,GI,Oui,TP,Mardi,13:15,16:15,,
-AI07,TM,4,GI,Oui,Cours,Jeudi,16:30,18:30,,
-AI07,TM,4,GI,Oui,TD,Mardi,08:00,10:00,,
-AI16,TM,4,GI,Oui,Cours,Mercredi,10:15,12:15,,
-AI16,TM,4,GI,Oui,TD,Jeudi,10:15,12:15,,1
-AI16,TM,4,GI,Oui,TD,Vendredi,10:15,12:15,,2
-AI18,TM,6,GI,Oui,Cours,Jeudi,08:00,10:00,,
-AI18,TM,6,GI,Oui,TD,Mercredi,10:15,13:15,,
-AI20,TM,5,GI,Oui,Cours,Mardi,10:15,12:15,,
-AI20,TM,5,GI,Oui,TD,Lundi,14:15,16:15,,
-AI20,TM,5,GI,Oui,TP,Jeudi,14:15,16:15,,
-AI22,TM,5,GI,Oui,Cours,Lundi,14:15,16:15,,
-AI22,TM,5,GI,Oui,TD,Jeudi,08:00,12:00,,
-AI23,TM,5,GI,Oui,Cours,Vendredi,08:00,10:00,,
-AI23,TM,5,GI,Oui,TD,Jeudi,13:15,16:15,,1
-AI23,TM,5,GI,Oui,TD,Lundi,16:30,19:30,,2
-AI31,TM,5,GI,Oui,Cours,Vendredi,08:00,10:00,,
-AI31,TM,5,GI,Oui,TD,Mercredi,13:15,16:15,,
-AI33,TM,4,GI,Oui,Cours,Mercredi,16:30,19:30,,
-AI33,TM,4,GI,Oui,TD,Mercredi,14:15,16:15,,
-AI34,TM,5,GI,Oui,Cours,Mardi,16:30,18:30,,
-AI34,TM,5,GI,Oui,TD,Vendredi,08:00,10:00,,
-AI39,TM,6,GI,Oui,Cours,Mardi,16:30,18:30,,
-AI39,TM,6,GI,Oui,TP,Lundi,14:30,18:30,,
-AI41,TM,4,GI,Oui,Cours,Lundi,10:15,12:15,,
-AI41,TM,4,GI,Oui,TD,Vendredi,14:15,16:15,,
-AI42,TM,5,GI,Oui,Cours,Mercredi,14:15,16:15,,
-AI42,TM,5,GI,Oui,TD,Lundi,16:30,19:30,,
-AM06,TM,6,IM,Oui,Cours,Jeudi,12:30,14:00,,
-AM06,TM,6,IM,Oui,TD,Vendredi,14:30,18:30,,1
-AM06,TM,6,IM,Oui,TD,Jeudi,14:30,18:30,,2
-AM09,TM,4,IM,Oui,Cours,Mardi,14:15,16:15,,
-AM09,TM,4,IM,Oui,TD,Mardi,16:30,18:30,,1
-AM09,TM,4,IM,Oui,TD,Jeudi,10:15,12:15,,2
-AM10,TM,5,IM,Oui,Cours,Lundi,14:15,16:15,,
-AM10,TM,5,IM,Oui,TD,Lundi,16:30,18:30,,1
-AM10,TM,5,IM,Oui,TD,Mercredi,14:15,16:15,,2
-AM10,TM,5,IM,Oui,TP,Mardi,08:00,12:00,,1
-AM10,TM,5,IM,Oui,TP,Jeudi,08:00,12:00,B,2
-AM10,TM,5,IM,Oui,TP,Jeudi,08:00,12:00,A,2
-AM10,TM,5,IM,Oui,TP,Mardi,08:00,12:00,,3
-AM10,TM,5,IM,Oui,TP,Jeudi,14:15,18:15,,4
-AM12,TM,4,IM,Oui,Cours,Mercredi,08:00,10:00,,
-AM12,TM,4,IM,Oui,TD,Vendredi,14:15,16:15,,
-AM17,TM,6,IM,Oui,Cours,Jeudi,08:00,10:00,,
-AM17,TM,6,IM,Oui,TD,Lundi,16:30,19:30,,1
-AM17,TM,6,IM,Oui,TD,Vendredi,16:30,19:30,,2
-AM19,TM,5,IM,Oui,Cours,Jeudi,10:15,12:15,,
-AM19,TM,5,IM,Oui,TD,Jeudi,14:15,18:15,,
-AM30,TM,6,IM,Oui,Cours,Mardi,08:00,10:00,,
-AM30,TM,6,IM,Oui,TD,Mercredi,14:15,16:15,,
-AM31,TM,5,IM,Oui,Cours,Mercredi,14:15,15:45,,
-AM31,TM,5,IM,Oui,TD,Mercredi,08:00,12:00,,
-AM35,TM,5,IM,Oui,Cours,Mardi,10:15,11:45,,
-AM35,TM,5,IM,Oui,TD,Vendredi,08:00,12:00,,
-AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,08:30,12:30,,1
-AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,13:30,18:00,,1
-AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,08:30,12:30,,2
-AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,13:30,18:00,,2
-AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,08:30,12:30,,3
-AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,13:30,18:00,,3
-BA01,TM,6,GU,Oui,Cours,Lundi,10:15,12:15,,
-BA01,TM,6,GU,Oui,TD,Lundi,14:15,16:15,,1
-BA01,TM,6,GU,Oui,TD,Lundi,16:30,18:30,,2
-BA02,TM,6,GU,Oui,Cours,Jeudi,14:15,16:15,,
-BA02,TM,6,GU,Oui,TD,Jeudi,16:30,18:30,,1
-BA02,TM,6,GU,Oui,TD,Jeudi,18:45,20:45,,2
-BA04,TM,6,"GP, GU, HuTech, Master",Oui,Cours,Lundi,08:00,10:00,,
-BA04,TM,6,"GP, GU, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,1
-BA04,TM,6,"GP, GU, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,2
-BA07,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Lundi,10:15,12:15,,
-BA07,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,14:15,16:15,,1
-BA07,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,16:30,18:30,,2
-BM01,TM,6,"GB, HuTech",Oui,Cours,Vendredi,13:00,14:00,,
-BM01,TM,6,"GB, HuTech",Oui,Cours,Lundi,14:15,16:15,,
-BM01,TM,6,"GB, HuTech",Oui,TP,Mercredi,16:30,19:30,,1
-BM01,TM,6,"GB, HuTech",Oui,TP,Mercredi,16:30,19:30,,2
-BM01,TM,6,"GB, HuTech",Oui,TP,Mercredi,16:30,19:30,,3
-BM02,TM,6,GB,Oui,Cours,Vendredi,10:15,12:15,,
-BM02,TM,6,GB,Oui,TD,Lundi,14:15,15:45,,
-BM02,TM,6,GB,Oui,TP,Jeudi,14:30,18:30,A,1
-BM02,TM,6,GB,Oui,TP,Jeudi,14:30,18:30,B,1
-BM02,TM,6,GB,Oui,TP,Vendredi,14:30,18:30,,2
-BM08,TM,6,"GB, IM",Oui,Cours,Mardi,10:15,12:15,,
-BM08,TM,6,"GB, IM",Oui,TD,Mardi,14:15,16:15,,
-BM08,TM,6,"GB, IM",Oui,TP,Vendredi,16:30,17:30,,
-BT02,TM,6,"GB, GP, Master",Oui,Cours,Vendredi,08:00,10:00,,
-BT02,TM,6,"GB, GP, Master",Oui,TD,Vendredi,14:15,16:15,,
-BT02,TM,6,"GB, GP, Master",Oui,TP,Mardi,16:30,19:30,,
-BT06,TM,6,"GB, Master",Oui,Cours,Mercredi,08:00,10:00,,
-BT06,TM,6,"GB, Master",Oui,TD,Mercredi,10:15,12:15,,1
-BT06,TM,6,"GB, Master",Oui,TD,Mercredi,16:30,18:30,,2
-BT06,TM,6,"GB, Master",Oui,TP,Lundi,08:00,12:00,,1
-BT06,TM,6,"GB, Master",Oui,TP,Vendredi,08:00,12:00,B,2
-BT06,TM,6,"GB, Master",Oui,TP,Vendredi,08:00,12:00,A,2
-BT10,TM,5,"GB, GP, Master",Oui,Cours,Jeudi,14:15,16:15,,
-BT10,TM,5,"GB, GP, Master",Oui,TD,Jeudi,16:30,18:30,,
-BT21,TM,6,"GB, GI",Oui,Cours,Vendredi,14:15,16:15,,
-BT21,TM,6,"GB, GI",Oui,TD,Mercredi,08:00,10:00,,1
-BT21,TM,6,"GB, GI",Oui,TD,Vendredi,16:30,18:30,,2
-BT21,TM,6,"GB, GI",Oui,TP,Lundi,08:00,12:00,B,1
-BT21,TM,6,"GB, GI",Oui,TP,Lundi,08:00,12:00,A,1
-BT21,TM,6,"GB, GI",Oui,TP,Vendredi,08:00,12:00,A,2
-BT21,TM,6,"GB, GI",Oui,TP,Vendredi,08:00,12:00,B,2
-BT22,TM,6,"GB, Master",Oui,Cours,Lundi,10:15,12:15,,
-BT22,TM,6,"GB, Master",Oui,TD,Lundi,14:15,16:15,,1
-BT22,TM,6,"GB, Master",Oui,TD,Lundi,16:30,18:30,,2
-CM06,TM,6,GP,Oui,TD,Mercredi,16:30,18:30,,
-CM08,TM,6,GP,Oui,Cours,Lundi,08:00,10:00,,
-CM08,TM,6,GP,Oui,TD,Lundi,10:15,12:15,,
-CM70,TM,3,"GP, Master",Oui,TP,Mercredi,08:00,12:00,,1
-CM70,TM,3,"GP, Master",Oui,TP,Mercredi,13:30,17:30,,2
-CM70,TM,3,"GP, Master",Oui,TP,Jeudi,13:30,17:30,,3
-DD02,TM,6,IM,Oui,Cours,Jeudi,10:15,12:15,,
-DD02,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,1
-DD02,TM,6,IM,Oui,TD,Mardi,10:15,12:15,,2
-DD02,TM,6,IM,Oui,TD,Mardi,14:15,16:15,,3
-DF01,TM,6,IM,Oui,Cours,Jeudi,08:00,10:00,,
-DF01,TM,6,IM,Oui,TD,Vendredi,08:00,10:00,,1
-DF01,TM,6,IM,Oui,TD,Vendredi,10:15,12:15,,2
-DF02,TM,6,IM,Oui,Cours,Mercredi,08:00,10:00,,
-DF02,TM,6,IM,Oui,TD,Vendredi,16:30,18:30,,
-DI03,TM,6,IM,Oui,Cours,Vendredi,14:15,15:15,,
-DI03,TM,6,IM,Oui,TD,Vendredi,15:15,17:15,,
-DI03,TM,6,IM,Oui,TP,Vendredi,17:15,18:15,,
-DI05,TM,6,"GU, IM, HuTech, Master",Oui,Cours,Mardi,10:15,12:15,,
-DI05,TM,6,"GU, IM, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,
-DI06,TM,6,"IM, HuTech, Master",Oui,Cours,Lundi,14:15,16:15,,
-DI06,TM,6,"IM, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,
-EG01,TM,6,"IM, HuTech, Master",Oui,Cours,Mercredi,14:15,16:15,,
-EG01,TM,6,"IM, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,1
-EG01,TM,6,"IM, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,2
-EL02,TM,6,"GU, IM, TC",Oui,Cours,Lundi,10:15,12:15,,
-EL02,TM,6,"GU, IM, TC",Oui,TD,Mardi,10:15,12:15,,
-EL02,TM,6,"GU, IM, TC",Oui,TP,Mardi,14:30,18:30,B,
-EL02,TM,6,"GU, IM, TC",Oui,TP,Mardi,14:30,18:30,A,
-EN14,TM,6,"GB, IM",Oui,Cours,Lundi,16:30,18:30,,
-EN14,TM,6,"GB, IM",Oui,TD,Jeudi,10:15,11:45,,
-EN14,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,A,
-EN14,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,B,
-EV01,TM,6,GP,Oui,Cours,Jeudi,08:00,10:00,,
-EV01,TM,6,GP,Oui,TD,Jeudi,10:15,12:15,,
-FE01,TM,2,"TC, HuTech",Non,Cours,Mercredi,16:30,17:30,,
-FE01,TM,2,"TC, HuTech",Non,TD,Mercredi,17:30,18:30,,
-FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,14:15,16:15,,
-FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,10:15,12:15,,1
-FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,14:15,16:15,,2
-FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,16:30,18:30,,3
-FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,4
-GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,Cours,Lundi,10:15,12:15,,
-GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Lundi,13:15,16:15,,1
-GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Mardi,09:00,12:00,,2
-GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Jeudi,09:00,12:00,,3
-GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Vendredi,10:15,13:15,,4
-GE38,TM,6,"GB, GP, GI, GU, IM, Master",Oui,Cours,Jeudi,13:00,14:00,,
-GE38,TM,6,"GB, GP, GI, GU, IM, Master",Oui,TD,Jeudi,14:15,17:15,,
-GE39,TM,6,"GB, GP, GI, GU, IM, Master",Oui,Cours,Mercredi,13:00,14:00,,
-GE39,TM,6,"GB, GP, GI, GU, IM, Master",Oui,TD,Mercredi,08:45,11:45,,
-HOP3,TM,2,TC,Non,Cours,Lundi,13:00,14:00,,
-HOP3,TM,2,TC,Non,TD,Lundi,14:15,16:15,,1
-HOP3,TM,2,TC,Non,TD,Jeudi,14:15,16:15,,2
-HT06,TM,6,HuTech,Oui,Cours,Mardi,10:15,12:15,,
-HT06,TM,6,HuTech,Oui,TD,Mardi,14:15,16:15,,
-ICX2,TM,6,Master,Oui,Cours,Lundi,08:00,09:00,,
-ICX2,TM,6,Master,Oui,TD,Lundi,09:00,12:00,,
-IDC1,TM,6,Master,Oui,Cours,Jeudi,10:15,12:15,,
-IDC1,TM,6,Master,Oui,TP,Jeudi,14:15,16:15,,
-IDC8,TM,6,Master,Oui,Cours,Vendredi,13:00,14:00,,
-IDC8,TM,6,Master,Oui,Cours,Lundi,14:15,16:15,,
-IDC8,TM,6,Master,Oui,TP,Mercredi,16:30,19:30,,
-INF1,TM,6,"TC, HuTech, Master",Oui,Cours,Mardi,16:30,18:30,,
-INF1,TM,6,"TC, HuTech, Master",Oui,TD,Lundi,10:15,13:15,,1
-INF1,TM,6,"TC, HuTech, Master",Oui,TD,Mardi,10:15,13:15,,2
-INF1,TM,6,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,19:30,,3
-INF1,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,13:15,,4
-INF1,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,13:00,16:00,,5
-INF1,TM,6,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,13:15,,6
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,Cours,Jeudi,08:00,10:00,,
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Mardi,08:00,10:00,,1
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Mardi,16:30,18:30,,2
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,4
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,5
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Lundi,08:00,10:00,,6
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,10:15,12:15,A,1
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,10:15,12:15,B,1
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,14:15,16:15,A,2
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,14:15,16:15,B,2
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mardi,10:15,12:15,B,3
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mardi,10:15,12:15,A,3
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,10:15,12:15,B,4
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,10:15,12:15,A,4
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,16:30,18:30,,5
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Jeudi,16:30,18:30,A,6
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Jeudi,16:30,18:30,B,6
-INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,16:30,18:30,,7
-IS02,TM,6,"GU, IM, TC, HuTech",Oui,Cours,Vendredi,10:15,12:15,,
-IS02,TM,6,"GU, IM, TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1
-IS02,TM,6,"GU, IM, TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2
-IS03,TM,6,TC,Oui,Cours,Mercredi,16:30,18:30,,
-IS03,TM,6,TC,Oui,TD,Mardi,14:30,18:30,,
-IS05,TM,6,GI,Oui,Cours,Lundi,10:15,12:15,,
-IS05,TM,6,GI,Oui,TD,Vendredi,16:30,18:30,,
-IS22,TM,5,"TC, HuTech, Master",Oui,Atelier,Mercredi,18:45,20:45,,
-ISC6,TM,6,Master,Oui,Cours,Vendredi,08:00,10:00,,
-ISC6,TM,6,Master,Oui,TD,Mercredi,16:30,18:30,,
-ISC8,TM,6,Master,Oui,Cours,Lundi,10:15,12:15,,
-ISC8,TM,6,Master,Oui,TD,Lundi,13:15,16:15,,
-ISC9,TM,6,Master,Oui,Cours,Vendredi,14:15,16:15,,
-ISC9,TM,6,Master,Oui,TD,Jeudi,08:00,10:00,,
-ISC9,TM,6,Master,Oui,TP,Jeudi,14:15,16:15,,
-LO17,TM,6,GI,Oui,Cours,Vendredi,08:00,10:00,,
-LO17,TM,6,GI,Oui,TD,Jeudi,10:15,13:15,,1
-LO17,TM,6,GI,Oui,TD,Jeudi,16:30,19:30,,2
-LO18,TM,6,GI,Oui,Cours,Jeudi,08:00,10:00,,
-LO18,TM,6,GI,Oui,TD,Lundi,13:15,16:15,,
-LO21,TM,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Lundi,14:15,16:15,,
-LO21,TM,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,12:00,,
-LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",Cours,Mardi,10:15,12:15,,
-LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",TD,Jeudi,10:15,12:15,,
-LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",TP,Mercredi,16:30,18:30,B,
-LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",TP,Mercredi,16:30,18:30,A,
-MC05,TM,6,IM,Oui,Cours,Vendredi,14:15,16:15,,
-MC05,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,
-MC07,TM,6,IM,Oui,Cours,Jeudi,08:00,10:00,,
-MC07,TM,6,IM,Oui,TD,Mercredi,10:15,12:15,,
-MC07,TM,6,IM,Oui,TP,Mercredi,14:30,17:30,,1
-MC07,TM,6,IM,Oui,TP,Vendredi,09:00,12:00,,2
-MI11,TM,6,GI,Oui,Cours,Mardi,16:30,18:30,,
-MI11,TM,6,GI,Oui,TP,Vendredi,08:00,12:00,,1
-MI11,TM,6,GI,Oui,TP,Mardi,08:00,12:00,,2
-MP02,TM,6,IM,Oui,Cours,Mardi,08:00,10:00,,
-MP02,TM,6,IM,Oui,TD,Mercredi,14:15,16:15,,
-MQ04,TM,6,"GB, IM",Oui,Cours,Jeudi,10:15,12:15,,
-MQ04,TM,6,"GB, IM",Oui,TD,Vendredi,14:15,16:15,,
-MQ04,TM,6,"GB, IM",Oui,TP,Mercredi,08:00,12:00,,1
-MQ04,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,A,2
-MQ04,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,B,2
-MQ06,TM,6,"IM, Master",Oui,Cours,Mardi,16:30,18:30,,
-MQ06,TM,6,"IM, Master",Oui,TD,Lundi,10:15,12:15,,1
-MQ06,TM,6,"IM, Master",Oui,TD,Mercredi,08:00,10:00,,2
-MQ06,TM,6,"IM, Master",Oui,TP,Mardi,14:15,16:15,B,1
-MQ06,TM,6,"IM, Master",Oui,TP,Mardi,14:15,16:15,A,1
-MQ06,TM,6,"IM, Master",Oui,TP,Jeudi,16:30,18:30,A,2
-MQ06,TM,6,"IM, Master",Oui,TP,Jeudi,16:30,18:30,B,2
-MQ08,TM,6,IM,Oui,Cours,Vendredi,10:15,12:15,,
-MQ08,TM,6,IM,Oui,TD,Lundi,16:30,18:30,,
-MQ08,TM,6,IM,Oui,TP,Mercredi,08:00,12:00,,
-MQ11,TM,6,IM,Oui,Cours,Vendredi,08:00,10:00,,
-MQ11,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,1
-MQ11,TM,6,IM,Oui,TD,Jeudi,10:15,12:15,,2
-MQ11,TM,6,IM,Oui,TP,Mardi,14:30,18:30,A,1
-MQ11,TM,6,IM,Oui,TP,Mardi,14:30,18:30,B,1
-MQ11,TM,6,IM,Oui,TP,Vendredi,14:30,18:30,B,2
-MQ11,TM,6,IM,Oui,TP,Vendredi,14:30,18:30,A,2
-MQ14,TM,6,IM,Oui,Cours,Mercredi,08:00,10:00,,
-MQ14,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,
-MQ14,TM,6,IM,Oui,TP,Mardi,10:15,12:15,,
-MQ19,TM,6,IM,Oui,Cours,Lundi,08:00,10:00,,
-MQ19,TM,6,IM,Oui,TD,Mercredi,10:15,12:15,,
-MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Lundi,08:00,10:00,,
-MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,16:30,18:30,,1
-MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,2
-MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:30,18:30,A,1
-MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:30,18:30,B,1
-MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Vendredi,14:30,18:30,A,2
-MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Vendredi,14:30,18:30,B,2
-MS02,TM,6,"GB, IM, HuTech",Oui,Cours,Mercredi,08:00,10:00,,
-MS02,TM,6,"GB, IM, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-MS02,TM,6,"GB, IM, HuTech",Oui,TD,Jeudi,16:30,18:30,,2
-MS02,TM,6,"GB, IM, HuTech",Oui,TP,Mardi,14:30,18:30,A,1
-MS02,TM,6,"GB, IM, HuTech",Oui,TP,Mardi,14:30,18:30,B,1
-MS02,TM,6,"GB, IM, HuTech",Oui,TP,Vendredi,14:30,18:30,B,2
-MS02,TM,6,"GB, IM, HuTech",Oui,TP,Vendredi,14:30,18:30,A,2
-MT94,TM,6,"TC, HuTech",Oui,Cours,Mercredi,08:00,10:00,,
-MT94,TM,6,"TC, HuTech",Oui,TD,Jeudi,13:15,16:15,,
-NF02,TM,6,"GB, IM, TC, HuTech",Oui,Cours,Mardi,08:30,10:00,,
-NF02,TM,6,"GB, IM, TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,1
-NF02,TM,6,"GB, IM, TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,2
-NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Lundi,16:30,18:30,B,1
-NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Lundi,16:30,18:30,A,1
-NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Mardi,16:30,18:30,B,2
-NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Mardi,16:30,18:30,A,2
-NF05,TM,4,"TC, HuTech",Oui,TD,Lundi,08:00,12:00,,1
-NF05,TM,4,"TC, HuTech",Oui,TD,Lundi,14:15,18:15,,2
-NF05,TM,4,"TC, HuTech",Oui,TD,Mardi,08:00,12:00,,3
-NF05,TM,4,"TC, HuTech",Oui,TD,Mercredi,08:00,12:00,,4
-NF05,TM,4,"TC, HuTech",Oui,TD,Mercredi,14:15,18:15,,5
-NF05,TM,4,"TC, HuTech",Oui,TD,Jeudi,08:00,12:00,,6
-NF05,TM,4,"TC, HuTech",Oui,TD,Jeudi,14:15,18:15,,7
-NF05,TM,4,"TC, HuTech",Oui,TD,Vendredi,08:00,12:00,,8
-NF05,TM,4,"TC, HuTech",Oui,TD,Vendredi,14:15,18:15,,9
-NF15,TM,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Mercredi,14:15,16:15,,
-NF15,TM,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mardi,08:00,13:00,,1
-NF15,TM,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,13:30,18:30,,2
-NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Vendredi,08:00,10:00,,
-NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,13:15,16:15,,1
-NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,13:15,,2
-NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,10:15,13:15,,3
-NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,10:15,13:15,,4
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mercredi,14:15,15:45,,
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,16:30,18:30,,1
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,10:15,12:15,,2
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,14:15,16:15,,3
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,4
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,08:00,10:00,,1
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,16:30,18:30,,2
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,16:30,18:30,,3
-NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Vendredi,10:15,12:15,,4
-NF23,TM,3,GP,Oui,TD,Lundi,14:15,18:15,,1
-NF23,TM,3,GP,Oui,TD,Lundi,14:15,18:15,,2
-NF23,TM,3,GP,Oui,TD,Mardi,08:00,12:00,,3
-NF24,TM,6,GP,Oui,Cours,Mardi,14:15,15:15,,
-NF24,TM,6,GP,Oui,TD,Mardi,15:15,18:15,,
-NF26,TM,6,"GB, GI",Oui,Cours,Jeudi,16:30,18:30,,
-NF26,TM,6,"GB, GI",Oui,TD,Mardi,10:15,12:15,,1
-NF26,TM,6,"GB, GI",Oui,TD,Mardi,16:30,18:30,,2
-NF92,TM,6,"TC, HuTech",Oui,Cours,Jeudi,14:15,16:15,,
-NF92,TM,6,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1
-NF92,TM,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2
-NF92,TM,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,3
-NF92,TM,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,4
-NF92,TM,6,"TC, HuTech",Oui,TP,Lundi,10:15,12:15,B,1
-NF92,TM,6,"TC, HuTech",Oui,TP,Lundi,10:15,12:15,A,1
-NF92,TM,6,"TC, HuTech",Oui,TP,Mercredi,10:15,12:15,B,2
-NF92,TM,6,"TC, HuTech",Oui,TP,Mercredi,10:15,12:15,A,2
-NF92,TM,6,"TC, HuTech",Oui,TP,Jeudi,10:15,12:15,B,3
-NF92,TM,6,"TC, HuTech",Oui,TP,Jeudi,10:15,12:15,A,3
-NF92,TM,6,"TC, HuTech",Oui,TP,Vendredi,10:15,12:15,B,4
-NF92,TM,6,"TC, HuTech",Oui,TP,Vendredi,10:15,12:15,A,4
-PRDW,TM,5,GI,Oui,TP,Jeudi,10:15,13:15,,
-PS09,TM,6,"IM, TC","IM: Oui, TC: Non",Cours,Lundi,14:15,16:15,,
-PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TD,Vendredi,10:15,12:15,,1
-PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TD,Vendredi,14:15,16:15,,2
-PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Lundi,08:00,12:00,A,1
-PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Lundi,08:00,12:00,B,1
-PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,08:00,12:00,,2
-PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,08:00,12:00,,3
-PS90,TM,3,"TC, HuTech",Oui,Cours,Mercredi,08:00,10:00,,
-SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",Cours,Jeudi,08:00,10:00,,
-SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TD,Mardi,14:15,16:15,,
-SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,A,1
-SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,B,1
-SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,A,2
-SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,B,2
-SR03,TM,6,GI,Oui,Cours,Mercredi,14:15,16:15,,
-SR03,TM,6,GI,Oui,TD,Lundi,10:15,13:15,,1
-SR03,TM,6,GI,Oui,TD,Jeudi,10:15,13:15,,2
-SR03,TM,6,GI,Oui,TD,Vendredi,13:15,16:15,,3
-SR06,TM,6,"GI, Master",Oui,Cours,Mercredi,16:30,19:30,,
-SR06,TM,6,"GI, Master",Oui,TD,Vendredi,14:15,16:15,,1
-SR06,TM,6,"GI, Master",Oui,TD,Vendredi,16:30,18:30,,2
-SR06,TM,6,"GI, Master",Oui,TD,Vendredi,10:15,12:15,,3
-SR09,TM,5,GI,Oui,Atelier,Lundi,08:00,12:00,,
-SR10,TM,5,GI,Oui,Cours,Mercredi,10:15,12:15,,
-SR10,TM,5,GI,Oui,TD,Mardi,14:15,16:15,,1
-SR10,TM,5,GI,Oui,TD,Mercredi,16:30,18:30,,2
-SR10,TM,5,GI,Oui,TD,Vendredi,16:30,18:30,,3
-SU01,TM,6,"TC, HuTech",Oui,Cours,Mardi,08:00,10:00,,
-SU01,TM,6,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1
-SU01,TM,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2
-SU01,TM,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,3
-SV02,TM,6,"TC, HuTech",Oui,Cours,Mercredi,10:15,12:15,,
-SV02,TM,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,1
-SV02,TM,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2
-SV02,TM,6,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3
-SV02,TM,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,4
-SV02,TM,6,"TC, HuTech",Oui,TP,Lundi,08:00,12:00,B,1
-SV02,TM,6,"TC, HuTech",Oui,TP,Lundi,08:00,12:00,A,1
-SV02,TM,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,B,2
-SV02,TM,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,A,2
-SV02,TM,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,B,3
-SV02,TM,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,A,3
-SV02,TM,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,A,4
-SV02,TM,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,B,4
-SY12,TM,6,"IM, Master",Oui,Cours,Mardi,14:15,16:15,,
-SY12,TM,6,"IM, Master",Oui,TD,Mardi,16:30,18:30,,1
-SY12,TM,6,"IM, Master",Oui,TD,Jeudi,10:15,12:15,,2
-SY28,TM,6,GI,Oui,Cours,Mardi,16:30,18:30,,
-SY28,TM,6,GI,Oui,TD,Vendredi,08:00,10:00,,
-SY31,TM,6,"GI, TC","GI: Oui, TC: Non",Cours,Mercredi,10:15,12:15,,
-SY31,TM,6,"GI, TC","GI: Oui, TC: Non",TD,Mardi,16:30,18:30,,
-SY31,TM,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,13:15,16:15,A,
-SY31,TM,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,13:15,16:15,B,
-SY32,TM,6,"GI, Master",Oui,Cours,Mercredi,14:15,16:15,,
-SY32,TM,6,"GI, Master",Oui,TD,Lundi,10:15,13:15,,
-TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",Cours,Lundi,08:00,10:00,,
-TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",Cours,Mardi,18:45,20:45,,
-TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Mercredi,08:00,10:00,,1
-TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Mercredi,10:15,12:15,,2
-TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,14:15,16:15,,3
-TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,16:30,18:30,,4
-TF70,TM,6,GP,Oui,Cours,Jeudi,08:00,10:00,,
-TF70,TM,6,GP,Oui,TD,Jeudi,10:15,12:15,,
-TF71,TM,6,"GP, Master",Oui,Cours,Mardi,08:00,10:00,,
-TF71,TM,6,"GP, Master",Oui,TD,Mardi,10:15,12:15,,
-TF72,TM,6,"GP, Master",Oui,Cours,Mardi,08:00,10:00,,
-TF72,TM,6,"GP, Master",Oui,TD,Mercredi,08:00,10:00,,
-TM02,TM,5,TC,Oui,TD,Mercredi,08:00,10:00,,
-TM02,TM,5,TC,Oui,TP,Mercredi,10:15,12:15,,
-TN01,TM,6,"TC, HuTech",Oui,Cours,Vendredi,16:45,17:45,,
-TN01,TM,6,"TC, HuTech",Oui,TD,Lundi,08:00,11:00,,1
-TN01,TM,6,"TC, HuTech",Oui,TD,Vendredi,08:00,11:00,,10
-TN01,TM,6,"TC, HuTech",Oui,TD,Vendredi,13:00,16:00,,11
-TN01,TM,6,"TC, HuTech",Oui,TD,Lundi,13:00,16:00,,2
-TN01,TM,6,"TC, HuTech",Oui,TD,Lundi,16:30,19:30,,3
-TN01,TM,6,"TC, HuTech",Oui,TD,Mardi,13:00,16:00,,4
-TN01,TM,6,"TC, HuTech",Oui,TD,Mercredi,08:00,11:00,,5
-TN01,TM,6,"TC, HuTech",Oui,TD,Mercredi,13:00,16:00,,6
-TN01,TM,6,"TC, HuTech",Oui,TD,Mercredi,16:30,19:30,,7
-TN01,TM,6,"TC, HuTech",Oui,TD,Jeudi,08:00,11:00,,8
-TN01,TM,6,"TC, HuTech",Oui,TD,Jeudi,13:00,16:00,,9
-TN02,TM,6,"IM, TC, HuTech",Oui,Cours,Mardi,08:00,09:00,,
-TN02,TM,6,"IM, TC, HuTech",Oui,TD,Mardi,09:15,12:15,,1
-TN02,TM,6,"IM, TC, HuTech",Oui,TD,Mardi,13:00,16:00,,2
-TN02,TM,6,"IM, TC, HuTech",Oui,TD,Mercredi,10:15,13:15,,3
-TN02,TM,6,"IM, TC, HuTech",Oui,TD,Jeudi,10:15,13:15,,4
-TN02,TM,6,"IM, TC, HuTech",Oui,TD,Jeudi,14:15,17:15,,5
-TN03,TM,6,"TC, HuTech, Master",Oui,Cours,Mardi,10:15,11:15,,
-TN03,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,09:00,,1
-TN03,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,09:00,10:00,,2
-TN03,TM,6,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,11:15,,3
-TN03,TM,6,"TC, HuTech, Master",Oui,TP,Mercredi,08:15,12:15,,1
-TN03,TM,6,"TC, HuTech, Master",Oui,TP,Mercredi,14:15,18:15,,2
-TN04,TM,4,"TC, HuTech",Oui,TP,Lundi,08:15,12:15,,1
-TN04,TM,4,"TC, HuTech",Oui,TP,Vendredi,13:30,17:30,,10
-TN04,TM,4,"TC, HuTech",Oui,TP,Lundi,13:30,17:30,,2
-TN04,TM,4,"TC, HuTech",Oui,TP,Mardi,08:15,12:15,,3
-TN04,TM,4,"TC, HuTech",Oui,TP,Mardi,13:30,17:30,,4
-TN04,TM,4,"TC, HuTech",Oui,TP,Mercredi,08:15,12:15,,5
-TN04,TM,4,"TC, HuTech",Oui,TP,Mercredi,13:30,17:30,,6
-TN04,TM,4,"TC, HuTech",Oui,TP,Jeudi,08:15,12:15,,7
-TN04,TM,4,"TC, HuTech",Oui,TP,Jeudi,13:30,17:30,,8
-TN04,TM,4,"TC, HuTech",Oui,TP,Vendredi,08:15,12:15,,9
-TN08,TM,6,"IM, Master",Oui,Cours,Mardi,14:15,16:15,,
-TN08,TM,6,"IM, Master",Oui,TP,Mardi,16:15,18:15,,
-TN12,TM,6,"IM, Master",Oui,Cours,Mardi,08:30,10:00,,
-TN12,TM,6,"IM, Master",Oui,TD,Lundi,08:00,12:00,,1
-TN12,TM,6,"IM, Master",Oui,TD,Lundi,14:30,18:30,,2
-TN12,TM,6,"IM, Master",Oui,TD,Mardi,14:30,18:30,,3
-TN12,TM,6,"IM, Master",Oui,TD,Jeudi,08:00,12:00,,4
-TN12,TM,6,"IM, Master",Oui,TD,Jeudi,14:15,18:15,,5
-TN13,TM,6,IM,Oui,Cours,Mercredi,14:15,15:45,,
-TN13,TM,6,IM,Oui,TD,Lundi,14:30,18:30,,1
-TN13,TM,6,IM,Oui,TD,Jeudi,14:30,18:30,,2
-TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mardi,16:30,18:00,,
-TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,12:00,,1
-TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,14:30,18:30,,2
-TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,14:30,18:30,,3
-TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,12:00,,4
-TN24,TM,6,IM,Oui,Cours,Mardi,10:15,11:45,,
-TN24,TM,6,IM,Oui,TD,Lundi,08:00,12:00,,1
-TN24,TM,6,IM,Oui,TD,Jeudi,08:00,12:00,,2
-TN24,TM,6,IM,Oui,TD,Vendredi,14:30,18:30,,3
-TN30,TM,3,IM,Oui,Cours,Mercredi,10:15,12:15,,
-TR91,TM,2,"TC, HuTech",Oui,Cours,Mercredi,16:30,18:30,,
-TR91,TM,2,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,
-TS01,TM,6,"GB, GP, HuTech, Master",Oui,Cours,Mardi,14:15,16:15,,
-TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,1
-TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,2
-TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,3
-TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,4
-TSN2,TM,5,"GB, HuTech",Oui,TP,Mercredi,16:30,18:30,,
-UB01,TM,6,"GU, HuTech",Oui,Cours,Jeudi,10:15,12:15,,
-UB01,TM,6,"GU, HuTech",Oui,TD,Jeudi,14:15,16:15,,1
-UB01,TM,6,"GU, HuTech",Oui,TD,Jeudi,16:30,18:30,,2
-UB03,TM,6,GU,Oui,Cours,Lundi,08:00,10:00,,
-UB03,TM,6,GU,Oui,TD,Lundi,10:15,12:15,,1
-UB03,TM,6,GU,Oui,TD,Lundi,14:15,16:15,,2
-UB06,TM,6,GU,Oui,Cours,Jeudi,10:15,12:15,,
-UB06,TM,6,GU,Oui,TD,Jeudi,14:15,16:15,,1
-UB06,TM,6,GU,Oui,TD,Jeudi,16:30,18:30,,2
-UR03,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Lundi,16:30,18:30,,
-UR03,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,08:00,10:00,,1
-UR03,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,14:15,16:15,,2
-UR05,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Mardi,10:15,12:15,,
-UR05,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Mardi,14:15,16:15,,1
-UR05,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Mardi,16:30,18:30,,2
-UXD1,TM,6,Master,Oui,Cours,Lundi,13:00,14:00,,
-UXD1,TM,6,Master,Oui,TD,Lundi,14:00,17:00,,
-UXD1,TM,6,Master,Oui,TP,Lundi,17:00,18:00,,
-AR03,TSH,4,"TC, HuTech",Oui,Cours,Mardi,09:00,10:00,,
-AR03,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,
-AR04,TSH,4,HuTech,Oui,Cours,Jeudi,10:15,12:15,,
-AR04,TSH,4,HuTech,Oui,TD,Jeudi,14:15,16:15,,1
-AR04,TSH,4,HuTech,Oui,TD,Jeudi,16:30,18:30,,2
-AS01,TSH,4,HuTech,Oui,TD,Mardi,10:15,14:00,,
-AV01,TSH,4,"TC, HuTech, Master",Oui,Cours,Vendredi,12:45,13:45,,
-AV01,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,08:00,10:00,,1
-AV01,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,2
-DD01,TSH,4,"TC, HuTech, Master",Oui,Cours,Samedi,08:30,12:30,,
-DI01,TSH,4,"TC, HuTech, Master",Oui,Cours,Vendredi,10:15,12:15,,
-DI02,TSH,4,"TC, HuTech, Master",Oui,Cours,Jeudi,08:00,10:00,,
-DI02,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,1
-DI02,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,2
-DI02,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,16:30,18:30,,3
-DS01,TSH,4,Master,Oui,Cours,Vendredi,13:00,14:00,,
-DS01,TSH,4,Master,Oui,TP,Vendredi,14:15,16:15,,1
-DS01,TSH,4,Master,Oui,TP,Vendredi,16:30,18:30,,2
-EI02,TSH,4,,,Cours,Vendredi,13:00,14:00,,
-EI02,TSH,4,,,TD,Vendredi,08:00,10:00,,1
-EI02,TSH,4,,,TD,Vendredi,10:15,12:15,,2
-EI03,TSH,4,"HuTech, Master",Oui,Cours,Mardi,09:00,10:00,,
-EI03,TSH,4,"HuTech, Master",Oui,TD,Mardi,10:15,12:15,,1
-EI03,TSH,4,"HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2
-EI04,TSH,4,HuTech,Oui,Cours,Lundi,12:45,13:45,,
-EI04,TSH,4,HuTech,Oui,TD,Lundi,14:15,16:15,,1
-EI04,TSH,4,HuTech,Oui,TD,Lundi,16:30,18:30,,2
-EI05,TSH,4,HuTech,Oui,Cours,Mardi,12:45,13:45,,
-EI05,TSH,4,HuTech,Oui,TD,Mardi,14:15,16:15,,
-EI06,TSH,4,"TC, HuTech",Oui,Cours,Mercredi,16:30,17:30,,
-EI06,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,
-GE10,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,
-GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,1
-GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,2
-GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,3
-GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,4
-GE13,TSH,4,"TC, HuTech",Oui,Cours,Lundi,13:00,14:00,,
-GE13,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-GE13,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2
-GE15,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-GE15,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1
-GE15,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2
-GE20,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,
-GE20,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1
-GE20,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2
-GE21,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-GE21,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,1
-GE21,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2
-GE22,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,
-GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1
-GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,2
-GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,3
-GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,4
-GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,5
-GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,6
-GE24,TSH,4,"TC, HuTech, Master",Oui,Cours,Jeudi,13:00,14:00,,
-GE24,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,1
-GE24,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,2
-GE26,TSH,4,"HuTech, Master",Oui,Cours,Mardi,09:00,10:00,,
-GE26,TSH,4,"HuTech, Master",Oui,TD,Mardi,10:15,12:15,,
-GE28,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,08:00,10:00,,
-GE28,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,11:15,,1
-GE28,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,11:15,12:15,,2
-GE36,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,
-GE36,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1
-GE36,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2
-GE36,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,3
-HE01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-HE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1
-HE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2
-HE03,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-HE03,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1
-HE03,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2
-HT01,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,09:15,11:15,,
-HT01,TSH,4,"HuTech, Master",Oui,TD,Mercredi,11:15,12:15,,
-HT03,TSH,4,HuTech,Oui,Cours,Mercredi,13:15,16:15,,
-IC01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-IC01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1
-IC01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2
-IC03,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,
-IC03,TSH,4,"HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1
-IC03,TSH,4,"HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2
-ICX7,TSH,4,Master,Oui,Cours,Mercredi,09:00,10:00,,
-ICX7,TSH,4,Master,Oui,TD,Mercredi,10:15,12:15,,
-IDC4,TSH,4,Master,Oui,Cours,Mercredi,09:00,10:00,,
-IDC4,TSH,4,Master,Oui,TD,Mercredi,10:15,12:15,,
-IS10,TSH,4,TC,Oui,TD,Mercredi,16:30,19:30,,
-IS23,TSH,5,"TC, HuTech, Master",Oui,Atelier,Mercredi,18:45,20:45,,
-ISC7,TSH,4,Master,Oui,Cours,Mardi,16:30,18:30,,
-LA00,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,
-LA01,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,
-LA02,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,
-LA03,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1
-LA03,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2
-LA03,TSH,4,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,3
-LA04,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,
-LA04,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,11:15,,
-LA11,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,
-LA11,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,13:00,14:00,,
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,1
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,2
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,3
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,4
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,5
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,6
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,7
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,8
-LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,9
-LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,10
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,11
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,12
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,13
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,14
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,15
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,16
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,16:30,18:30,,17
-LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,18
-LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,19
-LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,2
-LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,20
-LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,21
-LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,22
-LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,23
-LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,24
-LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,25
-LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,3
-LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,4
-LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,5
-LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,6
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,7
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,8
-LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,9
-LA14,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,1
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,2
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,3
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,4
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,5
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,6
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,7
-LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,8
-LA15,TSH,4,,,TD,Lundi,14:15,16:15,,1
-LA15,TSH,4,,,TD,Mardi,14:15,16:15,,2
-LA20,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1
-LA20,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,2
-LA21,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-LA21,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2
-LA21,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3
-LA21,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,4
-LA21,TSH,4,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,5
-LA21,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,6
-LA21,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,7
-LA22,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1
-LA22,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2
-LA22,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3
-LA22,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,4
-LA22,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,5
-LA23,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-LA23,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,2
-LA23,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,3
-LA24,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,
-LA24,TSH,4,"TC, HuTech",Oui,TD,Mardi,13:00,14:00,,
-LA91,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,
-LA91,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,
-LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,1
-LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,08:00,10:00,,2
-LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,3
-LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,10:00,,1
-LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,08:00,10:00,,2
-LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,10:00,,3
-LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,1
-LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,2
-LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,10:00,,3
-LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,11:15,,1
-LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,11:15,12:15,,2
-LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,17:30,18:30,,3
-LA94,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,
-LA95,TSH,4,"TC, Master",Oui,TD,Mardi,09:00,10:00,,
-LB04,TSH,4,HuTech,Oui,TD,Mardi,16:30,18:30,,
-LB04,TSH,4,HuTech,Oui,TD,Mercredi,11:15,12:15,,
-LB24,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,
-LB24,TSH,4,"TC, HuTech",Oui,TD,Mardi,13:00,14:00,,
-LC14,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,1
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,10
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,2
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,3
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,4
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,5
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,6
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,7
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,8
-LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,9
-LC72,TSH,4,Master,Oui,TD,Vendredi,10:15,12:15,,
-LC73,TSH,4,Master,Oui,TD,Vendredi,14:15,16:15,,
-LC74,TSH,4,Master,Oui,TD,Vendredi,08:00,10:00,,
-LD14,TSH,4,Master,Oui,TD,Lundi,10:15,12:15,,1
-LD14,TSH,4,Master,Oui,TD,Lundi,10:15,12:15,,2
-LD14,TSH,4,Master,Oui,TD,Mardi,10:15,12:15,,3
-LD14,TSH,4,Master,Oui,TD,Mardi,14:15,16:15,,4
-LD14,TSH,4,Master,Oui,TP,Jeudi,13:00,14:00,,1
-LD14,TSH,4,Master,Oui,TP,Jeudi,13:00,14:00,,2
-LG30,TSH,4,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,1
-LG30,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,2
-LG31,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1
-LG31,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2
-LG32,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,
-LG33,TSH,4,TC,Oui,TD,Mercredi,16:30,18:30,,
-LG40,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1
-LG40,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,2
-LG41,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,
-LG42,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,
-LG50,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1
-LG50,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,2
-LG50,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,3
-LG50,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,4
-LG51,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1
-LG51,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,2
-LG52,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,
-LG53,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,
-LG60,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1
-LG60,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2
-LG61,TSH,4,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,
-LG62,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,
-LG63,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,
-LH13,TSH,4,,,TD,Lundi,08:00,10:00,,1
-LH13,TSH,4,,,TD,Lundi,10:15,12:15,,2
-LH14,TSH,4,,,TD,Jeudi,14:15,16:15,,1
-LH14,TSH,4,,,TD,Jeudi,16:30,18:30,,2
-LH15,TSH,4,,,Cours,Jeudi,13:00,14:00,,
-LH15,TSH,4,,,TD,Lundi,10:15,12:15,,1
-LH15,TSH,4,,,TD,Lundi,14:15,16:15,,2
-LH16,TSH,4,,,TD,Lundi,10:15,12:15,,1
-LH16,TSH,4,,,TD,Lundi,14:15,16:15,,2
-LH17,TSH,4,,,Cours,Mardi,13:00,14:00,,
-LH17,TSH,4,,,TD,Lundi,10:15,12:15,,1
-LH17,TSH,4,,,TD,Lundi,16:30,18:30,,2
-LH20,TSH,4,,,TD,Jeudi,14:15,16:15,,
-LH20,TSH,4,,,TD,Mercredi,13:00,14:00,,
-LH21,TSH,4,,,TD,Mercredi,10:15,12:15,,
-LH21,TSH,4,,,TD,Mercredi,13:00,14:00,,
-MG02,TSH,4,,,Cours,Jeudi,13:00,14:00,,
-MG02,TSH,4,,,TD,Jeudi,14:15,16:15,,
-MU01,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,
-MU02,TSH,8,,,TD,Jeudi,14:15,16:15,,
-MU03,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,
-PH01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,09:00,10:00,,
-PH01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,
-PH02,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,
-PH02,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,
-PH03,TSH,4,"TC, HuTech, Master",Oui,Cours,Jeudi,08:00,10:00,,
-PH03,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,11:15,,1
-PH03,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,11:15,12:15,,2
-PH04,TSH,4,"TC, HuTech, Master",Oui,Cours,Vendredi,14:15,16:15,,
-PH04,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,16:30,17:30,,1
-PH04,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,17:30,18:30,,2
-PH09,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,10:15,12:15,,
-PH09,TSH,4,"HuTech, Master",Oui,TD,Mercredi,09:00,10:00,,1
-PH09,TSH,4,"HuTech, Master",Oui,TD,Mercredi,12:30,13:30,,2
-PH11,TSH,4,"TC, HuTech",Oui,Cours,Mardi,09:00,10:00,,
-PH11,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1
-PH11,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2
-PH13,TSH,4,HuTech,Oui,Cours,Jeudi,09:00,10:00,,
-PH13,TSH,4,HuTech,Oui,TD,Jeudi,10:15,12:15,,
-SA12,TSH,4,TC,Oui,TD,Jeudi,13:15,16:15,,1
-SA12,TSH,4,TC,Oui,TD,Jeudi,16:30,19:30,,2
-SC11,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,09:00,10:00,,
-SC11,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,
-SC12,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,14:15,16:15,,
-SC12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,17:30,,1
-SC12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,17:30,18:30,,2
-SC21,TSH,4,"TC, HuTech",Oui,Cours,Mardi,14:15,16:15,,
-SC21,TSH,4,"TC, HuTech",Oui,TD,Mardi,16:30,17:30,,1
-SC21,TSH,4,"TC, HuTech",Oui,TD,Mardi,17:30,18:30,,2
-SC23,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-SC23,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,
-SC24,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,09:00,10:00,,
-SC24,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,
-SC25,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-SC25,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1
-SC25,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2
-SC26,TSH,4,TC,Oui,Cours,Mardi,12:45,13:45,,
-SC26,TSH,4,TC,Oui,TD,Mardi,14:15,16:15,,1
-SC26,TSH,4,TC,Oui,TD,Mardi,16:30,18:30,,2
-SI02,TSH,4,"HuTech, Master",Oui,Cours,Vendredi,09:00,10:00,,
-SI02,TSH,4,"HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,1
-SI02,TSH,4,"HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,2
-SI02,TSH,4,"HuTech, Master",Oui,TD,Vendredi,16:30,18:30,,3
-SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,13:15,,1
-SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,13:15,,2
-SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,13:15,16:15,,3
-SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,13:15,16:15,,4
-SI14,TSH,4,HuTech,Oui,TD,Mardi,10:15,12:15,,1
-SI14,TSH,4,HuTech,Oui,TD,Mardi,14:15,16:15,,2
-SI14,TSH,4,HuTech,Oui,TD,Mardi,16:30,18:30,,3
-SI14,TSH,4,HuTech,Oui,TD,Mercredi,10:15,12:15,,4
-SI14,TSH,4,HuTech,Oui,TD,Mardi,12:30,13:30,,1
-SI14,TSH,4,HuTech,Oui,TD,Mercredi,13:00,14:00,,2
-SI14,TSH,4,HuTech,Oui,TD,Jeudi,13:00,14:00,,3
-SI14,TSH,4,HuTech,Oui,TD,Vendredi,13:00,14:00,,4
-SI20,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,
-SI20,TSH,4,"HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1
-SI20,TSH,4,"HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2
-SI24,TSH,4,"TC, HuTech, Master","TC: Oui, HuTech: Oui, Master: Non",Cours,Lundi,13:00,14:00,,
-SI24,TSH,4,"TC, HuTech, Master","TC: Oui, HuTech: Oui, Master: Non",TD,Lundi,14:15,16:15,,1
-SI24,TSH,4,"TC, HuTech, Master","TC: Oui, HuTech: Oui, Master: Non",TD,Mardi,14:15,16:15,,2
-SI28,TSH,4,"HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-SI28,TSH,4,"HuTech, Master",Oui,TD,Lundi,09:00,12:00,,1
-SI28,TSH,4,"HuTech, Master",Oui,TD,Lundi,14:15,17:15,,2
-SI28,TSH,4,"HuTech, Master",Oui,TD,Mardi,09:00,12:00,,3
-SI28,TSH,4,"HuTech, Master",Oui,TD,Mardi,14:15,17:15,,4
-SO04,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,
-SO04,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1
-SO04,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,2
-SO06,TSH,4,"HuTech, Master",Oui,Cours,Jeudi,16:30,17:30,,
-SO06,TSH,4,"HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,
-SO08,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,
-SO08,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1
-SO08,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2
-SP01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,10:15,12:15,,
-SP01,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1
-SP01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2
-SP22,TSH,4,"HuTech, Master",Oui,Cours,Lundi,10:15,12:15,,
-SP22,TSH,4,"HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1
-SP22,TSH,4,"HuTech, Master",Oui,TD,Lundi,16:30,18:30,,2
-WE01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,
-WE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1
-WE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2
-ED03,,,edhec,,Cours,Mardi,08:30,10:00,,
-ED03,,,edhec,,TD,Mardi,10:15,11:15,,
-ED03,,,edhec,,TP,Mardi,11:15,12:15,,
-MT98,,,,,Cours,Lundi,14:15,16:15,,
-MT98,,,,,Cours,Vendredi,14:15,16:15,,
-MT98,,,,,TD,Jeudi,10:15,12:15,,
-MT98,,,,,TD,Jeudi,16:30,18:30,,
-SF01,,,,,TD,Mardi,14:30,16:00,,
-SF02,,,,,TD,Mardi,14:30,16:00,,
-SH02,,,,,Cours,Vendredi,13:00,14:00,,
-SH02,,,,,TD,Vendredi,10:15,12:15,,1
-SH02,,,,,TD,Vendredi,14:15,16:15,,2
-SH05,,,,,Cours,Jeudi,13:00,14:00,,
-SH05,,,,,TD,Jeudi,14:15,16:15,,1
-SH05,,,,,TD,Jeudi,16:30,18:30,,2
-SH20,,,,,Cours,Vendredi,13:00,14:00,,
-SH20,,,,,TD,Vendredi,10:15,12:15,,1
-SH20,,,,,TD,Vendredi,14:15,16:15,,2
-SH41,,,,,Cours,Vendredi,13:00,14:00,,
-SH41,,,,,TD,Vendredi,14:15,16:15,,1
-SH41,,,,,TD,Vendredi,16:30,18:30,,2
+Code enseig.,Type UV,ECTS,Spécialité,Diplomante,Activité,Jour,Heure début,Heure fin,Semaine,Lib. créneau,salle
+AC04,CS,5,"GI, IM",Oui,Cours,Mardi,16:30,18:30,,,BF A 106
+AC04,CS,5,"GI, IM",Oui,TD,Mercredi,08:00,10:00,,1,BF A 304
+AC04,CS,5,"GI, IM",Oui,TD,Jeudi,10:15,12:15,,2,BF A 304
+AC04,CS,5,"GI, IM",Oui,TP,Mercredi,10:15,12:15,A,1,BF A 505
+AC04,CS,5,"GI, IM",Oui,TP,Mercredi,10:15,12:15,B,1,BF A 505
+AC04,CS,5,"GI, IM",Oui,TP,Jeudi,08:00,10:00,A,2,BF A 505
+AC04,CS,5,"GI, IM",Oui,TP,Jeudi,08:00,10:00,B,2,BF A 505
+AI21,CS,5,GI,Oui,Cours,Mercredi,08:00,10:00,,,BF A 104
+AI21,CS,5,GI,Oui,TD,Vendredi,16:30,18:30,,1,BF A 304
+AI21,CS,5,GI,Oui,TD,Mardi,16:30,18:30,,2,BF A 304
+AI21,CS,5,GI,Oui,TP,Jeudi,14:15,16:15,,1,SI PEP 255
+AI21,CS,5,GI,Oui,TP,Vendredi,08:00,10:00,,2,SI PEP 255
+AI25,CS,5,GI,Oui,Cours,Lundi,16:30,18:30,,,BF A 100
+AI25,CS,5,GI,Oui,TD,Mercredi,14:15,16:15,,,BF A 304
+AI26,CS,4,GI,Oui,Cours,Mardi,10:15,12:15,,,BF A 108
+AI26,CS,4,GI,Oui,TD,Vendredi,16:30,18:30,,,BF A 506
+AI27,CS,4,GI,Oui,Cours,Mardi,08:00,10:00,,,BF A 106
+AI27,CS,4,GI,Oui,TD,Mercredi,16:30,18:30,,,BF A 304
+AI27,CS,4,GI,Oui,TP,Jeudi,16:30,18:30,B,,BF B 104
+AI27,CS,4,GI,Oui,TP,Jeudi,16:30,18:30,A,,BF B 104
+AI28,CS,5,GI,Oui,Cours,Lundi,16:30,19:00,,,BF A 400
+AI28,CS,5,GI,Oui,Cours,Jeudi,10:15,12:45,,,BF A 400
+AI40,CS,4,GI,Oui,Cours,Jeudi,10:15,12:15,,,BF A 204
+AI40,CS,4,GI,Oui,TD,Jeudi,16:30,18:30,,,"BF A 307, BF A 405"
+AM05,CS,5,IM,Oui,Cours,Lundi,08:00,10:00,,,BF A 212
+AM05,CS,5,IM,Oui,TD,Mardi,10:15,12:15,,1,BF A 405
+AM05,CS,5,IM,Oui,TD,Mercredi,10:15,12:15,,2,BF A 405
+AM05,CS,5,IM,Oui,TP,Lundi,16:30,19:30,B,1,CR H 126
+AM05,CS,5,IM,Oui,TP,Lundi,16:30,19:30,A,1,CR H 126
+AM05,CS,5,IM,Oui,TP,Jeudi,16:30,19:30,B,2,CR H 126
+AM05,CS,5,IM,Oui,TP,Jeudi,16:30,19:30,A,2,CR H 126
+AM07,CS,5,IM,Oui,Cours,Vendredi,08:00,10:00,,,"BF A 201, BF A 310"
+AM07,CS,5,IM,Oui,TD,Mercredi,14:30,16:00,,1,BF A 400
+AM07,CS,5,IM,Oui,TD,Mercredi,16:30,18:00,,2,BF A 400
+AM07,CS,5,IM,Oui,TP,Mardi,08:00,12:00,A,1,PG J 207B
+AM07,CS,5,IM,Oui,TP,Mardi,08:00,12:00,B,1,PG J 207B
+AM07,CS,5,IM,Oui,TP,Jeudi,14:30,18:30,B,2,PG J 207B
+AM07,CS,5,IM,Oui,TP,Jeudi,14:30,18:30,A,2,PG J 207B
+AM18,CS,4,IM,Oui,Cours,Mercredi,16:30,18:30,,,BF A 104
+AM18,CS,4,IM,Oui,TD,Jeudi,08:00,10:00,,1,BF A 406
+AM18,CS,4,IM,Oui,TD,Jeudi,10:15,12:15,,2,BF A 406
+AM18,CS,4,IM,Oui,TP,Mardi,14:30,18:30,A,1,PG J 103
+AM18,CS,4,IM,Oui,TP,Mardi,14:30,18:30,B,1,PG J 103
+AM18,CS,4,IM,Oui,TP,Jeudi,14:30,18:30,A,2,PG J 103
+AM18,CS,4,IM,Oui,TP,Jeudi,14:30,18:30,B,2,PG J 103
+AM25,CS,5,IM,Oui,Cours,Lundi,08:00,10:00,,,BF A 200
+AM25,CS,5,IM,Oui,TD,Mercredi,08:00,10:00,,,"BF A 515, BF A 418"
+AM40,CS,4,IM,Oui,Cours,Mardi,08:00,10:00,,,BF A 200
+AM40,CS,4,IM,Oui,TD,Mercredi,14:15,16:15,,,BF A 309
+AM40,CS,4,IM,Oui,TP,Mardi,14:15,16:15,,,PG J 102
+AM52,CS,5,IM,Oui,Cours,Mardi,14:15,16:15,,,BF A 106
+AM52,CS,5,IM,Oui,TD,Vendredi,14:15,16:15,,,"BF A 515, BF A 419"
+BA09,CS,6,GU,Oui,Cours,Vendredi,08:00,10:00,,,PG O 230
+BA09,CS,6,GU,Oui,TD,Vendredi,14:15,16:15,,1,PG O 229
+BA09,CS,6,GU,Oui,TD,Vendredi,16:30,18:30,,2,PG O 229
+BA09,CS,6,GU,Oui,TP,Jeudi,08:00,10:00,A,1,PG O 223
+BA09,CS,6,GU,Oui,TP,Jeudi,08:00,10:00,B,1,PG O 223
+BA09,CS,6,GU,Oui,TP,Jeudi,10:15,12:15,B,2,PG O 223
+BA09,CS,6,GU,Oui,TP,Jeudi,10:15,12:15,A,2,PG O 223
+BI01,CS,6,"GB, Master",Oui,Cours,Mardi,10:15,12:15,,,BF A 310
+BI01,CS,6,"GB, Master",Oui,TD,Mercredi,16:30,18:30,,1,BF A 403
+BI01,CS,6,"GB, Master",Oui,TD,Jeudi,14:15,16:15,,2,BF A 406
+BI01,CS,6,"GB, Master",Oui,TP,Mardi,14:15,16:15,,1,BF B 116
+BI01,CS,6,"GB, Master",Oui,TP,Mercredi,08:00,10:00,,2,BF B 116
+BI01,CS,6,"GB, Master",Oui,TP,Mercredi,14:15,16:15,,3,BF B 116
+BI01,CS,6,"GB, Master",Oui,TP,Jeudi,10:15,12:15,,4,BF B 114
+BL11,CS,6,"GB, GI",Oui,Cours,Lundi,08:00,10:00,,,BF A 202
+BL11,CS,6,"GB, GI",Oui,TD,Mercredi,14:15,16:15,,,BF A 417
+BL22,CS,6,"GB, HuTech",Oui,Cours,Mercredi,16:30,18:30,,,BF A 106
+BL22,CS,6,"GB, HuTech",Oui,TD,Lundi,16:30,18:30,,1,"BF A 420, BF A 509"
+BL22,CS,6,"GB, HuTech",Oui,TD,Mardi,10:15,12:15,,2,"BF A 417, BF A 509"
+BL22,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,A,1,PG J 200
+BL22,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,B,1,PG J 200
+BL22,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,A,2,PG J 200
+BL22,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,B,2,PG J 200
+BL30,CS,6,"GB, HuTech, Master",Oui,Cours,Jeudi,13:00,14:00,,,BF A 104
+BL30,CS,6,"GB, HuTech, Master",Oui,Cours,Lundi,10:15,12:15,,,BF A 104
+BL30,CS,6,"GB, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,1,BF A 419
+BL30,CS,6,"GB, HuTech, Master",Oui,TD,Mardi,08:00,10:00,B,2,BF A 404
+BL30,CS,6,"GB, HuTech, Master",Oui,TD,Mardi,08:00,10:00,A,2,BF A 404
+BL30,CS,6,"GB, HuTech, Master",Oui,TP,Jeudi,14:30,18:30,,1,PG J 203
+BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,A,2,PG J 203
+BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,B,2,PG J 203
+BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,A,3,PG J 203
+BL30,CS,6,"GB, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,B,3,PG J 203
+BL40,CS,6,"GB, HuTech",Oui,Cours,Mercredi,10:15,12:15,,,BF A 106
+BL40,CS,6,"GB, HuTech",Oui,TD,Lundi,08:00,10:00,,1,BF A 420
+BL40,CS,6,"GB, HuTech",Oui,TD,Lundi,10:15,12:15,,2,BF A 420
+BL40,CS,6,"GB, HuTech",Oui,TD,Mardi,08:00,10:00,,3,BF A 418
+BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,B,1,
+BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,08:00,12:00,A,1,
+BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,14:30,18:30,A,2,
+BL40,CS,6,"GB, HuTech",Oui,TP,Jeudi,14:30,18:30,B,2,
+BL40,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,B,3,
+BL40,CS,6,"GB, HuTech",Oui,TP,Vendredi,14:30,18:30,A,3,
+BMQ1,CS,6,"GB, Master",Oui,Cours,Mercredi,10:15,12:15,,,SI PEP 252
+BMQ1,CS,6,"GB, Master",Oui,TD,Mercredi,14:15,16:15,,,"SI PEP 252, PG O 227"
+CM11,CS,6,"TC, HuTech",Oui,Cours,Mardi,10:15,12:15,,,BF A 100
+CM11,CS,6,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1,BF A 403
+CM11,CS,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2,BF A 403
+CM11,CS,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,3,BF A 403
+CM11,CS,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,4,BF A 403
+CM11,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:30,18:30,,1,ESCOM ES 208
+CM11,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,,2,ESCOM ES 208
+CM11,CS,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,,3,ESCOM ES 208
+CM11,CS,6,"TC, HuTech",Oui,TP,Vendredi,14:30,18:30,,4,ESCOM ES 208
+CM12,CS,6,"TC, HuTech",Oui,Cours,Lundi,10:15,12:15,,,BF A 212
+CM12,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF A 212
+CM12,CS,6,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2,BF A 212
+CM13,CS,6,"TC, HuTech",Oui,Cours,Jeudi,10:15,12:15,,,BF A 200
+CM13,CS,6,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,,BF A 404
+CM13,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,B,,ESCOM ES 204
+CM13,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,A,,ESCOM ES 204
+CM15,CS,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",Cours,Jeudi,08:00,10:00,,,BF A 202
+CM15,CS,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,10:15,12:15,,1,BF A 417
+CM15,CS,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,14:15,16:15,,2,BF A 417
+CM40,CS,3,GP,Oui,Cours,Lundi,14:15,16:15,,,BF A 314
+CM40,CS,3,GP,Oui,TD,Lundi,16:30,18:30,,,BF A 314
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Vendredi,08:00,10:00,,,BF A 201
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Lundi,08:30,10:00,,1,BF A 406
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Lundi,16:30,18:00,,2,BF A 406
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,10:15,11:45,,3,BF A 417
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,14:30,18:30,A,1,PG J 207B
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,14:30,18:30,B,1,PG J 207B
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,08:00,12:00,,2,PG J 207B
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,08:00,12:00,B,3,PG J 207B
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,08:00,12:00,A,3,PG J 207B
+EN21,CS,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,08:00,12:00,,4,PG J 207B
+IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",Cours,Mardi,08:00,10:00,,,BF A 106
+IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",TD,Vendredi,14:15,16:15,,,BF A 412
+IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",TP,Jeudi,08:00,10:00,B,,BF A 506
+IA02,CS,6,"GI, TC, HuTech","GI: Oui, TC: Non, HuTech: Oui",TP,Jeudi,08:00,10:00,A,,BF A 506
+IDC7,CS,6,Master,Oui,Cours,Jeudi,13:00,14:00,,,BF A 104
+IDC7,CS,6,Master,Oui,Cours,Lundi,10:15,12:15,,,BF A 104
+IDC7,CS,6,Master,Oui,TD,Lundi,16:30,18:30,,,BF A 518
+IS00,CS,2,"TC, HuTech",Oui,Cours,Mercredi,16:30,18:30,,,BF A 100
+IS21,CS,5,"TC, HuTech, Master",Oui,Atelier,Mercredi,18:45,20:45,,,BF A 400
+MC01,CS,6,"IM, Master",Oui,Cours,Lundi,10:15,12:15,,,BF A 310
+MC01,CS,6,"IM, Master",Oui,TD,Lundi,14:15,16:15,,1,BF A 419
+MC01,CS,6,"IM, Master",Oui,TD,Mercredi,08:00,10:00,,2,BF A 410
+MC01,CS,6,"IM, Master",Oui,TP,Jeudi,14:30,18:30,B,1,CR G 110A
+MC01,CS,6,"IM, Master",Oui,TP,Jeudi,14:30,18:30,A,1,CR G 110A
+MC01,CS,6,"IM, Master",Oui,TP,Vendredi,14:30,18:30,A,2,CR G 110A
+MC01,CS,6,"IM, Master",Oui,TP,Vendredi,14:30,18:30,B,2,CR G 110A
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",Cours,Mercredi,10:15,12:15,,,CR B 110
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Lundi,08:00,10:00,,1,BF A 417
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Lundi,14:15,16:15,,2,BF A 417
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Lundi,16:30,18:30,,3,BF A 418
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Mardi,08:00,10:00,,4,BF A 417
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Mercredi,08:00,10:00,,5,BF A 420
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Jeudi,08:00,10:00,,6,BF A 420
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Jeudi,10:15,12:15,,7,BF A 420
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TD,Jeudi,16:30,18:30,,8,BF A 504
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Lundi,10:15,13:15,B,1,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Lundi,10:15,13:15,A,1,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mardi,13:00,16:00,B,2,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mardi,13:00,16:00,A,2,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,13:00,16:00,A,3,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,13:00,16:00,B,3,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,16:30,19:30,A,4,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Mercredi,16:30,19:30,B,4,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Jeudi,13:00,16:00,B,5,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Jeudi,13:00,16:00,A,5,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,11:00,B,6,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,11:00,A,6,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,13:00,16:00,A,7,CR H 126
+MQ01,CS,6,"GP, GU, IM, TC, HuTech","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui",TP,Vendredi,13:00,16:00,B,7,CR H 126
+MQ02,CS,6,"IM, Master",Oui,Cours,Lundi,10:15,12:15,,,BF A 202
+MQ02,CS,6,"IM, Master",Oui,TD,Jeudi,14:15,15:45,,,BF A 309
+MQ02,CS,6,"IM, Master",Oui,TP,Mardi,16:30,18:30,A,,CR H 126
+MQ02,CS,6,"IM, Master",Oui,TP,Mardi,16:30,18:30,B,,CR H 126
+MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mercredi,16:30,18:30,,,BF A 104
+MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,10:15,12:15,,1,BF A 406
+MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,08:00,10:00,,2,BF A 417
+MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Lundi,14:30,18:30,,1,PG J 103
+MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,08:00,12:00,A,2,PG J 103
+MQ03,CS,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,08:00,12:00,B,2,PG J 103
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,Cours,Mercredi,14:15,16:15,,,BF A 104
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,1,BF A 504
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,2,BF A 405
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,3,BF A 405
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mercredi,08:00,10:00,,4,BF A 504
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,5,BF A 504
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,08:00,12:00,,1,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,14:30,18:30,B,2,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,14:30,18:30,A,2,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Jeudi,14:30,18:30,A,3,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Jeudi,14:30,18:30,B,3,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,A,4,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,08:00,12:00,B,4,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,A,5,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Vendredi,14:30,18:30,B,5,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Lundi,08:00,12:00,,6,CR F 333
+MQ17,CS,6,"GB, IM, HuTech, Master",Oui,TP,Jeudi,08:00,12:00,,7,CR F 333
+MQ18,CS,6,"IM, Master",Oui,Cours,Vendredi,10:15,12:15,,,BF A 201
+MQ18,CS,6,"IM, Master",Oui,TD,Lundi,08:30,10:00,,1,BF A 516
+MQ18,CS,6,"IM, Master",Oui,TD,Lundi,10:00,11:30,,1,BF A 512
+MQ18,CS,6,"IM, Master",Oui,TD,Lundi,13:00,14:30,,2,BF A 516
+MQ18,CS,6,"IM, Master",Oui,TD,Lundi,14:30,16:00,,2,BF A 512
+MQ18,CS,6,"IM, Master",Oui,TD,Mercredi,13:00,14:30,,3,BF A 517
+MQ18,CS,6,"IM, Master",Oui,TD,Mercredi,14:30,16:00,,3,BF A 512
+MQ18,CS,6,"IM, Master",Oui,TD,Jeudi,16:30,18:00,,4,BF A 516
+MQ18,CS,6,"IM, Master",Oui,TD,Jeudi,18:00,19:30,,4,BF A 512
+MQ18,CS,6,"IM, Master",Oui,TD,Vendredi,13:15,14:45,,5,BF A 516
+MQ18,CS,6,"IM, Master",Oui,TD,Vendredi,14:45,16:15,,5,BF A 512
+MQ20,CS,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,14:15,16:15,,,BF A 200
+MQ20,CS,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,16:30,18:30,,,BF A 404
+MQ22,CS,6,IM,Oui,Cours,Mardi,14:15,16:15,,,BF A 106
+MQ22,CS,6,IM,Oui,TD,Jeudi,08:00,10:00,,,"BF A 515, BF A 309"
+MT02,CS,8,"TC, HuTech",Oui,Cours,Lundi,16:30,18:00,,,BF A 104
+MT02,CS,8,"TC, HuTech",Oui,Cours,Jeudi,10:15,11:45,,,BF A 104
+MT02,CS,8,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1,BF A 504
+MT02,CS,8,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2,BF A 504
+MT02,CS,8,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,3,BF A 410
+MT02,CS,8,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,4,BF A 410
+MT02,CS,8,"TC, HuTech",Oui,TD,Lundi,13:00,14:00,,1,BF A 504
+MT02,CS,8,"TC, HuTech",Oui,TD,Mercredi,13:00,14:00,,2,BF A 410
+MT02,CS,8,"TC, HuTech",Oui,TD,Jeudi,13:00,14:00,,3,BF A 410
+MT02,CS,8,"TC, HuTech",Oui,TD,Vendredi,13:00,14:00,,4,BF A 410
+MT03,CS,5,"TC, HuTech",Oui,Cours,Lundi,10:15,11:45,,,BF A 108
+MT03,CS,5,"TC, HuTech",Oui,TD,Mercredi,16:30,18:00,,1,BF A 410
+MT03,CS,5,"TC, HuTech",Oui,TD,Vendredi,14:15,15:45,,2,BF A 410
+MT10,CS,6,"GI, TC","GI: Oui, TC: Non",Cours,Mercredi,08:00,10:00,,,BF A 202
+MT10,CS,6,"GI, TC","GI: Oui, TC: Non",TD,Jeudi,14:15,16:15,,,BF A 504
+MT10,CS,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,16:30,18:30,A,,BF A 506
+MT10,CS,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,16:30,18:30,B,,BF A 506
+MT11,CS,6,"GB, GP, GI, GU, IM, HuTech",Oui,TD,Mardi,10:15,12:15,,,BF A 410
+MT11,CS,6,"GB, GP, GI, GU, IM, HuTech",Oui,TD,Jeudi,10:15,12:15,,,BF A 410
+MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Jeudi,10:15,12:15,,,BF A 100
+MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mercredi,14:15,16:15,,1,BF A 410
+MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,10:15,12:15,,2,BF A 412
+MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,14:15,16:15,B,1,BF B 216
+MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,14:15,16:15,A,1,BF B 216
+MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,16:30,18:30,A,2,BF B 217
+MT12,CS,6,"GB, GI, IM, TC, Master","GB: Oui, GI: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,16:30,18:30,B,2,BF B 217
+MT22,CS,6,"TC, HuTech",Oui,Cours,Lundi,10:15,12:15,,1,CR B 110
+MT22,CS,6,"TC, HuTech",Oui,Cours,Jeudi,08:00,10:00,,2,CR B 110
+MT22,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF A 410
+MT22,CS,6,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,10,BF A 504
+MT22,CS,6,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,11,BF A 518
+MT22,CS,6,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,12,BF A 518
+MT22,CS,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,13,BF A 504
+MT22,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,14,BF A 504
+MT22,CS,6,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,15,BF A 518
+MT22,CS,6,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2,BF A 410
+MT22,CS,6,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,3,BF A 504
+MT22,CS,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,4,BF A 410
+MT22,CS,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,5,BF A 410
+MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,6,BF A 412
+MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,7,BF A 412
+MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,8,BF A 504
+MT22,CS,6,"TC, HuTech",Oui,TD,Mercredi,16:30,18:30,,9,BF A 504
+MT23,CS,6,"TC, HuTech",Oui,Cours,Vendredi,14:15,16:15,,,BF A 100
+MT23,CS,6,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1,BF A 410
+MT23,CS,6,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,2,BF A 410
+MT23,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,3,BF A 410
+MT23,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,4,BF A 410
+MT39,CS,5,HuTech,Oui,Cours,Lundi,14:15,16:15,,,BF A 204
+MT39,CS,5,HuTech,Oui,TP,Mardi,08:00,10:00,,,BF B 100
+NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Vendredi,14:15,16:15,,,BF A 104
+NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,14:15,16:15,,1,BF A 307
+NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,08:00,10:00,,2,"BF A 515, BF A 516"
+NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,08:00,10:00,,3,BF A 307
+NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,12:15,,4,BF A 307
+NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,10:15,12:15,,5,BF A 307
+NF04,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,14:15,16:15,,6,BF A 307
+NF11,CS,6,GI,Oui,Cours,Mercredi,08:00,10:00,,,BF A 104
+NF11,CS,6,GI,Oui,TD,Mercredi,16:30,18:30,,,BF A 309
+NF11,CS,6,GI,Oui,TP,Vendredi,14:15,16:15,A,,BF A 509
+NF11,CS,6,GI,Oui,TP,Vendredi,14:15,16:15,B,,BF A 509
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,Cours,Lundi,08:00,10:00,,,BF A 104
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Mercredi,08:00,10:00,,1,BF A 406
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2,BF A 406
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Vendredi,08:00,10:00,,3,BF A 404
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,4,BF A 417
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mardi,08:00,10:00,A,1,BF B 116
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mardi,08:00,10:00,B,1,BF B 116
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mercredi,10:15,12:15,A,2,BF B 116
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Mercredi,10:15,12:15,B,2,BF B 116
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,08:00,10:00,A,3,BF B 116
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,08:00,10:00,B,3,BF B 116
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,10:15,12:15,A,4,BF B 116
+NF16,CS,6,"GB, GI, TC, HuTech, Master",Oui,TP,Jeudi,10:15,12:15,B,4,BF B 116
+PS04,CS,6,"TC, HuTech",Oui,Cours,Lundi,08:00,10:00,,,BF A 100
+PS04,CS,6,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1,BF A 403
+PS04,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2,BF A 405
+PS04,CS,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,3,BF A 403
+PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,08:00,12:00,A,1,ESCOM ES 215
+PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,08:00,12:00,B,1,ESCOM ES 215
+PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:30,18:30,B,2,ESCOM ES 215
+PS04,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:30,18:30,A,2,ESCOM ES 215
+PS04,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,B,3,ESCOM ES 215
+PS04,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:30,18:30,A,3,ESCOM ES 215
+PS10,CS,6,IM,Oui,Cours,Mardi,08:00,10:00,,,BF A 200
+PS10,CS,6,IM,Oui,TD,Mercredi,14:15,16:15,,,BF A 309
+PS10,CS,6,IM,Oui,TP,Mardi,14:15,16:15,,,PG J 102
+PS21,CS,6,"TC, HuTech",Oui,Cours,Vendredi,08:30,10:00,,,CR B 110
+PS21,CS,6,"TC, HuTech",Oui,TD,Lundi,08:00,11:00,,1,BF A 404
+PS21,CS,6,"TC, HuTech",Oui,TD,Lundi,13:00,16:00,,2,BF A 404
+PS21,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,13:15,,3,BF A 403
+PS21,CS,6,"TC, HuTech",Oui,TD,Mercredi,13:00,16:00,,4,BF A 404
+PS21,CS,6,"TC, HuTech",Oui,TD,Jeudi,13:00,16:00,,5,BF A 403
+PS21,CS,6,"TC, HuTech",Oui,TD,Jeudi,16:30,19:30,,6,BF A 403
+PS21,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,13:15,,7,BF A 403
+PS21,CS,6,"TC, HuTech",Oui,TD,Vendredi,13:00,16:00,,8,BF A 404
+PS24,CS,6,"TC, HuTech",Oui,Cours,Mercredi,08:00,10:00,,,BF A 419
+PS24,CS,6,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,,"BF A 419, BF B 113"
+PS66,CS,6,TC,Oui,Cours,Jeudi,10:15,12:15,,,BF A 202
+PS66,CS,6,TC,Oui,TD,Jeudi,14:15,16:15,,,BF A 404
+PS93,CS,4,"TC, HuTech",Oui,Cours,Lundi,14:15,16:15,,,BF A 100
+PS93,CS,4,"TC, HuTech",Oui,TD,Lundi,16:30,19:30,,1,BF A 403
+PS93,CS,4,"TC, HuTech",Oui,TD,Mardi,10:15,13:15,,2,BF A 403
+PS93,CS,4,"TC, HuTech",Oui,TD,Jeudi,16:30,19:30,,3,BF A 404
+PS93,CS,4,"TC, HuTech",Oui,TD,Vendredi,13:00,16:00,,4,BF A 405
+PS93,CS,4,"TC, HuTech",Oui,TP,Mardi,13:00,16:00,,1,SI PEP 173
+PS93,CS,4,"TC, HuTech",Oui,TP,Mardi,13:00,16:00,,2,SI PEP 173
+PS93,CS,4,"TC, HuTech",Oui,TP,Mercredi,13:00,16:00,,3,SI PEP 173
+PS93,CS,4,"TC, HuTech",Oui,TP,Mercredi,13:00,16:00,,4,SI PEP 173
+PS93,CS,4,"TC, HuTech",Oui,TP,Jeudi,13:00,16:00,,5,SI PEP 173
+PS93,CS,4,"TC, HuTech",Oui,TP,Jeudi,13:00,16:00,,6,SI PEP 173
+PS93,CS,4,"TC, HuTech",Oui,TP,Vendredi,10:15,13:15,,7,SI PEP 173
+PS93,CS,4,"TC, HuTech",Oui,TP,Vendredi,10:15,13:15,,8,SI PEP 173
+RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Lundi,16:30,18:30,,,BF A 100
+RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,10:00,,1,BF A 400
+RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,12:15,,2,BF A 400
+RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,08:00,10:00,,3,BF A 400
+RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,16:30,18:30,,4,BF A 400
+RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,5,BF A 400
+RO03,CS,6,"GI, GU, TC, HuTech, Master","GI: Oui, GU: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,14:15,16:15,,6,BF A 400
+RO04,CS,6,"GI, Master",Oui,Cours,Mardi,16:30,18:30,,,BF A 212
+RO04,CS,6,"GI, Master",Oui,TD,Mercredi,16:30,18:30,,1,BF A 419
+RO04,CS,6,"GI, Master",Oui,TD,Jeudi,08:00,10:00,,2,BF A 419
+RR01,CS,6,"GP, TC","GP: Oui, TC: Non",Cours,Lundi,10:15,12:15,,,BF A 201
+RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Mercredi,14:15,16:15,,1,BF B 217
+RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Mercredi,16:30,18:30,,2,BF A 505
+RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Jeudi,14:15,16:15,,3,BF B 217
+RR01,CS,6,"GP, TC","GP: Oui, TC: Non",TD,Jeudi,16:30,18:30,,4,BF B 113
+RR02,CS,6,GP,Oui,Cours,Mercredi,08:00,10:00,,,BF A 310
+RR02,CS,6,GP,Oui,TD,Mercredi,10:15,12:15,,1,"BF B 215, BF A 516"
+RR02,CS,6,GP,Oui,TD,Vendredi,14:15,16:15,,2,"BF B 215, BF A 602"
+SR02,CS,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mardi,10:15,12:15,,,BF A 108
+SR02,CS,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,08:00,10:00,,1,BF A 506
+SR02,CS,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,12:15,,2,BF A 506
+SR05,CS,6,GI,Oui,Cours,Mardi,08:00,10:00,,,BF A 104
+SR05,CS,6,GI,Oui,TD,Mardi,10:15,13:15,,1,BF A 307
+SR05,CS,6,GI,Oui,TD,Mardi,16:30,19:30,,2,BF A 307
+SV01,CS,6,"TC, HuTech",Oui,Cours,Jeudi,16:30,18:30,,,BF A 106
+SV01,CS,6,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF A 403
+SV01,CS,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2,BF A 404
+SV01,CS,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,B,1,BF A 607
+SV01,CS,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,A,1,BF A 607
+SV01,CS,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,B,2,BF A 607
+SV01,CS,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,A,2,BF A 607
+SV01,CS,6,"TC, HuTech",Oui,TP,Jeudi,08:00,12:00,,3,BF A 607
+SY01,CS,6,"TC, HuTech",Oui,Cours,Vendredi,10:15,12:15,,,BF A 100
+SY01,CS,6,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1,BF A 412
+SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,2,BF A 412
+SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,3,BF A 412
+SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,4,BF A 412
+SY01,CS,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,5,BF A 410
+SY01,CS,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,6,BF A 412
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,18:45,19:15,,,BF A 104
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Vendredi,10:15,12:15,,,BF A 104
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,08:00,10:00,,1,BF A 412
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,14:15,16:15,,2,BF A 412
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,08:00,10:00,,3,BF A 410
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,4,BF A 412
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mercredi,08:00,10:00,A,1,BF B 113
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mercredi,08:00,10:00,B,1,BF B 113
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:15,16:15,B,2,BF B 215
+SY02,CS,7,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:15,16:15,A,2,BF B 215
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",Cours,Lundi,08:00,10:00,,,BF A 201
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Mardi,08:00,10:00,,1,BF A 406
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Mardi,10:15,12:15,,2,BF A 406
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Jeudi,14:15,16:15,,3,BF A 405
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TD,Vendredi,08:00,10:00,,4,BF A 405
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mardi,14:30,18:30,B,1,PG J 219
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mardi,14:30,18:30,A,1,PG J 219
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,14:30,18:30,A,2,PG J 219
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,14:30,18:30,B,2,PG J 219
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Jeudi,08:00,12:00,,3,PG J 219
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Vendredi,14:30,18:30,A,4,PG J 219
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Vendredi,14:30,18:30,B,4,PG J 219
+SY04,CS,6,"IM, TC","IM: Oui, TC: Non",TP,Jeudi,08:00,12:00,,5,PG J 219
+SY06,CS,6,"GB, GI, IM",Oui,Cours,Jeudi,08:00,10:00,,,BF A 310
+SY06,CS,6,"GB, GI, IM",Oui,TD,Mercredi,10:15,12:15,,1,BF A 404
+SY06,CS,6,"GB, GI, IM",Oui,TD,Jeudi,16:30,18:30,,2,BF A 406
+SY06,CS,6,"GB, GI, IM",Oui,TP,Mercredi,16:30,19:30,B,1,BF B 216
+SY06,CS,6,"GB, GI, IM",Oui,TP,Mercredi,16:30,19:30,A,1,BF B 216
+SY06,CS,6,"GB, GI, IM",Oui,TP,Vendredi,13:15,16:15,B,2,BF B 216
+SY06,CS,6,"GB, GI, IM",Oui,TP,Vendredi,13:15,16:15,A,2,BF B 216
+SY09,CS,6,"GB, GI, Master",Oui,Cours,Mercredi,10:15,12:15,,,BF A 201
+SY09,CS,6,"GB, GI, Master",Oui,TD,Mardi,08:00,10:00,,1,BF A 509
+SY09,CS,6,"GB, GI, Master",Oui,TD,Mercredi,08:00,10:00,,2,BF A 509
+SY09,CS,6,"GB, GI, Master",Oui,TD,Jeudi,10:15,12:15,,3,BF A 509
+SY09,CS,6,"GB, GI, Master",Oui,TP,Lundi,16:30,18:30,A,1,BF A 405
+SY09,CS,6,"GB, GI, Master",Oui,TP,Mardi,14:15,16:15,B,2,BF A 602
+SY09,CS,6,"GB, GI, Master",Oui,TP,Mardi,16:30,18:30,B,3,BF A 602
+SY15,CS,6,"GI, Master",Oui,Cours,Jeudi,10:15,12:15,,,BF A 204
+SY15,CS,6,"GI, Master",Oui,TD,Jeudi,16:30,18:30,,,"BF A 307, BF A 405"
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Vendredi,08:00,10:00,,,BF A 205
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Lundi,10:15,12:15,,1,"BF A 516, BF A 515"
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mardi,10:15,12:15,,2,"BF A 516, BF A 515"
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mercredi,14:15,16:15,,3,"BF A 516, BF A 515"
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Jeudi,14:15,16:15,,4,"BF A 516, BF A 515"
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,10:15,12:15,,5,"BF A 516, BF A 515"
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,13:00,16:00,A,1,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Lundi,13:00,16:00,B,1,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,13:00,16:00,A,2,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mardi,13:00,16:00,B,2,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,10:15,13:15,A,3,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Mercredi,10:15,13:15,B,3,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,10:15,13:15,B,4,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Jeudi,10:15,13:15,A,4,CR E 101B
+TF01,CS,6,"GP, GU, IM, TC, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, Master: Oui",TP,Vendredi,13:00,16:00,,5,CR E 101B
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,08:00,10:00,,,BF A 201
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,10:00,,1,BF A 418
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,10:15,12:15,,2,BF A 418
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,14:15,16:15,,3,BF A 420
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,16:30,18:30,,4,BF A 517
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,10:15,12:15,,5,BF A 419
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,14:15,16:15,,6,BF A 419
+TF06,CS,6,"GP, GU, IM, TC, HuTech, Master","GP: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,16:30,18:30,,7,BF A 419
+TF11,CS,6,"TC, HuTech",Oui,Cours,Mardi,14:15,16:15,,,BF A 100
+TF11,CS,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1,BF A 404
+TF11,CS,6,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,2,BF A 405
+TF11,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,3,BF A 406
+TF11,CS,6,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,4,BF A 406
+TF11,CS,6,"TC, HuTech",Oui,TD,Vendredi,16:30,18:30,,5,BF A 406
+TN06,CS,6,"TC, HuTech",Oui,Cours,Vendredi,08:00,10:00,,,BF A 106
+TN06,CS,6,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1,BF A 405
+TN06,CS,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2,BF A 405
+TN06,CS,6,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,3,BF A 403
+TN06,CS,6,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,4,BF A 404
+TN06,CS,6,"TC, HuTech",Oui,TP,Lundi,14:15,18:15,A,1,BF A 411
+TN06,CS,6,"TC, HuTech",Oui,TP,Lundi,14:15,18:15,B,1,BF A 411
+TN06,CS,6,"TC, HuTech",Oui,TP,Mardi,14:15,18:15,B,2,BF A 411
+TN06,CS,6,"TC, HuTech",Oui,TP,Mardi,14:15,18:15,A,2,BF A 411
+TN06,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:15,18:15,B,3,BF A 411
+TN06,CS,6,"TC, HuTech",Oui,TP,Mercredi,14:15,18:15,A,3,BF A 411
+TN06,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,A,4,BF A 411
+TN06,CS,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,B,4,BF A 411
+UB08,CS,6,"GU, HuTech",Oui,Cours,Mardi,08:00,10:00,,,CR B 110
+UB08,CS,6,"GU, HuTech",Oui,TD,Mardi,10:15,12:15,,1,PG O 113
+UB08,CS,6,"GU, HuTech",Oui,TD,Mardi,14:15,16:15,,2,PG O 113
+UB08,CS,6,"GU, HuTech",Oui,TD,Vendredi,08:00,10:00,,3,PG O 113
+UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Vendredi,10:15,12:15,,,PG O 229
+UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Vendredi,14:15,16:15,,1,PG O 113
+UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Vendredi,16:30,18:30,,2,PG O 113
+UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,A,1,PG O 117
+UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,B,1,PG O 117
+UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,B,2,PG O 117
+UB10,CS,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,A,2,PG O 117
+XL22,CS,6,GB,Oui,Cours,Mercredi,16:30,18:30,,,BF A 106
+XL22,CS,6,GB,Oui,TD,Lundi,16:30,18:30,,1,"BF A 420, BF A 509"
+XL22,CS,6,GB,Oui,TD,Mardi,10:15,12:15,,2,"BF A 509, BF A 417"
+AI06,TM,5,GI,Oui,Cours,Mercredi,10:15,12:15,,,BF A 200
+AI06,TM,5,GI,Oui,TD,Mardi,10:15,12:15,,,BF A 304
+AI06,TM,5,GI,Oui,TP,Mardi,13:15,16:15,,,PG J 207A
+AI07,TM,4,GI,Oui,Cours,Jeudi,16:30,18:30,,,BF A 201
+AI07,TM,4,GI,Oui,TD,Mardi,08:00,10:00,,,BF A 506
+AI16,TM,4,GI,Oui,Cours,Mercredi,10:15,12:15,,,BF A 104
+AI16,TM,4,GI,Oui,TD,Jeudi,10:15,12:15,,1,BF A 505
+AI16,TM,4,GI,Oui,TD,Vendredi,10:15,12:15,,2,BF A 505
+AI18,TM,6,GI,Oui,Cours,Jeudi,08:00,10:00,,,BF A 106
+AI18,TM,6,GI,Oui,TD,Mercredi,10:15,13:15,,,BF A 304
+AI20,TM,5,GI,Oui,Cours,Mardi,10:15,12:15,,,BF A 104
+AI20,TM,5,GI,Oui,TD,Lundi,14:15,16:15,,,BF A 304
+AI20,TM,5,GI,Oui,TP,Jeudi,14:15,16:15,,,BF B 104
+AI22,TM,5,GI,Oui,Cours,Lundi,14:15,16:15,,,BF A 104
+AI22,TM,5,GI,Oui,TD,Jeudi,08:00,12:00,,,PG O 226
+AI23,TM,5,GI,Oui,Cours,Vendredi,08:00,10:00,,,BF A 100
+AI23,TM,5,GI,Oui,TD,Jeudi,13:15,16:15,,1,BF B 100
+AI23,TM,5,GI,Oui,TD,Lundi,16:30,19:30,,2,BF B 100
+AI31,TM,5,GI,Oui,Cours,Vendredi,08:00,10:00,,,BF A 104
+AI31,TM,5,GI,Oui,TD,Mercredi,13:15,16:15,,,BF B 113
+AI33,TM,4,GI,Oui,Cours,Mercredi,16:30,19:30,,,CR B 110
+AI33,TM,4,GI,Oui,TD,Mercredi,14:15,16:15,,,
+AI34,TM,5,GI,Oui,Cours,Mardi,16:30,18:30,,,BF A 200
+AI34,TM,5,GI,Oui,TD,Vendredi,08:00,10:00,,,BF A 509
+AI39,TM,6,GI,Oui,Cours,Mardi,16:30,18:30,,,BF A 202
+AI39,TM,6,GI,Oui,TP,Lundi,14:30,18:30,,,PG J 207A
+AI41,TM,4,GI,Oui,Cours,Lundi,10:15,12:15,,,BF A 100
+AI41,TM,4,GI,Oui,TD,Vendredi,14:15,16:15,,,BF A 306
+AI42,TM,5,GI,Oui,Cours,Mercredi,14:15,16:15,,,BF A 106
+AI42,TM,5,GI,Oui,TD,Lundi,16:30,19:30,,,BF B 216
+AM06,TM,6,IM,Oui,Cours,Jeudi,12:30,14:00,,,BF A 202
+AM06,TM,6,IM,Oui,TD,Vendredi,14:30,18:30,,1,PG O 112
+AM06,TM,6,IM,Oui,TD,Jeudi,14:30,18:30,,2,PG O 112
+AM09,TM,4,IM,Oui,Cours,Mardi,14:15,16:15,,,BF A 200
+AM09,TM,4,IM,Oui,TD,Mardi,16:30,18:30,,1,BF A 309
+AM09,TM,4,IM,Oui,TD,Jeudi,10:15,12:15,,2,BF A 516
+AM10,TM,5,IM,Oui,Cours,Lundi,14:15,16:15,,,BF A 106
+AM10,TM,5,IM,Oui,TD,Lundi,16:30,18:30,,1,BF A 417
+AM10,TM,5,IM,Oui,TD,Mercredi,14:15,16:15,,2,BF A 406
+AM10,TM,5,IM,Oui,TP,Mardi,08:00,12:00,,1,PG J 102
+AM10,TM,5,IM,Oui,TP,Jeudi,08:00,12:00,B,2,PG J 102
+AM10,TM,5,IM,Oui,TP,Jeudi,08:00,12:00,A,2,PG J 102
+AM10,TM,5,IM,Oui,TP,Mardi,08:00,12:00,,3,PG J 102
+AM10,TM,5,IM,Oui,TP,Jeudi,14:15,18:15,,4,PG J 102
+AM12,TM,4,IM,Oui,Cours,Mercredi,08:00,10:00,,,BF A 106
+AM12,TM,4,IM,Oui,TD,Vendredi,14:15,16:15,,,"BF B 113, BF A 401"
+AM17,TM,6,IM,Oui,Cours,Jeudi,08:00,10:00,,,BF A 104
+AM17,TM,6,IM,Oui,TD,Lundi,16:30,19:30,,1,"BF A 304, BF A 505"
+AM17,TM,6,IM,Oui,TD,Vendredi,16:30,19:30,,2,"BF A 309, BF A 505"
+AM19,TM,5,IM,Oui,Cours,Jeudi,10:15,12:15,,,BF A 206
+AM19,TM,5,IM,Oui,TD,Jeudi,14:15,18:15,,,BF A 505
+AM30,TM,6,IM,Oui,Cours,Mardi,08:00,10:00,,,PG O 229
+AM30,TM,6,IM,Oui,TD,Mercredi,14:15,16:15,,,PG O 226
+AM31,TM,5,IM,Oui,Cours,Mercredi,14:15,15:45,,,BF A 100
+AM31,TM,5,IM,Oui,TD,Mercredi,08:00,12:00,,,CR P 103
+AM35,TM,5,IM,Oui,Cours,Mardi,10:15,11:45,,,BF A 106
+AM35,TM,5,IM,Oui,TD,Vendredi,08:00,12:00,,,"CR P 103, CR P 101"
+AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,08:30,12:30,,1,"PG O 122, PG O 113"
+AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,13:30,18:00,,1,"PG O 122, PG O 113"
+AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,08:30,12:30,,2,"PG O 117, PG O 230"
+AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,13:30,18:00,,2,"PG O 117, PG O 230"
+AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,08:30,12:30,,3,"PG O 223, PG O 229"
+AP00,TM,6,"GI, GU, HuTech",Oui,Atelier,Mercredi,13:30,18:00,,3,"PG O 223, PG O 229"
+BA01,TM,6,GU,Oui,Cours,Lundi,10:15,12:15,,,PG O 230
+BA01,TM,6,GU,Oui,TD,Lundi,14:15,16:15,,1,
+BA01,TM,6,GU,Oui,TD,Lundi,16:30,18:30,,2,
+BA02,TM,6,GU,Oui,Cours,Jeudi,14:15,16:15,,,PG O 230
+BA02,TM,6,GU,Oui,TD,Jeudi,16:30,18:30,,1,PG O 230
+BA02,TM,6,GU,Oui,TD,Jeudi,18:45,20:45,,2,PG O 230
+BA04,TM,6,"GP, GU, HuTech, Master",Oui,Cours,Lundi,08:00,10:00,,,CR B 110
+BA04,TM,6,"GP, GU, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,1,PG O 117
+BA04,TM,6,"GP, GU, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,2,PG O 117
+BA07,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Lundi,10:15,12:15,,,PG O 229
+BA07,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,14:15,16:15,,1,PG O 230
+BA07,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,16:30,18:30,,2,PG O 230
+BM01,TM,6,"GB, HuTech",Oui,Cours,Vendredi,13:00,14:00,,,BF A 108
+BM01,TM,6,"GB, HuTech",Oui,Cours,Lundi,14:15,16:15,,,BF A 108
+BM01,TM,6,"GB, HuTech",Oui,TP,Mercredi,16:30,19:30,,1,
+BM01,TM,6,"GB, HuTech",Oui,TP,Mercredi,16:30,19:30,,2,
+BM01,TM,6,"GB, HuTech",Oui,TP,Mercredi,16:30,19:30,,3,
+BM02,TM,6,GB,Oui,Cours,Vendredi,10:15,12:15,,,BF A 202
+BM02,TM,6,GB,Oui,TD,Lundi,14:15,15:45,,,BF A 202
+BM02,TM,6,GB,Oui,TP,Jeudi,14:30,18:30,A,1,PG J 109
+BM02,TM,6,GB,Oui,TP,Jeudi,14:30,18:30,B,1,PG J 109
+BM02,TM,6,GB,Oui,TP,Vendredi,14:30,18:30,,2,PG J 109
+BM08,TM,6,"GB, IM",Oui,Cours,Mardi,10:15,12:15,,,BF A 202
+BM08,TM,6,"GB, IM",Oui,TD,Mardi,14:15,16:15,,,PG O 228
+BM08,TM,6,"GB, IM",Oui,TP,Vendredi,16:30,17:30,,,PG O 228
+BT02,TM,6,"GB, GP, Master",Oui,Cours,Vendredi,08:00,10:00,,,BF A 200
+BT02,TM,6,"GB, GP, Master",Oui,TD,Vendredi,14:15,16:15,,,BF A 517
+BT02,TM,6,"GB, GP, Master",Oui,TP,Mardi,16:30,19:30,,,CR E 101
+BT06,TM,6,"GB, Master",Oui,Cours,Mercredi,08:00,10:00,,,BF A 201
+BT06,TM,6,"GB, Master",Oui,TD,Mercredi,10:15,12:15,,1,BF A 417
+BT06,TM,6,"GB, Master",Oui,TD,Mercredi,16:30,18:30,,2,BF A 404
+BT06,TM,6,"GB, Master",Oui,TP,Lundi,08:00,12:00,,1,PG J 202
+BT06,TM,6,"GB, Master",Oui,TP,Vendredi,08:00,12:00,B,2,PG J 202
+BT06,TM,6,"GB, Master",Oui,TP,Vendredi,08:00,12:00,A,2,PG J 202
+BT10,TM,5,"GB, GP, Master",Oui,Cours,Jeudi,14:15,16:15,,,BF A 202
+BT10,TM,5,"GB, GP, Master",Oui,TD,Jeudi,16:30,18:30,,,"BF A 318A, BF B 217"
+BT21,TM,6,"GB, GI",Oui,Cours,Vendredi,14:15,16:15,,,BF A 212
+BT21,TM,6,"GB, GI",Oui,TD,Mercredi,08:00,10:00,,1,"BF B 215, BF A 309"
+BT21,TM,6,"GB, GI",Oui,TD,Vendredi,16:30,18:30,,2,"BF B 215, BF A 405"
+BT21,TM,6,"GB, GI",Oui,TP,Lundi,08:00,12:00,B,1,BF B 116
+BT21,TM,6,"GB, GI",Oui,TP,Lundi,08:00,12:00,A,1,BF B 116
+BT21,TM,6,"GB, GI",Oui,TP,Vendredi,08:00,12:00,A,2,BF B 116
+BT21,TM,6,"GB, GI",Oui,TP,Vendredi,08:00,12:00,B,2,BF B 116
+BT22,TM,6,"GB, Master",Oui,Cours,Lundi,10:15,12:15,,,BF A 318A
+BT22,TM,6,"GB, Master",Oui,TD,Lundi,14:15,16:15,,1,"BF A 318A, BF B 215"
+BT22,TM,6,"GB, Master",Oui,TD,Lundi,16:30,18:30,,2,"BF A 318A, BF B 215"
+CM06,TM,6,GP,Oui,TD,Mercredi,16:30,18:30,,,BF B 217
+CM08,TM,6,GP,Oui,Cours,Lundi,08:00,10:00,,,BF B 215
+CM08,TM,6,GP,Oui,TD,Lundi,10:15,12:15,,,BF B 215
+CM70,TM,3,"GP, Master",Oui,TP,Mercredi,08:00,12:00,,1,CR E 101
+CM70,TM,3,"GP, Master",Oui,TP,Mercredi,13:30,17:30,,2,CR E 101
+CM70,TM,3,"GP, Master",Oui,TP,Jeudi,13:30,17:30,,3,CR E 101
+DD02,TM,6,IM,Oui,Cours,Jeudi,10:15,12:15,,,BF A 108
+DD02,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,1,"CR P 101, CR P 103"
+DD02,TM,6,IM,Oui,TD,Mardi,10:15,12:15,,2,"CR P 101, CR P 103"
+DD02,TM,6,IM,Oui,TD,Mardi,14:15,16:15,,3,"CR P 101, CR P 103"
+DF01,TM,6,IM,Oui,Cours,Jeudi,08:00,10:00,,,BF A 104
+DF01,TM,6,IM,Oui,TD,Vendredi,08:00,10:00,,1,BF A 306
+DF01,TM,6,IM,Oui,TD,Vendredi,10:15,12:15,,2,BF A 306
+DF02,TM,6,IM,Oui,Cours,Mercredi,08:00,10:00,,,BF A 106
+DF02,TM,6,IM,Oui,TD,Vendredi,16:30,18:30,,,"BF B 113, BF A 401"
+DI03,TM,6,IM,Oui,Cours,Vendredi,14:15,15:15,,,"PG J 116, PG J 115"
+DI03,TM,6,IM,Oui,TD,Vendredi,15:15,17:15,,,"PG J 116, PG J 115"
+DI03,TM,6,IM,Oui,TP,Vendredi,17:15,18:15,,,"PG J 116, PG J 115"
+DI05,TM,6,"GU, IM, HuTech, Master",Oui,Cours,Mardi,10:15,12:15,,,BF A 200
+DI05,TM,6,"GU, IM, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,,"SI CI 207, SI CI 204"
+DI06,TM,6,"IM, HuTech, Master",Oui,Cours,Lundi,14:15,16:15,,,"PG J 116, PG J 115"
+DI06,TM,6,"IM, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,,"PG J 116, PG J 115"
+EG01,TM,6,"IM, HuTech, Master",Oui,Cours,Mercredi,14:15,16:15,,,"PG J 110, PG J 115"
+EG01,TM,6,"IM, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,1,"PG J 110, PG J 115"
+EG01,TM,6,"IM, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,2,"PG J 110, PG J 115"
+EL02,TM,6,"GU, IM, TC",Oui,Cours,Lundi,10:15,12:15,,,BF A 200
+EL02,TM,6,"GU, IM, TC",Oui,TD,Mardi,10:15,12:15,,,BF A 404
+EL02,TM,6,"GU, IM, TC",Oui,TP,Mardi,14:30,18:30,B,,CR G 124
+EL02,TM,6,"GU, IM, TC",Oui,TP,Mardi,14:30,18:30,A,,CR G 124
+EN14,TM,6,"GB, IM",Oui,Cours,Lundi,16:30,18:30,,,BF A 106
+EN14,TM,6,"GB, IM",Oui,TD,Jeudi,10:15,11:45,,,BF A 405
+EN14,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,A,,PG J 210B
+EN14,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,B,,PG J 210B
+EV01,TM,6,GP,Oui,Cours,Jeudi,08:00,10:00,,,BF A 401
+EV01,TM,6,GP,Oui,TD,Jeudi,10:15,12:15,,,BF A 401
+FE01,TM,2,"TC, HuTech",Non,Cours,Mercredi,16:30,17:30,,,BF A 206
+FE01,TM,2,"TC, HuTech",Non,TD,Mercredi,17:30,18:30,,,BF A 206
+FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Jeudi,14:15,16:15,,,BF A 106
+FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,10:15,12:15,,1,BF A 420
+FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,14:15,16:15,,2,BF A 420
+FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,16:30,18:30,,3,BF A 420
+FQ01,TM,6,"GB, GP, GI, GU, IM, TC, HuTech, Master","GB: Oui, GP: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,4,BF A 420
+GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,Cours,Lundi,10:15,12:15,,,BF A 106
+GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Lundi,13:15,16:15,,1,PG O 128
+GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Mardi,09:00,12:00,,2,"SI CI 207, SI CI 204"
+GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Jeudi,09:00,12:00,,3,"SI CI 207, SI CI 204"
+GE37,TM,6,"GB, GP, GI, GU, IM, HuTech, Master",Oui,TD,Vendredi,10:15,13:15,,4,PG O 128
+GE38,TM,6,"GB, GP, GI, GU, IM, Master",Oui,Cours,Jeudi,13:00,14:00,,,"SI CI 205, SI CI 206"
+GE38,TM,6,"GB, GP, GI, GU, IM, Master",Oui,TD,Jeudi,14:15,17:15,,,"SI CI 205, SI CI 206"
+GE39,TM,6,"GB, GP, GI, GU, IM, Master",Oui,Cours,Mercredi,13:00,14:00,,,BF A 310
+GE39,TM,6,"GB, GP, GI, GU, IM, Master",Oui,TD,Mercredi,08:45,11:45,,,"SI CI 205, SI CI 206"
+HOP3,TM,2,TC,Non,Cours,Lundi,13:00,14:00,,,BF A 106
+HOP3,TM,2,TC,Non,TD,Lundi,14:15,16:15,,1,BF A 412
+HOP3,TM,2,TC,Non,TD,Jeudi,14:15,16:15,,2,BF A 314
+HT06,TM,6,HuTech,Oui,Cours,Mardi,10:15,12:15,,,BF B 210
+HT06,TM,6,HuTech,Oui,TD,Mardi,14:15,16:15,,,BF B 210
+ICX2,TM,6,Master,Oui,Cours,Lundi,08:00,09:00,,,"SI CI 204, SI CI 207"
+ICX2,TM,6,Master,Oui,TD,Lundi,09:00,12:00,,,"SI CI 204, SI CI 207"
+IDC1,TM,6,Master,Oui,Cours,Jeudi,10:15,12:15,,,BF A 318A
+IDC1,TM,6,Master,Oui,TP,Jeudi,14:15,16:15,,,BF B 114
+IDC8,TM,6,Master,Oui,Cours,Vendredi,13:00,14:00,,,BF A 108
+IDC8,TM,6,Master,Oui,Cours,Lundi,14:15,16:15,,,BF A 108
+IDC8,TM,6,Master,Oui,TP,Mercredi,16:30,19:30,,,BF A 212
+INF1,TM,6,"TC, HuTech, Master",Oui,Cours,Mardi,16:30,18:30,,,BF A 100
+INF1,TM,6,"TC, HuTech, Master",Oui,TD,Lundi,10:15,13:15,,1,BF B 113
+INF1,TM,6,"TC, HuTech, Master",Oui,TD,Mardi,10:15,13:15,,2,BF B 113
+INF1,TM,6,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,19:30,,3,BF B 113
+INF1,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,13:15,,4,BF B 217
+INF1,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,13:00,16:00,,5,BF B 113
+INF1,TM,6,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,13:15,,6,BF B 113
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,Cours,Jeudi,08:00,10:00,,,BF A 100
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Mardi,08:00,10:00,,1,BF A 306
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Mardi,16:30,18:30,,2,BF A 306
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3,BF A 306
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,4,BF A 306
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,5,BF B 217
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TD,Lundi,08:00,10:00,,6,BF A 306
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,10:15,12:15,A,1,BF A 509
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,10:15,12:15,B,1,BF A 509
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,14:15,16:15,A,2,BF B 116
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Lundi,14:15,16:15,B,2,BF B 116
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mardi,10:15,12:15,B,3,BF B 116
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mardi,10:15,12:15,A,3,BF B 116
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,10:15,12:15,B,4,BF A 509
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,10:15,12:15,A,4,BF A 509
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,16:30,18:30,,5,BF B 116
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Jeudi,16:30,18:30,A,6,BF A 509
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Jeudi,16:30,18:30,B,6,BF A 509
+INF2,TM,6,"GB, GU, IM, TC, HuTech",Oui,TP,Mercredi,16:30,18:30,,7,BF B 116
+IS02,TM,6,"GU, IM, TC, HuTech",Oui,Cours,Vendredi,10:15,12:15,,,BF A 310
+IS02,TM,6,"GU, IM, TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1,BF A 505
+IS02,TM,6,"GU, IM, TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2,BF A 505
+IS03,TM,6,TC,Oui,Cours,Mercredi,16:30,18:30,,,BF A 202
+IS03,TM,6,TC,Oui,TD,Mardi,14:30,18:30,,,"PG O 128, PG O 122"
+IS05,TM,6,GI,Oui,Cours,Lundi,10:15,12:15,,,BF A 100
+IS05,TM,6,GI,Oui,TD,Vendredi,16:30,18:30,,,BF A 306
+IS22,TM,5,"TC, HuTech, Master",Oui,Atelier,Mercredi,18:45,20:45,,,BF A 401
+ISC6,TM,6,Master,Oui,Cours,Vendredi,08:00,10:00,,,BF A 202
+ISC6,TM,6,Master,Oui,TD,Mercredi,16:30,18:30,,,BF B 108
+ISC8,TM,6,Master,Oui,Cours,Lundi,10:15,12:15,,,BF A 206
+ISC8,TM,6,Master,Oui,TD,Lundi,13:15,16:15,,,BF B 113
+ISC9,TM,6,Master,Oui,Cours,Vendredi,14:15,16:15,,,BF A 204
+ISC9,TM,6,Master,Oui,TD,Jeudi,08:00,10:00,,,PG O 113
+ISC9,TM,6,Master,Oui,TP,Jeudi,14:15,16:15,,,PG O 113
+LO17,TM,6,GI,Oui,Cours,Vendredi,08:00,10:00,,,BF A 104
+LO17,TM,6,GI,Oui,TD,Jeudi,10:15,13:15,,1,BF B 216
+LO17,TM,6,GI,Oui,TD,Jeudi,16:30,19:30,,2,PG O 226
+LO18,TM,6,GI,Oui,Cours,Jeudi,08:00,10:00,,,BF A 106
+LO18,TM,6,GI,Oui,TD,Lundi,13:15,16:15,,,BF A 406
+LO21,TM,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Lundi,14:15,16:15,,,BF A 104
+LO21,TM,6,"GI, TC, HuTech, Master","GI: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,12:00,,,PG O 226
+LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",Cours,Mardi,10:15,12:15,,,BF A 104
+LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",TD,Jeudi,10:15,12:15,,,BF A 309
+LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",TP,Mercredi,16:30,18:30,B,,BF B 104
+LO22,TM,6,"GI, TC, Master","GI: Oui, TC: Non, Master: Oui",TP,Mercredi,16:30,18:30,A,,BF B 104
+MC05,TM,6,IM,Oui,Cours,Vendredi,14:15,16:15,,,BF A 200
+MC05,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,,BF A 309
+MC07,TM,6,IM,Oui,Cours,Jeudi,08:00,10:00,,,BF A 200
+MC07,TM,6,IM,Oui,TD,Mercredi,10:15,12:15,,,BF A 406
+MC07,TM,6,IM,Oui,TP,Mercredi,14:30,17:30,,1,CR G 110A
+MC07,TM,6,IM,Oui,TP,Vendredi,09:00,12:00,,2,CR G 110A
+MI11,TM,6,GI,Oui,Cours,Mardi,16:30,18:30,,,BF A 202
+MI11,TM,6,GI,Oui,TP,Vendredi,08:00,12:00,,1,PG J 207A
+MI11,TM,6,GI,Oui,TP,Mardi,08:00,12:00,,2,PG J 207A
+MP02,TM,6,IM,Oui,Cours,Mardi,08:00,10:00,,,PG O 229
+MP02,TM,6,IM,Oui,TD,Mercredi,14:15,16:15,,,PG O 226
+MQ04,TM,6,"GB, IM",Oui,Cours,Jeudi,10:15,12:15,,,BF A 310
+MQ04,TM,6,"GB, IM",Oui,TD,Vendredi,14:15,16:15,,,BF A 504
+MQ04,TM,6,"GB, IM",Oui,TP,Mercredi,08:00,12:00,,1,CR H 125
+MQ04,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,A,2,CR H 125
+MQ04,TM,6,"GB, IM",Oui,TP,Jeudi,14:30,18:30,B,2,CR H 125
+MQ06,TM,6,"IM, Master",Oui,Cours,Mardi,16:30,18:30,,,BF A 108
+MQ06,TM,6,"IM, Master",Oui,TD,Lundi,10:15,12:15,,1,BF A 417
+MQ06,TM,6,"IM, Master",Oui,TD,Mercredi,08:00,10:00,,2,BF A 516
+MQ06,TM,6,"IM, Master",Oui,TP,Mardi,14:15,16:15,B,1,BF B 102
+MQ06,TM,6,"IM, Master",Oui,TP,Mardi,14:15,16:15,A,1,BF B 102
+MQ06,TM,6,"IM, Master",Oui,TP,Jeudi,16:30,18:30,A,2,BF B 102
+MQ06,TM,6,"IM, Master",Oui,TP,Jeudi,16:30,18:30,B,2,BF B 102
+MQ08,TM,6,IM,Oui,Cours,Vendredi,10:15,12:15,,,BF A 200
+MQ08,TM,6,IM,Oui,TD,Lundi,16:30,18:30,,,BF A 419
+MQ08,TM,6,IM,Oui,TP,Mercredi,08:00,12:00,,,CR F 333
+MQ11,TM,6,IM,Oui,Cours,Vendredi,08:00,10:00,,,BF A 108
+MQ11,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,1,BF A 403
+MQ11,TM,6,IM,Oui,TD,Jeudi,10:15,12:15,,2,BF A 404
+MQ11,TM,6,IM,Oui,TP,Mardi,14:30,18:30,A,1,"CR H 125, BF B 108"
+MQ11,TM,6,IM,Oui,TP,Mardi,14:30,18:30,B,1,"CR H 125, BF B 108"
+MQ11,TM,6,IM,Oui,TP,Vendredi,14:30,18:30,B,2,"CR H 125, BF B 108"
+MQ11,TM,6,IM,Oui,TP,Vendredi,14:30,18:30,A,2,"CR H 125, BF B 108"
+MQ14,TM,6,IM,Oui,Cours,Mercredi,08:00,10:00,,,BF A 204
+MQ14,TM,6,IM,Oui,TD,Mardi,08:00,10:00,,,"BF A 510, BF A 517"
+MQ14,TM,6,IM,Oui,TP,Mardi,10:15,12:15,,,BF A 510
+MQ19,TM,6,IM,Oui,Cours,Lundi,08:00,10:00,,,BF A 200
+MQ19,TM,6,IM,Oui,TD,Mercredi,10:15,12:15,,,"BF A 515, BF A 418"
+MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Lundi,08:00,10:00,,,BF A 106
+MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,16:30,18:30,,1,BF A 516
+MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,2,BF A 406
+MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:30,18:30,A,1,CR F 151A
+MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,14:30,18:30,B,1,CR F 151A
+MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Vendredi,14:30,18:30,A,2,CR F 151A
+MS01,TM,6,"GB, TC, HuTech, Master","GB: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Vendredi,14:30,18:30,B,2,CR F 151A
+MS02,TM,6,"GB, IM, HuTech",Oui,Cours,Mercredi,08:00,10:00,,,BF A 108
+MS02,TM,6,"GB, IM, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF A 418
+MS02,TM,6,"GB, IM, HuTech",Oui,TD,Jeudi,16:30,18:30,,2,BF A 418
+MS02,TM,6,"GB, IM, HuTech",Oui,TP,Mardi,14:30,18:30,A,1,PG J 219
+MS02,TM,6,"GB, IM, HuTech",Oui,TP,Mardi,14:30,18:30,B,1,PG J 219
+MS02,TM,6,"GB, IM, HuTech",Oui,TP,Vendredi,14:30,18:30,B,2,PG J 219
+MS02,TM,6,"GB, IM, HuTech",Oui,TP,Vendredi,14:30,18:30,A,2,PG J 219
+MT94,TM,6,"TC, HuTech",Oui,Cours,Mercredi,08:00,10:00,,,BF A 200
+MT94,TM,6,"TC, HuTech",Oui,TD,Jeudi,13:15,16:15,,,BF A 400
+NF02,TM,6,"GB, IM, TC, HuTech",Oui,Cours,Mardi,08:30,10:00,,,BF A 108
+NF02,TM,6,"GB, IM, TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,1,BF A 417
+NF02,TM,6,"GB, IM, TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,2,BF A 417
+NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Lundi,16:30,18:30,B,1,PG J 210C
+NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Lundi,16:30,18:30,A,1,PG J 210C
+NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Mardi,16:30,18:30,B,2,PG J 210C
+NF02,TM,6,"GB, IM, TC, HuTech",Oui,TP,Mardi,16:30,18:30,A,2,PG J 210C
+NF05,TM,4,"TC, HuTech",Oui,TD,Lundi,08:00,12:00,,1,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Lundi,14:15,18:15,,2,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Mardi,08:00,12:00,,3,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Mercredi,08:00,12:00,,4,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Mercredi,14:15,18:15,,5,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Jeudi,08:00,12:00,,6,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Jeudi,14:15,18:15,,7,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Vendredi,08:00,12:00,,8,BF B 115
+NF05,TM,4,"TC, HuTech",Oui,TD,Vendredi,14:15,18:15,,9,BF B 115
+NF15,TM,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",Cours,Mercredi,14:15,16:15,,,BF A 200
+NF15,TM,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Mardi,08:00,13:00,,1,PG J 210C
+NF15,TM,6,"GB, IM, TC, Master","GB: Oui, IM: Oui, TC: Non, Master: Oui",TD,Vendredi,13:30,18:30,,2,PG J 210C
+NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Vendredi,08:00,10:00,,,BF A 100
+NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,13:15,16:15,,1,BF B 100
+NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,10:15,13:15,,2,BF B 100
+NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,10:15,13:15,,3,BF B 100
+NF18,TM,6,"GB, GI, GU, IM, TC, HuTech, Master","GB: Oui, GI: Oui, GU: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,10:15,13:15,,4,BF B 100
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mercredi,14:15,15:45,,,BF A 201
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,16:30,18:30,,1,BF B 113
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mardi,10:15,12:15,,2,BF B 215
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Jeudi,14:15,16:15,,3,BF A 509
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,10:00,,4,BF B 113
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,08:00,10:00,,1,BF B 113
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Mardi,16:30,18:30,,2,BF B 113
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Jeudi,16:30,18:30,,3,BF B 215
+NF22,TM,6,"GB, GP, IM, TC, HuTech, Master","GB: Oui, GP: Oui, IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TP,Vendredi,10:15,12:15,,4,BF B 215
+NF23,TM,3,GP,Oui,TD,Lundi,14:15,18:15,,1,BF B 217
+NF23,TM,3,GP,Oui,TD,Lundi,14:15,18:15,,2,BF B 217
+NF23,TM,3,GP,Oui,TD,Mardi,08:00,12:00,,3,BF B 217
+NF24,TM,6,GP,Oui,Cours,Mardi,14:15,15:15,,,BF A 509
+NF24,TM,6,GP,Oui,TD,Mardi,15:15,18:15,,,BF A 509
+NF26,TM,6,"GB, GI",Oui,Cours,Jeudi,16:30,18:30,,,BF A 201
+NF26,TM,6,"GB, GI",Oui,TD,Mardi,10:15,12:15,,1,BF B 216
+NF26,TM,6,"GB, GI",Oui,TD,Mardi,16:30,18:30,,2,BF B 216
+NF92,TM,6,"TC, HuTech",Oui,Cours,Jeudi,14:15,16:15,,,BF A 100
+NF92,TM,6,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,1,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,3,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,4,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Lundi,10:15,12:15,B,1,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Lundi,10:15,12:15,A,1,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Mercredi,10:15,12:15,B,2,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Mercredi,10:15,12:15,A,2,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Jeudi,10:15,12:15,B,3,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Jeudi,10:15,12:15,A,3,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Vendredi,10:15,12:15,B,4,BF B 104
+NF92,TM,6,"TC, HuTech",Oui,TP,Vendredi,10:15,12:15,A,4,BF B 104
+PRDW,TM,5,GI,Oui,TP,Jeudi,10:15,13:15,,,SI PEP 255
+PS09,TM,6,"IM, TC","IM: Oui, TC: Non",Cours,Lundi,14:15,16:15,,,BF A 106
+PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TD,Vendredi,10:15,12:15,,1,BF A 418
+PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TD,Vendredi,14:15,16:15,,2,BF A 418
+PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Lundi,08:00,12:00,A,1,PG J 102
+PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Lundi,08:00,12:00,B,1,PG J 102
+PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,08:00,12:00,,2,PG J 102
+PS09,TM,6,"IM, TC","IM: Oui, TC: Non",TP,Mercredi,08:00,12:00,,3,PG J 102
+PS90,TM,3,"TC, HuTech",Oui,Cours,Mercredi,08:00,10:00,,,BF A 100
+SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",Cours,Jeudi,08:00,10:00,,,BF A 212
+SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TD,Mardi,14:15,16:15,,,BF A 212
+SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,A,1,SI CI 103
+SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Jeudi,10:15,12:15,B,1,SI CI 103
+SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,A,2,SI CI 103
+SP11,TM,6,"GB, TC, HuTech","GB: Oui, TC: Non, HuTech: Oui",TP,Vendredi,08:00,10:00,B,2,SI CI 103
+SR03,TM,6,GI,Oui,Cours,Mercredi,14:15,16:15,,,BF A 108
+SR03,TM,6,GI,Oui,TD,Lundi,10:15,13:15,,1,BF A 506
+SR03,TM,6,GI,Oui,TD,Jeudi,10:15,13:15,,2,BF A 506
+SR03,TM,6,GI,Oui,TD,Vendredi,13:15,16:15,,3,BF A 506
+SR06,TM,6,"GI, Master",Oui,Cours,Mercredi,16:30,19:30,,,CR B 110
+SR06,TM,6,"GI, Master",Oui,TD,Vendredi,14:15,16:15,,1,BF A 307
+SR06,TM,6,"GI, Master",Oui,TD,Vendredi,16:30,18:30,,2,BF A 307
+SR06,TM,6,"GI, Master",Oui,TD,Vendredi,10:15,12:15,,3,BF A 307
+SR09,TM,5,GI,Oui,Atelier,Lundi,08:00,12:00,,,BF A 309
+SR10,TM,5,GI,Oui,Cours,Mercredi,10:15,12:15,,,BF A 104
+SR10,TM,5,GI,Oui,TD,Mardi,14:15,16:15,,1,BF B 216
+SR10,TM,5,GI,Oui,TD,Mercredi,16:30,18:30,,2,BF B 215
+SR10,TM,5,GI,Oui,TD,Vendredi,16:30,18:30,,3,BF A 509
+SU01,TM,6,"TC, HuTech",Oui,Cours,Mardi,08:00,10:00,,,PG O 230
+SU01,TM,6,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1,PG O 223
+SU01,TM,6,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2,PG O 223
+SU01,TM,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,3,PG O 223
+SV02,TM,6,"TC, HuTech",Oui,Cours,Mercredi,10:15,12:15,,,BF A 100
+SV02,TM,6,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,1,BF A 404
+SV02,TM,6,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2,BF A 403
+SV02,TM,6,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3,BF A 403
+SV02,TM,6,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,4,BF A 404
+SV02,TM,6,"TC, HuTech",Oui,TP,Lundi,08:00,12:00,B,1,"BF A 601, BF A 616"
+SV02,TM,6,"TC, HuTech",Oui,TP,Lundi,08:00,12:00,A,1,"BF A 601, BF A 616"
+SV02,TM,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,B,2,"BF A 601, BF A 602"
+SV02,TM,6,"TC, HuTech",Oui,TP,Mardi,08:00,12:00,A,2,"BF A 601, BF A 602"
+SV02,TM,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,B,3,"BF A 601, BF A 304"
+SV02,TM,6,"TC, HuTech",Oui,TP,Jeudi,14:15,18:15,A,3,"BF A 601, BF A 304"
+SV02,TM,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,A,4,"BF A 601, BF A 602"
+SV02,TM,6,"TC, HuTech",Oui,TP,Vendredi,08:00,12:00,B,4,"BF A 601, BF A 602"
+SY12,TM,6,"IM, Master",Oui,Cours,Mardi,14:15,16:15,,,BF A 200
+SY12,TM,6,"IM, Master",Oui,TD,Mardi,16:30,18:30,,1,BF A 309
+SY12,TM,6,"IM, Master",Oui,TD,Jeudi,10:15,12:15,,2,BF A 516
+SY28,TM,6,GI,Oui,Cours,Mardi,16:30,18:30,,,BF A 200
+SY28,TM,6,GI,Oui,TD,Vendredi,08:00,10:00,,,BF A 509
+SY31,TM,6,"GI, TC","GI: Oui, TC: Non",Cours,Mercredi,10:15,12:15,,,BF A 200
+SY31,TM,6,"GI, TC","GI: Oui, TC: Non",TD,Mardi,16:30,18:30,,,"BF A 405, BF B 215"
+SY31,TM,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,13:15,16:15,A,,PG J 207A
+SY31,TM,6,"GI, TC","GI: Oui, TC: Non",TP,Jeudi,13:15,16:15,B,,PG J 207A
+SY32,TM,6,"GI, Master",Oui,Cours,Mercredi,14:15,16:15,,,BF A 106
+SY32,TM,6,"GI, Master",Oui,TD,Lundi,10:15,13:15,,,BF B 216
+TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",Cours,Lundi,08:00,10:00,,,BF A 205
+TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",Cours,Mardi,18:45,20:45,,,BF A 104
+TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Mercredi,08:00,10:00,,1,BF A 517
+TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Mercredi,10:15,12:15,,2,BF A 517
+TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,14:15,16:15,,3,BF A 420
+TF14,TM,6,"GB, GP, TC, Master","GB: Oui, GP: Oui, TC: Non, Master: Oui",TD,Jeudi,16:30,18:30,,4,BF A 420
+TF70,TM,6,GP,Oui,Cours,Jeudi,08:00,10:00,,,BF A 418
+TF70,TM,6,GP,Oui,TD,Jeudi,10:15,12:15,,,BF A 418
+TF71,TM,6,"GP, Master",Oui,Cours,Mardi,08:00,10:00,,,BF A 310
+TF71,TM,6,"GP, Master",Oui,TD,Mardi,10:15,12:15,,,BF A 418
+TF72,TM,6,"GP, Master",Oui,Cours,Mardi,08:00,10:00,,,"BF A 310, BF A 202"
+TF72,TM,6,"GP, Master",Oui,TD,Mercredi,08:00,10:00,,,BF A 518
+TM02,TM,5,TC,Oui,TD,Mercredi,08:00,10:00,,,SI CI 103
+TM02,TM,5,TC,Oui,TP,Mercredi,10:15,12:15,,,SI CI 103
+TN01,TM,6,"TC, HuTech",Oui,Cours,Vendredi,16:45,17:45,,,CR B 110
+TN01,TM,6,"TC, HuTech",Oui,TD,Lundi,08:00,11:00,,1,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Vendredi,08:00,11:00,,10,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Vendredi,13:00,16:00,,11,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Lundi,13:00,16:00,,2,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Lundi,16:30,19:30,,3,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Mardi,13:00,16:00,,4,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Mercredi,08:00,11:00,,5,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Mercredi,13:00,16:00,,6,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Mercredi,16:30,19:30,,7,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Jeudi,08:00,11:00,,8,BF A 510
+TN01,TM,6,"TC, HuTech",Oui,TD,Jeudi,13:00,16:00,,9,BF A 510
+TN02,TM,6,"IM, TC, HuTech",Oui,Cours,Mardi,08:00,09:00,,,BF A 100
+TN02,TM,6,"IM, TC, HuTech",Oui,TD,Mardi,09:15,12:15,,1,BF A 512
+TN02,TM,6,"IM, TC, HuTech",Oui,TD,Mardi,13:00,16:00,,2,BF A 512
+TN02,TM,6,"IM, TC, HuTech",Oui,TD,Mercredi,10:15,13:15,,3,BF A 512
+TN02,TM,6,"IM, TC, HuTech",Oui,TD,Jeudi,10:15,13:15,,4,BF A 512
+TN02,TM,6,"IM, TC, HuTech",Oui,TD,Jeudi,14:15,17:15,,5,BF A 512
+TN03,TM,6,"TC, HuTech, Master",Oui,Cours,Mardi,10:15,11:15,,,BF A 205
+TN03,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,09:00,,1,BF A 405
+TN03,TM,6,"TC, HuTech, Master",Oui,TD,Jeudi,09:00,10:00,,2,BF A 405
+TN03,TM,6,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,11:15,,3,BF A 405
+TN03,TM,6,"TC, HuTech, Master",Oui,TP,Mercredi,08:15,12:15,,1,GRENET MG GRENET
+TN03,TM,6,"TC, HuTech, Master",Oui,TP,Mercredi,14:15,18:15,,2,GRENET MG GRENET
+TN04,TM,4,"TC, HuTech",Oui,TP,Lundi,08:15,12:15,,1,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Vendredi,13:30,17:30,,10,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Lundi,13:30,17:30,,2,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Mardi,08:15,12:15,,3,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Mardi,13:30,17:30,,4,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Mercredi,08:15,12:15,,5,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Mercredi,13:30,17:30,,6,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Jeudi,08:15,12:15,,7,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Jeudi,13:30,17:30,,8,CR M 101
+TN04,TM,4,"TC, HuTech",Oui,TP,Vendredi,08:15,12:15,,9,CR M 101
+TN08,TM,6,"IM, Master",Oui,Cours,Mardi,14:15,16:15,,,"PG J 116, PG J 115"
+TN08,TM,6,"IM, Master",Oui,TP,Mardi,16:15,18:15,,,"PG J 116, PG J 115"
+TN12,TM,6,"IM, Master",Oui,Cours,Mardi,08:30,10:00,,,BF A 201
+TN12,TM,6,"IM, Master",Oui,TD,Lundi,08:00,12:00,,1,BF B 108
+TN12,TM,6,"IM, Master",Oui,TD,Lundi,14:30,18:30,,2,PG O 112
+TN12,TM,6,"IM, Master",Oui,TD,Mardi,14:30,18:30,,3,PG O 112
+TN12,TM,6,"IM, Master",Oui,TD,Jeudi,08:00,12:00,,4,PG O 112
+TN12,TM,6,"IM, Master",Oui,TD,Jeudi,14:15,18:15,,5,BF B 108
+TN13,TM,6,IM,Oui,Cours,Mercredi,14:15,15:45,,,BF A 100
+TN13,TM,6,IM,Oui,TD,Lundi,14:30,18:30,,1,CR P 103
+TN13,TM,6,IM,Oui,TD,Jeudi,14:30,18:30,,2,CR P 103
+TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",Cours,Mardi,16:30,18:00,,,BF A 104
+TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,08:00,12:00,,1,PG O 228
+TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Lundi,14:30,18:30,,2,PG O 228
+TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Mercredi,14:30,18:30,,3,PG O 228
+TN20,TM,6,"IM, TC, HuTech, Master","IM: Oui, TC: Non, HuTech: Oui, Master: Oui",TD,Vendredi,08:00,12:00,,4,PG O 228
+TN24,TM,6,IM,Oui,Cours,Mardi,10:15,11:45,,,BF A 106
+TN24,TM,6,IM,Oui,TD,Lundi,08:00,12:00,,1,"CR P 103, CR P 101"
+TN24,TM,6,IM,Oui,TD,Jeudi,08:00,12:00,,2,"CR P 103, CR P 101"
+TN24,TM,6,IM,Oui,TD,Vendredi,14:30,18:30,,3,"CR P 103, CR P 101"
+TN30,TM,3,IM,Oui,Cours,Mercredi,10:15,12:15,,,BF A 310
+TR91,TM,2,"TC, HuTech",Oui,Cours,Mercredi,16:30,18:30,,,BF A 200
+TR91,TM,2,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,,BF A 406
+TS01,TM,6,"GB, GP, HuTech, Master",Oui,Cours,Mardi,14:15,16:15,,,BF A 201
+TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,1,BF A 406
+TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,2,BF A 420
+TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,3,BF A 420
+TS01,TM,6,"GB, GP, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,4,BF A 420
+TSN2,TM,5,"GB, HuTech",Oui,TP,Mercredi,16:30,18:30,,,SI CI 103
+UB01,TM,6,"GU, HuTech",Oui,Cours,Jeudi,10:15,12:15,,,BF A 106
+UB01,TM,6,"GU, HuTech",Oui,TD,Jeudi,14:15,16:15,,1,PG O 122
+UB01,TM,6,"GU, HuTech",Oui,TD,Jeudi,16:30,18:30,,2,PG O 122
+UB03,TM,6,GU,Oui,Cours,Lundi,08:00,10:00,,,PG O 229
+UB03,TM,6,GU,Oui,TD,Lundi,10:15,12:15,,1,PG O 113
+UB03,TM,6,GU,Oui,TD,Lundi,14:15,16:15,,2,PG O 113
+UB06,TM,6,GU,Oui,Cours,Jeudi,10:15,12:15,,,PG O 229
+UB06,TM,6,GU,Oui,TD,Jeudi,14:15,16:15,,1,PG O 229
+UB06,TM,6,GU,Oui,TD,Jeudi,16:30,18:30,,2,PG O 229
+UR03,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Lundi,16:30,18:30,,,PG O 229
+UR03,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,08:00,10:00,,1,PG O 223
+UR03,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Lundi,14:15,16:15,,2,PG O 223
+UR05,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",Cours,Mardi,10:15,12:15,,,PG O 230
+UR05,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Mardi,14:15,16:15,,1,PG O 117
+UR05,TM,6,"GU, TC, HuTech","GU: Oui, TC: Non, HuTech: Oui",TD,Mardi,16:30,18:30,,2,PG O 117
+UXD1,TM,6,Master,Oui,Cours,Lundi,13:00,14:00,,,"SI CI 205, SI CI 206"
+UXD1,TM,6,Master,Oui,TD,Lundi,14:00,17:00,,,"SI CI 206, SI CI 205"
+UXD1,TM,6,Master,Oui,TP,Lundi,17:00,18:00,,,"SI CI 206, SI CI 205"
+AR03,TSH,4,"TC, HuTech",Oui,Cours,Mardi,09:00,10:00,,,BF A 204
+AR03,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,,BF A 204
+AR04,TSH,4,HuTech,Oui,Cours,Jeudi,10:15,12:15,,,BF A 212
+AR04,TSH,4,HuTech,Oui,TD,Jeudi,14:15,16:15,,1,BF A 616
+AR04,TSH,4,HuTech,Oui,TD,Jeudi,16:30,18:30,,2,BF A 616
+AS01,TSH,4,HuTech,Oui,TD,Mardi,10:15,14:00,,,BF A 616
+AV01,TSH,4,"TC, HuTech, Master",Oui,Cours,Vendredi,12:45,13:45,,,BF A 200
+AV01,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,08:00,10:00,,1,BF B 114
+AV01,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,2,BF B 114
+DD01,TSH,4,"TC, HuTech, Master",Oui,Cours,Samedi,08:30,12:30,,,
+DI01,TSH,4,"TC, HuTech, Master",Oui,Cours,Vendredi,10:15,12:15,,,"BF A 106, PG J 110, PG J 115, PG J 116"
+DI02,TSH,4,"TC, HuTech, Master",Oui,Cours,Jeudi,08:00,10:00,,,PG O 229
+DI02,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,1,"PG J 116, PG J 115"
+DI02,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,2,"PG J 116, PG J 115"
+DI02,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,16:30,18:30,,3,"PG J 116, PG J 115"
+DS01,TSH,4,Master,Oui,Cours,Vendredi,13:00,14:00,,,
+DS01,TSH,4,Master,Oui,TP,Vendredi,14:15,16:15,,1,PG J 102
+DS01,TSH,4,Master,Oui,TP,Vendredi,16:30,18:30,,2,PG J 102
+EI02,TSH,4,,,Cours,Vendredi,13:00,14:00,,,BF A 318A
+EI02,TSH,4,,,TD,Vendredi,08:00,10:00,,1,BF A 616
+EI02,TSH,4,,,TD,Vendredi,10:15,12:15,,2,BF A 616
+EI03,TSH,4,"HuTech, Master",Oui,Cours,Mardi,09:00,10:00,,,BF A 206
+EI03,TSH,4,"HuTech, Master",Oui,TD,Mardi,10:15,12:15,,1,BF A 309
+EI03,TSH,4,"HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2,BF A 309
+EI04,TSH,4,HuTech,Oui,Cours,Lundi,12:45,13:45,,,PG O 229
+EI04,TSH,4,HuTech,Oui,TD,Lundi,14:15,16:15,,1,"SI CI 204, SI CI 207"
+EI04,TSH,4,HuTech,Oui,TD,Lundi,16:30,18:30,,2,"SI CI 204, SI CI 207"
+EI05,TSH,4,HuTech,Oui,Cours,Mardi,12:45,13:45,,,BF A 412
+EI05,TSH,4,HuTech,Oui,TD,Mardi,14:15,16:15,,,BF A 412
+EI06,TSH,4,"TC, HuTech",Oui,Cours,Mercredi,16:30,17:30,,,BF A 204
+EI06,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,,BF A 419
+GE10,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,,BF A 100
+GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,1,BF A 517
+GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,2,BF A 517
+GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,3,BF A 419
+GE10,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,4,BF A 419
+GE13,TSH,4,"TC, HuTech",Oui,Cours,Lundi,13:00,14:00,,,BF A 206
+GE13,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF A 206
+GE13,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2,BF A 206
+GE15,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 201
+GE15,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1,BF A 616
+GE15,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2,BF A 616
+GE20,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,,BF A 106
+GE20,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1,BF A 602
+GE20,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2,BF A 602
+GE21,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 202
+GE21,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,1,BF A 420
+GE21,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2,BF A 420
+GE22,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,,BF A 100
+GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1,BF A 309
+GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,2,BF A 309
+GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,3,BF A 616
+GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,4,BF A 314
+GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,5,BF A 314
+GE22,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,6,BF A 616
+GE24,TSH,4,"TC, HuTech, Master",Oui,Cours,Jeudi,13:00,14:00,,,CR B 110
+GE24,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,1,"SI CI 204, SI CI 207"
+GE24,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,2,"SI CI 204, SI CI 207"
+GE26,TSH,4,"HuTech, Master",Oui,Cours,Mardi,09:00,10:00,,,BF A 212
+GE26,TSH,4,"HuTech, Master",Oui,TD,Mardi,10:15,12:15,,,BF A 212
+GE28,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,08:00,10:00,,,BF A 108
+GE28,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,11:15,,1,BF A 602
+GE28,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,11:15,12:15,,2,BF A 602
+GE36,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,,BF A 108
+GE36,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1,BF A 518
+GE36,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2,BF A 417
+GE36,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,3,BF A 417
+HE01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 100
+HE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1,BF A 516
+HE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2,BF A 516
+HE03,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 108
+HE03,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1,BF A 419
+HE03,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2,BF A 419
+HT01,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,09:15,11:15,,,BF A 206
+HT01,TSH,4,"HuTech, Master",Oui,TD,Mercredi,11:15,12:15,,,BF A 206
+HT03,TSH,4,HuTech,Oui,Cours,Mercredi,13:15,16:15,,,BF A 318A
+IC01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 204
+IC01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1,BF A 517
+IC01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2,BF A 517
+IC03,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,,BF A 200
+IC03,TSH,4,"HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1,BF A 418
+IC03,TSH,4,"HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2,BF A 418
+ICX7,TSH,4,Master,Oui,Cours,Mercredi,09:00,10:00,,,BF A 602
+ICX7,TSH,4,Master,Oui,TD,Mercredi,10:15,12:15,,,BF A 602
+IDC4,TSH,4,Master,Oui,Cours,Mercredi,09:00,10:00,,,BF A 616
+IDC4,TSH,4,Master,Oui,TD,Mercredi,10:15,12:15,,,BF A 616
+IS10,TSH,4,TC,Oui,TD,Mercredi,16:30,19:30,,,
+IS23,TSH,5,"TC, HuTech, Master",Oui,Atelier,Mercredi,18:45,20:45,,,BF A 403
+ISC7,TSH,4,Master,Oui,Cours,Mardi,16:30,18:30,,,BF A 204
+LA00,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,,BF C 203
+LA01,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,,BF C 211
+LA02,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,,BF C 211
+LA03,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1,BF C 211
+LA03,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,2,BF C 211
+LA03,TSH,4,"TC, HuTech",Oui,TD,Vendredi,08:00,10:00,,3,BF C 211
+LA04,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,,BF C 211
+LA04,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,11:15,,,BF C 211
+LA11,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,,BF C 207
+LA11,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,13:00,14:00,,,BF C 207
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,1,BF C 111
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,2,BF C 211
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,3,BF B 214
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,4,BF C 104
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,5,BF C 211
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,6,BF C 104
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,7,BF C 111
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,8,BF C 207
+LA12,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,9,BF C 107
+LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1,BF C 207
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,10,BF C 104
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,11,BF A 414
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,16:30,18:30,,12,BF C 207
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,13,BF C 107
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,14,BF C 107
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,15,BF C 104
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,16,BF C 107
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mercredi,16:30,18:30,,17,BF C 107
+LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,08:00,10:00,,18,BF A 414
+LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,19,BF A 414
+LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,2,BF B 213
+LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,20,BF C 114
+LA13,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,21,BF A 414
+LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,22,BF C 104
+LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,23,BF C 114
+LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,24,BF C 114
+LA13,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,25,BF C 104
+LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,3,BF C 111
+LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,4,BF C 207
+LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,5,BF C 104
+LA13,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,6,BF C 107
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,7,BF C 207
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,8,BF C 104
+LA13,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,9,BF C 207
+LA14,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,,BF A 104
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,1,BF A 413
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,2,BF A 413
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,3,BF A 413
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,4,BF B 214
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,5,BF A 518
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,6,BF C 107
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,7,BF C 107
+LA14,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,8,BF C 111
+LA15,TSH,4,,,TD,Lundi,14:15,16:15,,1,BF C 114
+LA15,TSH,4,,,TD,Mardi,14:15,16:15,,2,BF C 104
+LA20,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1,BF C 200
+LA20,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,2,BF C 201
+LA21,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF B 214
+LA21,TSH,4,"TC, HuTech",Oui,TD,Lundi,16:30,18:30,,2,BF B 214
+LA21,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3,BF B 214
+LA21,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,4,BF B 214
+LA21,TSH,4,"TC, HuTech",Oui,TD,Jeudi,16:30,18:30,,5,BF B 214
+LA21,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,6,BF B 214
+LA21,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,7,BF B 214
+LA22,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1,BF B 213
+LA22,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2,BF B 213
+LA22,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,3,BF B 213
+LA22,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,4,BF B 213
+LA22,TSH,4,"TC, HuTech",Oui,TD,Jeudi,14:15,16:15,,5,BF B 213
+LA23,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF B 213
+LA23,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,2,BF C 111
+LA23,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,3,BF C 111
+LA24,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,,BF B 213
+LA24,TSH,4,"TC, HuTech",Oui,TD,Mardi,13:00,14:00,,,BF B 213
+LA91,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,,BF C 207
+LA91,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,,BF C 207
+LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,08:00,10:00,,1,BF C 107
+LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,08:00,10:00,,2,BF C 207
+LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,3,BF C 207
+LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,10:00,,1,BF C 207
+LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,08:00,10:00,,2,BF C 207
+LA92,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,10:00,,3,BF C 211
+LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,1,BF A 414
+LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,2,BF A 414
+LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,08:00,10:00,,3,BF C 104
+LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,11:15,,1,BF C 200
+LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,11:15,12:15,,2,BF C 200
+LA93,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,17:30,18:30,,3,BF C 200
+LA94,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,,BF A 414
+LA95,TSH,4,"TC, Master",Oui,TD,Mardi,09:00,10:00,,,BF A 414
+LB04,TSH,4,HuTech,Oui,TD,Mardi,16:30,18:30,,,BF C 211
+LB04,TSH,4,HuTech,Oui,TD,Mercredi,11:15,12:15,,,BF C 211
+LB24,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,,BF C 200
+LB24,TSH,4,"TC, HuTech",Oui,TD,Mardi,13:00,14:00,,,BF C 111
+LC14,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 104
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,08:00,10:00,,1,BF B 214
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,10,BF C 107
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,12:15,,2,BF B 214
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,3,BF C 200
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,4,BF C 200
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,5,BF A 413
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,6,BF A 413
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,12:15,,7,BF C 104
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,8,BF C 111
+LC14,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,9,BF C 111
+LC72,TSH,4,Master,Oui,TD,Vendredi,10:15,12:15,,,BF A 414
+LC73,TSH,4,Master,Oui,TD,Vendredi,14:15,16:15,,,BF A 414
+LC74,TSH,4,Master,Oui,TD,Vendredi,08:00,10:00,,,BF C 107
+LD14,TSH,4,Master,Oui,TD,Lundi,10:15,12:15,,1,BF C 211
+LD14,TSH,4,Master,Oui,TD,Lundi,10:15,12:15,,2,BF A 414
+LD14,TSH,4,Master,Oui,TD,Mardi,10:15,12:15,,3,BF C 107
+LD14,TSH,4,Master,Oui,TD,Mardi,14:15,16:15,,4,BF C 107
+LD14,TSH,4,Master,Oui,TP,Jeudi,13:00,14:00,,1,BF A 314
+LD14,TSH,4,Master,Oui,TP,Jeudi,13:00,14:00,,2,BF A 404
+LG30,TSH,4,"TC, HuTech",Oui,TD,Mardi,08:00,10:00,,1,BF C 203
+LG30,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,2,BF C 203
+LG31,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1,BF C 201
+LG31,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2,BF C 201
+LG32,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,,BF C 203
+LG33,TSH,4,TC,Oui,TD,Mercredi,16:30,18:30,,,BF C 203
+LG40,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1,BF C 111
+LG40,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,2,BF C 111
+LG41,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,,BF C 111
+LG42,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,,BF C 211
+LG50,TSH,4,"TC, HuTech",Oui,TD,Mercredi,08:00,10:00,,1,BF C 201
+LG50,TSH,4,"TC, HuTech",Oui,TD,Mercredi,10:15,12:15,,2,BF C 201
+LG50,TSH,4,"TC, HuTech",Oui,TD,Vendredi,10:15,12:15,,3,BF B 213
+LG50,TSH,4,"TC, HuTech",Oui,TD,Vendredi,14:15,16:15,,4,BF B 213
+LG51,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,1,BF C 203
+LG51,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,2,BF C 114
+LG52,TSH,4,"TC, HuTech",Oui,TD,Mercredi,14:15,16:15,,,BF C 207
+LG53,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,,BF C 203
+LG60,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,1,BF C 200
+LG60,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,2,BF C 200
+LG61,TSH,4,"TC, HuTech",Oui,TD,Lundi,08:00,10:00,,,BF C 200
+LG62,TSH,4,"TC, HuTech",Oui,TD,Lundi,10:15,12:15,,,BF C 201
+LG63,TSH,4,"TC, HuTech",Oui,TD,Lundi,14:15,16:15,,,BF C 201
+LH13,TSH,4,,,TD,Lundi,08:00,10:00,,1,BF C 107
+LH13,TSH,4,,,TD,Lundi,10:15,12:15,,2,BF C 107
+LH14,TSH,4,,,TD,Jeudi,14:15,16:15,,1,BF A 413
+LH14,TSH,4,,,TD,Jeudi,16:30,18:30,,2,BF A 413
+LH15,TSH,4,,,Cours,Jeudi,13:00,14:00,,,BF A 200
+LH15,TSH,4,,,TD,Lundi,10:15,12:15,,1,BF C 104
+LH15,TSH,4,,,TD,Lundi,14:15,16:15,,2,BF C 104
+LH16,TSH,4,,,TD,Lundi,10:15,12:15,,1,BF C 111
+LH16,TSH,4,,,TD,Lundi,14:15,16:15,,2,BF C 107
+LH17,TSH,4,,,Cours,Mardi,13:00,14:00,,,BF A 200
+LH17,TSH,4,,,TD,Lundi,10:15,12:15,,1,BF C 114
+LH17,TSH,4,,,TD,Lundi,16:30,18:30,,2,BF C 114
+LH20,TSH,4,,,TD,Jeudi,14:15,16:15,,,BF C 201
+LH20,TSH,4,,,TD,Mercredi,13:00,14:00,,,BF C 201
+LH21,TSH,4,,,TD,Mercredi,10:15,12:15,,,BF B 214
+LH21,TSH,4,,,TD,Mercredi,13:00,14:00,,,BF B 214
+MG02,TSH,4,,,Cours,Jeudi,13:00,14:00,,,BF A 206
+MG02,TSH,4,,,TD,Jeudi,14:15,16:15,,,BF A 418
+MU01,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,,BF A 109
+MU02,TSH,8,,,TD,Jeudi,14:15,16:15,,,BF B 210
+MU03,TSH,4,"TC, HuTech",Oui,TD,Jeudi,10:15,12:15,,,BF A 109
+PH01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,09:00,10:00,,,BF A 518
+PH01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,10:15,12:15,,,BF A 518
+PH02,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,,BF A 602
+PH02,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,,BF A 602
+PH03,TSH,4,"TC, HuTech, Master",Oui,Cours,Jeudi,08:00,10:00,,,BF A 108
+PH03,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,10:15,11:15,,1,BF A 602
+PH03,TSH,4,"TC, HuTech, Master",Oui,TD,Jeudi,11:15,12:15,,2,BF A 602
+PH04,TSH,4,"TC, HuTech, Master",Oui,Cours,Vendredi,14:15,16:15,,,BF A 206
+PH04,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,16:30,17:30,,1,BF A 602
+PH04,TSH,4,"TC, HuTech, Master",Oui,TD,Vendredi,17:30,18:30,,2,BF A 602
+PH09,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,10:15,12:15,,,BF A 108
+PH09,TSH,4,"HuTech, Master",Oui,TD,Mercredi,09:00,10:00,,1,BF A 400
+PH09,TSH,4,"HuTech, Master",Oui,TD,Mercredi,12:30,13:30,,2,BF A 400
+PH11,TSH,4,"TC, HuTech",Oui,Cours,Mardi,09:00,10:00,,,BF A 205
+PH11,TSH,4,"TC, HuTech",Oui,TD,Mardi,10:15,12:15,,1,BF A 504
+PH11,TSH,4,"TC, HuTech",Oui,TD,Mardi,14:15,16:15,,2,BF A 504
+PH13,TSH,4,HuTech,Oui,Cours,Jeudi,09:00,10:00,,,BF B 210
+PH13,TSH,4,HuTech,Oui,TD,Jeudi,10:15,12:15,,,BF B 210
+SA12,TSH,4,TC,Oui,TD,Jeudi,13:15,16:15,,1,BF A 401
+SA12,TSH,4,TC,Oui,TD,Jeudi,16:30,19:30,,2,BF A 401
+SC11,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,09:00,10:00,,,SI PEP 255
+SC11,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,,SI PEP 255
+SC12,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,14:15,16:15,,,BF A 202
+SC12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,17:30,,1,BF A 417
+SC12,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,17:30,18:30,,2,BF A 417
+SC21,TSH,4,"TC, HuTech",Oui,Cours,Mardi,14:15,16:15,,,BF A 104
+SC21,TSH,4,"TC, HuTech",Oui,TD,Mardi,16:30,17:30,,1,BF A 420
+SC21,TSH,4,"TC, HuTech",Oui,TD,Mardi,17:30,18:30,,2,BF A 420
+SC23,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 318A
+SC23,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,,BF A 318A
+SC24,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,09:00,10:00,,,BF A 318A
+SC24,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,10:15,12:15,,,BF B 210
+SC25,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 310
+SC25,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1,BF A 418
+SC25,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2,BF A 418
+SC26,TSH,4,TC,Oui,Cours,Mardi,12:45,13:45,,,BF A 205
+SC26,TSH,4,TC,Oui,TD,Mardi,14:15,16:15,,1,BF A 314
+SC26,TSH,4,TC,Oui,TD,Mardi,16:30,18:30,,2,BF A 314
+SI02,TSH,4,"HuTech, Master",Oui,Cours,Vendredi,09:00,10:00,,,BF A 204
+SI02,TSH,4,"HuTech, Master",Oui,TD,Vendredi,10:15,12:15,,1,BF B 210
+SI02,TSH,4,"HuTech, Master",Oui,TD,Vendredi,14:15,16:15,,2,BF B 210
+SI02,TSH,4,"HuTech, Master",Oui,TD,Vendredi,16:30,18:30,,3,BF B 210
+SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,13:15,,1,BF A 400
+SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,10:15,13:15,,2,BF A 401
+SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,13:15,16:15,,3,BF A 400
+SI11,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,13:15,16:15,,4,BF A 401
+SI14,TSH,4,HuTech,Oui,TD,Mardi,10:15,12:15,,1,BF C 114
+SI14,TSH,4,HuTech,Oui,TD,Mardi,14:15,16:15,,2,BF C 114
+SI14,TSH,4,HuTech,Oui,TD,Mardi,16:30,18:30,,3,BF C 114
+SI14,TSH,4,HuTech,Oui,TD,Mercredi,10:15,12:15,,4,BF C 114
+SI14,TSH,4,HuTech,Oui,TD,Mardi,12:30,13:30,,1,BF C 104
+SI14,TSH,4,HuTech,Oui,TD,Mercredi,13:00,14:00,,2,BF C 104
+SI14,TSH,4,HuTech,Oui,TD,Jeudi,13:00,14:00,,3,BF C 104
+SI14,TSH,4,HuTech,Oui,TD,Vendredi,13:00,14:00,,4,BF C 111
+SI20,TSH,4,"HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,,BF A 108
+SI20,TSH,4,"HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1,BF A 518
+SI20,TSH,4,"HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2,BF A 518
+SI24,TSH,4,"TC, HuTech, Master","TC: Oui, HuTech: Oui, Master: Non",Cours,Lundi,13:00,14:00,,,PG O 230
+SI24,TSH,4,"TC, HuTech, Master","TC: Oui, HuTech: Oui, Master: Non",TD,Lundi,14:15,16:15,,1,PG O 226
+SI24,TSH,4,"TC, HuTech, Master","TC: Oui, HuTech: Oui, Master: Non",TD,Mardi,14:15,16:15,,2,PG O 226
+SI28,TSH,4,"HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 106
+SI28,TSH,4,"HuTech, Master",Oui,TD,Lundi,09:00,12:00,,1,BF B 114
+SI28,TSH,4,"HuTech, Master",Oui,TD,Lundi,14:15,17:15,,2,BF B 114
+SI28,TSH,4,"HuTech, Master",Oui,TD,Mardi,09:00,12:00,,3,BF B 114
+SI28,TSH,4,"HuTech, Master",Oui,TD,Mardi,14:15,17:15,,4,BF B 114
+SO04,TSH,4,"TC, HuTech, Master",Oui,Cours,Lundi,13:00,14:00,,,BF A 104
+SO04,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1,BF A 616
+SO04,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,16:30,18:30,,2,BF A 616
+SO06,TSH,4,"HuTech, Master",Oui,Cours,Jeudi,16:30,17:30,,,BF A 602
+SO06,TSH,4,"HuTech, Master",Oui,TD,Jeudi,14:15,16:15,,,BF A 602
+SO08,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,13:00,14:00,,,BF A 206
+SO08,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,1,BF A 518
+SO08,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,16:30,18:30,,2,BF A 518
+SP01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mardi,10:15,12:15,,,SI HS ASP
+SP01,TSH,4,"TC, HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1,SI HS ASP
+SP01,TSH,4,"TC, HuTech, Master",Oui,TD,Mardi,14:15,16:15,,2,SI HS ASP
+SP22,TSH,4,"HuTech, Master",Oui,Cours,Lundi,10:15,12:15,,,BF A 204
+SP22,TSH,4,"HuTech, Master",Oui,TD,Lundi,14:15,16:15,,1,BF A 617
+SP22,TSH,4,"HuTech, Master",Oui,TD,Lundi,16:30,18:30,,2,BF A 617
+WE01,TSH,4,"TC, HuTech, Master",Oui,Cours,Mercredi,13:00,14:00,,,BF A 212
+WE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,14:15,16:15,,1,BF B 100
+WE01,TSH,4,"TC, HuTech, Master",Oui,TD,Mercredi,16:30,18:30,,2,BF B 100
+ED03,,,edhec,,Cours,Mardi,08:30,10:00,,,BF A 314
+ED03,,,edhec,,TD,Mardi,10:15,11:15,,,BF A 314
+ED03,,,edhec,,TP,Mardi,11:15,12:15,,,BF A 314
+MT98,,,,,Cours,Lundi,14:15,16:15,,,BF A 200
+MT98,,,,,Cours,Vendredi,14:15,16:15,,,BF A 202
+MT98,,,,,TD,Jeudi,10:15,12:15,,,BF A 518
+MT98,,,,,TD,Jeudi,16:30,18:30,,,BF A 309
+SF01,,,,,TD,Mardi,14:30,16:00,,,BF C 207
+SF02,,,,,TD,Mardi,14:30,16:00,,,BF C 207
+SH02,,,,,Cours,Vendredi,13:00,14:00,,,BF A 100
+SH02,,,,,TD,Vendredi,10:15,12:15,,1,BF A 304
+SH02,,,,,TD,Vendredi,14:15,16:15,,2,BF A 304
+SH05,,,,,Cours,Jeudi,13:00,14:00,,,BF A 108
+SH05,,,,,TD,Jeudi,14:15,16:15,,1,BF A 517
+SH05,,,,,TD,Jeudi,16:30,18:30,,2,BF A 517
+SH20,,,,,Cours,Vendredi,13:00,14:00,,,BF A 212
+SH20,,,,,TD,Vendredi,10:15,12:15,,1,BF A 309
+SH20,,,,,TD,Vendredi,14:15,16:15,,2,BF A 309
+SH41,,,,,Cours,Vendredi,13:00,14:00,,,BF A 106
+SH41,,,,,TD,Vendredi,14:15,16:15,,1,BF A 403
+SH41,,,,,TD,Vendredi,16:30,18:30,,2,BF A 403
