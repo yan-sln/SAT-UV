@@ -18,11 +18,12 @@ function semainesCompatibles(semaine1, semaine2) {
 }
 
 class Creneau {
-    constructor(jour, debut, fin, semaine) {
+    constructor(jour, debut, fin, semaine, salle = "") {
         this.jour = jour;
         this.debut = debut; // minutes depuis minuit
         this.fin = fin; // minutes depuis minuit
         this.semaine = semaine; // "", "A" ou "B"
+        this.salle = salle; // ex. "BF A 106", "" si non précisée (n'intervient pas dans les conflits)
     }
     chevauche(autre) {
         if (this.jour !== autre.jour) return false;

@@ -325,12 +325,15 @@ function simRendre() {
         div.className = "sim-creneau"
             + (item.creneau.semaine ? " sim-quinzaine" : "")
             + (enConflit.has(item) ? " sim-conflit" : "")
-            + (item.fixe ? " sim-fixe" : "");
+            + (item.fixe ? " sim-fixe" : "")
+            + (item.creneau.fin - item.creneau.debut < 75 ? " sim-court" : "");
         div.style.top = (item.creneau.debut - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
         div.style.height = Math.max((item.creneau.fin - item.creneau.debut) * SIM_PX_PER_MIN - 2, 16) + "px";
         div.style.background = simCouleurs[item.code];
         div.innerHTML = `<div class="sim-creneau-titre">${item.code} · ${item.activite}</div>`
-            + `<div class="sim-creneau-detail">${simFmt(item.creneau.debut)}-${simFmt(item.creneau.fin)}${simLibelleFrequence(item.creneau.semaine)}</div>`;
+            + `<div class="sim-creneau-detail">${simFmt(item.creneau.debut)}-${simFmt(item.creneau.fin)}${simLibelleFrequence(item.creneau.semaine)}</div>`
+            + (item.creneau.salle ? `<div class="sim-creneau-salle">${item.creneau.salle}</div>` : "");
+        div.title = `${item.code} · ${item.activite}` + (item.creneau.salle ? ` · ${item.creneau.salle}` : "");
         col.appendChild(div);
     });
 

@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Vérification compatibilités UVs</title>
 <link rel="icon" type="image/svg+xml" href="logo.svg" />
-<link rel="stylesheet" href="style.css?v=14" />
+<link rel="stylesheet" href="style.css?v=15" />
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 </head>
 <body>
 <div class="conteneur">
     <div class="entete-titre">
         <img src="logo.svg" alt="Logo SAT-UV" class="logo" width="40" height="43" />
-        <h1>SAT-UV P27</h1>
+        <h1>SAT-UV</h1>
     </div>
     <p class="sous-titre">Vérification de compatibilité des UVs (<a href="https://github.com/yan-sln/SAT-UV/blob/main/README.md" target="_blank" rel="noopener noreferrer">documentation</a>).</p>
     <p class="lien-catalogue">
@@ -61,12 +61,8 @@
                 <div class="filtre-boutons" id="filtreDiplomanteBoutons" role="group" aria-label="Filtrer par statut diplomante"></div>
             </div>
             <div class="filtre-groupe">
-                <span class="filtre-titre">Statut apprenti</span>
-                <label class="switch-apprenti">
-                    <input type="checkbox" id="filtreApprentiSwitch">
-                    <span class="switch-apparence"></span>
-                    <span id="filtreApprentiLabel">Non apprenti</span>
-                </label>
+                <span class="filtre-titre">Apprenti</span>
+                <div class="filtre-boutons" id="filtreApprentiBoutons" role="group" aria-label="Filtrer par statut apprenti"></div>
             </div>
         </div>
 
@@ -156,11 +152,11 @@
         </div>
     </div>
 </div>
-<script src="model.js?v=3"></script>
-<script src="parser.js?v=4"></script>
+<script src="model.js?v=4"></script>
+<script src="parser.js?v=5"></script>
 <script src="sat_model.js?v=4"></script>
 <script src="search.js?v=4"></script>
-<script src="simulateur.js?v=5"></script>
+<script src="simulateur.js?v=6"></script>
 <script>
 const CHEMIN_CSV = "./input/input.csv";
 const CLE_STOCKAGE = "sat-uv-selection-v1";
@@ -184,7 +180,7 @@ let incompatiblesRemplacement = new Set(); // idem pour (principal + remplacemen
 let branchesSelectionnees = new Set(); // branches cochées, en minuscules
 let diplomanteFiltreValeur = ""; // "" | "oui" | "non"
 let categorieFiltreValeur = ""; // "" | nom de catégorie
-let apprentiFiltreValeur = "non";
+let apprentiFiltreValeur = ""; // "" | "oui" | "non"
 
 const infoChargement = document.getElementById("infoChargement");
 const infoExclus = document.getElementById("infoExclus");
@@ -198,8 +194,7 @@ const controlesRemplacement = document.getElementById("controlesRemplacement");
 const filtreCategorieBoutons = document.getElementById("filtreCategorieBoutons");
 const filtreBrancheBoutons = document.getElementById("filtreBrancheBoutons");
 const filtreDiplomanteBoutons = document.getElementById("filtreDiplomanteBoutons");
-const filtreApprentiSwitch = document.getElementById("filtreApprentiSwitch");
-const filtreApprentiLabel = document.getElementById("filtreApprentiLabel");
+const filtreApprentiBoutons = document.getElementById("filtreApprentiBoutons");
 const ajoutUv = document.getElementById("ajoutUv");
 const suggestionsAjout = document.getElementById("suggestionsAjout");
 const btnToutSupprimer = document.getElementById("btnToutSupprimer");
@@ -354,18 +349,13 @@ function initialiser() {
         rafraichirLesDeux();
     });
 
-    filtreApprentiSwitch.checked = apprentiFiltreValeur === "oui";
-    filtreApprentiLabel.textContent = filtreApprentiSwitch.checked
-        ? "Apprenti"
-        : "Non apprenti";
-
-    filtreApprentiSwitch.addEventListener("change", () => {
-        apprentiFiltreValeur = filtreApprentiSwitch.checked ? "oui" : "non";
-
-        filtreApprentiLabel.textContent = filtreApprentiSwitch.checked
-            ? "Apprenti"
-            : "Non apprenti";
-
+    const optionsApprenti = [
+        { valeur: "", libelle: "Toutes" },
+        { valeur: "oui", libelle: "Apprenti" },
+        { valeur: "non", libelle: "Non apprenti" },
+    ];
+    construireBoutonsUniques(filtreApprentiBoutons, optionsApprenti, apprentiFiltreValeur, (v) => {
+        apprentiFiltreValeur = v;
         rafraichirLesDeux();
     });
 
@@ -486,13 +476,16 @@ function estApprenti(code) {
     return PREFIXES_APPRENTI.some(p => code.startsWith(p));
 }
 function correspondFiltreApprenti(code, apprentiFiltre) {
+    if (!apprentiFiltre) return true;
     const apprenti = estApprenti(code);
-
-    return apprentiFiltre === "oui"
-        ? apprenti
-        : !apprenti;
+    if (apprentiFiltre === "oui") return apprenti;
+    if (apprentiFiltre === "non") return !apprenti;
+    return true;
 }
 
+// Les TSH ne sont pas rattachées à une branche : quand la catégorie TSH est
+// choisie, les spécialités cochées sont ignorées (elles restent cochées et
+// s'appliquent de nouveau dès qu'on change de catégorie).
 const AUCUNE_BRANCHE = new Set();
 function branchesFiltreEffectives() {
     return categorieFiltreValeur === "TSH" ? AUCUNE_BRANCHE : branchesSelectionnees;
