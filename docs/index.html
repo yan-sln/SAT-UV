@@ -61,8 +61,12 @@
                 <div class="filtre-boutons" id="filtreDiplomanteBoutons" role="group" aria-label="Filtrer par statut diplomante"></div>
             </div>
             <div class="filtre-groupe">
-                <span class="filtre-titre">Apprenti</span>
-                <div class="filtre-boutons" id="filtreApprentiBoutons" role="group" aria-label="Filtrer par statut apprenti"></div>
+                <span class="filtre-titre">Statut apprenti</span>
+                <label class="switch-apprenti">
+                    <input type="checkbox" id="filtreApprentiSwitch">
+                    <span class="switch-apparence"></span>
+                    <span id="filtreApprentiLabel">Non apprenti</span>
+                </label>
             </div>
         </div>
 
@@ -180,7 +184,7 @@ let incompatiblesRemplacement = new Set(); // idem pour (principal + remplacemen
 let branchesSelectionnees = new Set(); // branches cochées, en minuscules
 let diplomanteFiltreValeur = ""; // "" | "oui" | "non"
 let categorieFiltreValeur = ""; // "" | nom de catégorie
-let apprentiFiltreValeur = ""; // "" | "oui" | "non"
+let apprentiFiltreValeur = "non";
 
 const infoChargement = document.getElementById("infoChargement");
 const infoExclus = document.getElementById("infoExclus");
@@ -194,7 +198,8 @@ const controlesRemplacement = document.getElementById("controlesRemplacement");
 const filtreCategorieBoutons = document.getElementById("filtreCategorieBoutons");
 const filtreBrancheBoutons = document.getElementById("filtreBrancheBoutons");
 const filtreDiplomanteBoutons = document.getElementById("filtreDiplomanteBoutons");
-const filtreApprentiBoutons = document.getElementById("filtreApprentiBoutons");
+const filtreApprentiSwitch = document.getElementById("filtreApprentiSwitch");
+const filtreApprentiLabel = document.getElementById("filtreApprentiLabel");
 const ajoutUv = document.getElementById("ajoutUv");
 const suggestionsAjout = document.getElementById("suggestionsAjout");
 const btnToutSupprimer = document.getElementById("btnToutSupprimer");
@@ -349,13 +354,18 @@ function initialiser() {
         rafraichirLesDeux();
     });
 
-    const optionsApprenti = [
-        { valeur: "", libelle: "Toutes" },
-        { valeur: "oui", libelle: "Apprenti" },
-        { valeur: "non", libelle: "Non apprenti" },
-    ];
-    construireBoutonsUniques(filtreApprentiBoutons, optionsApprenti, apprentiFiltreValeur, (v) => {
-        apprentiFiltreValeur = v;
+    filtreApprentiSwitch.checked = apprentiFiltreValeur === "oui";
+    filtreApprentiLabel.textContent = filtreApprentiSwitch.checked
+        ? "Apprenti"
+        : "Non apprenti";
+
+    filtreApprentiSwitch.addEventListener("change", () => {
+        apprentiFiltreValeur = filtreApprentiSwitch.checked ? "oui" : "non";
+
+        filtreApprentiLabel.textContent = filtreApprentiSwitch.checked
+            ? "Apprenti"
+            : "Non apprenti";
+
         rafraichirLesDeux();
     });
 
@@ -476,11 +486,11 @@ function estApprenti(code) {
     return PREFIXES_APPRENTI.some(p => code.startsWith(p));
 }
 function correspondFiltreApprenti(code, apprentiFiltre) {
-    if (!apprentiFiltre) return true;
     const apprenti = estApprenti(code);
-    if (apprentiFiltre === "oui") return apprenti;
-    if (apprentiFiltre === "non") return !apprenti;
-    return true;
+
+    return apprentiFiltre === "oui"
+        ? apprenti
+        : !apprenti;
 }
 
 const AUCUNE_BRANCHE = new Set();

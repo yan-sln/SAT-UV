@@ -853,3 +853,54 @@ textarea#compatiblesTexte {
 .bouton-jaune:hover {
     background: #f5c700;
 }
+
+.switch-apprenti {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.switch-apprenti input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.switch-apparence {
+    position: relative;
+    width: 42px;
+    height: 24px;
+    background: #b8b8b8;
+    border-radius: 20px;
+    transition: background 0.2s;
+    flex-shrink: 0;
+}
+
+.switch-apparence::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.switch-apprenti input:checked + .switch-apparence {
+    background: #2878c7;
+}
+
+.switch-apprenti input:checked + .switch-apparence::before {
+    transform: translateX(18px);
+}
+
+.switch-apprenti input:focus-visible + .switch-apparence {
+    outline: 3px solid #2878c7;
+    outline-offset: 3px;
+}
