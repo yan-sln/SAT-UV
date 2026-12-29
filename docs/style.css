@@ -1,6 +1,6 @@
 :root {
-    --couleur-primaire: #2c5f8a;
-    --couleur-primaire-hover: #1e4a6f;
+    --couleur-primaire: #737479;
+    --couleur-primaire-hover: #fcd51e;
     --couleur-fond: #f5f7fa;
     --couleur-carte: #ffffff;
     --couleur-texte: #1f2937;
@@ -472,6 +472,7 @@ button {
 
 button:hover:not(:disabled) {
     background: var(--couleur-primaire-hover);
+    color: var(--couleur-texte);
 }
 
 button:disabled {
@@ -764,6 +765,17 @@ textarea#compatiblesTexte {
     font-size: 0.65rem;
 }
 
+.sim-creneau-salle {
+    font-weight: 700;
+    font-size: 0.65rem;
+}
+
+/* Créneaux d'environ 1h : lignes resserrées pour que la salle reste visible. */
+.sim-creneau.sim-court {
+    padding: 0 0.4rem;
+    line-height: 1.1;
+}
+
 .sim-creneau.sim-conflit {
     outline: 2px solid var(--couleur-unsat);
     outline-offset: -2px;
@@ -852,4 +864,55 @@ textarea#compatiblesTexte {
 
 .bouton-jaune:hover {
     background: #f5c700;
+}
+
+.switch-apprenti {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.switch-apprenti input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.switch-apparence {
+    position: relative;
+    width: 42px;
+    height: 24px;
+    background: #b8b8b8;
+    border-radius: 20px;
+    transition: background 0.2s;
+    flex-shrink: 0;
+}
+
+.switch-apparence::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.switch-apprenti input:checked + .switch-apparence {
+    background:var(--couleur-primaire);
+}
+
+.switch-apprenti input:checked + .switch-apparence::before {
+    transform: translateX(18px);
+}
+
+.switch-apprenti input:focus-visible + .switch-apparence {
+    outline: 3px solid var(--couleur-primaire);
+    outline-offset: 3px;
 }

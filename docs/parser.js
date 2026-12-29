@@ -92,7 +92,7 @@ function chargerBaseFromRows(rows) {
             if (clesVuesParLib[lib].has(cle)) continue; // dédoublonne les lignes strictement identiques
             clesVuesParLib[lib].add(cle);
             if (!groupesCoursParLib[lib]) groupesCoursParLib[lib] = [];
-            groupesCoursParLib[lib].push(new Creneau(l["Jour"], parseHeure(l["Heure début"]), parseHeure(l["Heure fin"]), l["Semaine"]));
+            groupesCoursParLib[lib].push(new Creneau(l["Jour"], parseHeure(l["Heure début"]), parseHeure(l["Heure fin"]), l["Semaine"], l["salle"]));
         }
         const libsCours = Object.keys(groupesCoursParLib);
 
@@ -113,7 +113,7 @@ function chargerBaseFromRows(rows) {
             const activite = l["Activité"];
             if (activite === "Cours") continue;
             const lib = l["Lib. créneau"];
-            const creneau = new Creneau(l["Jour"], parseHeure(l["Heure début"]), parseHeure(l["Heure fin"]), l["Semaine"]);
+            const creneau = new Creneau(l["Jour"], parseHeure(l["Heure début"]), parseHeure(l["Heure fin"]), l["Semaine"], l["salle"]);
             if (!groupesParActivite[activite]) groupesParActivite[activite] = {};
             if (!groupesParActivite[activite][lib]) {
                 groupesParActivite[activite][lib] = new Groupe(code, activite, lib);
