@@ -588,7 +588,7 @@ function simRendre() {
     const codesTries = Array.from(new Set(simCles.map(c => c.split("|")[0]).concat(Object.keys(simCoursImposesParCode)))).sort();
     document.getElementById("simLegende").innerHTML = codesTries.map(code =>
         `<span><span class="sim-dot" style="background:${simCouleurs[code]}"></span>${code}</span>`
-    ).join("") + `<span>moitié gauche = semaine A</span><span>moitié droite = semaine B</span><span>bordure continue = créneau fixe</span><span>bordure pointillée = créneau modifiable, à glisser-déposer</span>`;
+    ).join("") + `<span>moitié gauche = semaine A</span><span>moitié droite = semaine B</span><span>bordure continue = créneau fixe</span><span><b>bordure pointillée = créneau modifiable, à glisser-déposer</b></span>`;
 }
 
 function simMettreAJourCompteur() {
