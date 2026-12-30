@@ -94,17 +94,21 @@ test("RÉGRESSION : la combinaison CM11 + DI05 + MT02 + HT04 + SC22 est simulabl
 
 // --- Glisser-déposer ---
 
-test("simRepartirVoies : côte à côte si superposés, pleine largeur sinon", () => {
+test("simRepartirLargeurs : semaine A à gauche, B à droite, même seules ; pleine largeur sinon", () => {
     const ctx = chargerModulesAvecSimulateur();
     const c = (jour, debut, fin, semaine = "") => new ctx.Creneau(jour, debut * 60, fin * 60, semaine);
-    const voies = ctx.simRepartirVoies([
-        c("Lundi", 8, 10, "A"), c("Lundi", 8, 10, "B"), // superposés
-        c("Lundi", 10, 12), // commence quand les précédents finissent
-        c("Mardi", 8, 10), // autre jour
-    ]);
-    assert.deepEqual(JSON.parse(JSON.stringify(voies)), [
-        { voie: 0, nbVoies: 2 }, { voie: 1, nbVoies: 2 }, { voie: 0, nbVoies: 1 }, { voie: 0, nbVoies: 1 },
-    ]);
+    const places = (...creneaux) => ctx.simRepartirLargeurs(creneaux).map(p => `${p.gauche}+${p.largeur}`).join(" ");
+    assert.equal(places(c("Lundi", 8, 10, "B"), c("Mardi", 8, 10, "A"), c("Jeudi", 8, 10)), "0.5+0.5 0+0.5 0+1");
+    assert.equal(places(c("Lundi", 8, 10, "B"), c("Lundi", 8, 12, "A"), c("Lundi", 12, 14)), "0.5+0.5 0+0.5 0+1");
+});
+
+test("simRepartirLargeurs : en conflit, aucun créneau n'en recouvre un autre", () => {
+    const ctx = chargerModulesAvecSimulateur();
+    const c = (debut, fin, semaine = "") => new ctx.Creneau("Lundi", debut * 60, fin * 60, semaine);
+    const places = (...creneaux) => ctx.simRepartirLargeurs(creneaux).map(p => `${p.gauche}+${p.largeur}`).join(" ");
+    assert.equal(places(c(8, 10), c(8, 12, "A")), "0.5+0.5 0+0.5"); // A reste à gauche
+    assert.equal(places(c(8, 10), c(8, 12, "B")), "0+0.5 0.5+0.5"); // B reste à droite
+    assert.equal(places(c(8, 10, "A"), c(9, 11, "A"), c(8, 10, "B")), "0+0.25 0.25+0.25 0.5+0.5");
 });
 
 test("simDestinations : propose les groupes compatibles, signale l'actuel et les conflits avec les autres choix", () => {

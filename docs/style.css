@@ -674,12 +674,24 @@ textarea#compatiblesTexte {
 }
 
 .sim-boutons {
-    margin-top: 0.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 0.9rem;
 }
 
 .sim-boutons button {
-    width: 100%;
     margin-top: 0;
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+}
+
+#simBoutonListe::before {
+    content: "▸ ";
+}
+
+#simBoutonListe[aria-expanded="true"]::before {
+    content: "▾ ";
 }
 
 .sim-grille-conteneur {
@@ -687,9 +699,20 @@ textarea#compatiblesTexte {
     border: 1px solid var(--couleur-bordure);
     border-radius: var(--rayon);
     padding: 1rem;
-    flex: 1;
-    min-width: 620px;
+    flex: 1 1 620px;
+    min-width: 0;
     overflow-x: auto;
+}
+
+/* Pas assez de place côte à côte : la liste passe au-dessus de la grille, sans
+   rester collée à l'écran (elle recouvrirait la grille au défilement). */
+@media (max-width: 1040px) {
+    .sim-controles {
+        flex-basis: 100%;
+        max-width: none;
+        max-height: none;
+        position: static;
+    }
 }
 
 .sim-compteur {
@@ -703,6 +726,14 @@ textarea#compatiblesTexte {
     display: grid;
     grid-template-columns: 52px repeat(6, 1fr);
     min-width: 720px;
+}
+
+/* Téléphone : la grille défile dans son cadre, autant garder des colonnes assez
+   larges pour lire les demi-créneaux des semaines A et B. */
+@media (max-width: 600px) {
+    .sim-cal {
+        min-width: 960px;
+    }
 }
 
 .sim-cal-entete {
@@ -787,8 +818,11 @@ textarea#compatiblesTexte {
     50% { box-shadow: 0 0 0 4px rgba(179, 38, 30, 0); }
 }
 
-.sim-creneau.sim-quinzaine {
-    background-image: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.15) 0 6px, transparent 6px 12px);
+/* Créneau sur une partie de la largeur (semaine A ou B, ou conflit) : texte
+   resserré pour que l'horaire et la salle restent lisibles. */
+.sim-creneau.sim-etroit {
+    padding: 0 0.2rem;
+    line-height: 1.05;
 }
 
 .sim-creneau.sim-fixe {
