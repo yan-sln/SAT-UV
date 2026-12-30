@@ -33,14 +33,15 @@ class Creneau {
 }
 
 class Groupe {
-    constructor(code, activite, lib) {
+    constructor(code, activite, lib, semaine = "") {
         this.code = code;
         this.activite = activite; // "TD", "TP" ou "Atelier"
         this.lib = lib; // identifiant du groupe (Lib. créneau), peut être ""
+        this.semaine = semaine; // "A" ou "B" si le groupe a été séparé par semaine (voir parser.js), sinon ""
         this.creneaux = [];
     }
     get cle() {
-        return `${this.code}\u0000${this.activite}\u0000${this.lib}`;
+        return `${this.code}\u0000${this.activite}\u0000${this.lib}\u0000${this.semaine}`;
     }
 }
 

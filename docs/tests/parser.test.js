@@ -143,3 +143,31 @@ test("chargerBaseFromRows : ECTS numérique correctement parsé, absent => null"
     const { enseignements: e2 } = chargerBaseFromRows(rows2);
     assert.equal(e2["X01"].ects, null);
 });
+
+// --- Semaines A et B ---
+
+const tp = champs => ligne({ "Activité": "TP", "Lib. créneau": "1", ...champs });
+const resume = groupes => groupes.map(g => [g.lib, g.semaine, g.creneaux.length].join("/"));
+
+test("RÉGRESSION : un TP listé en semaine A et en semaine B au même horaire => deux groupes au choix", () => {
+    const { enseignements } = chargerBaseFromRows([
+        tp({ "Semaine": "B" }), tp({ "Semaine": "A" }), tp({ "Lib. créneau": "2", "Jour": "Mardi" }),
+    ]);
+    const groupes = enseignements["X01"].groupes["TP"];
+    assert.equal(resume(groupes).join(), "1/A/1,1/B/1,2//1");
+    assert.equal(new Set(groupes.map(g => g.cle)).size, 3, "chaque groupe garde une clé unique");
+});
+
+test("séances à suivre ensemble : jamais séparées (sans semaine, ou horaires différents en A et en B)", () => {
+    const sansSemaine = chargerBaseFromRows([tp({}), tp({ "Heure début": "10:00", "Heure fin": "11:30" })]);
+    assert.equal(resume(sansSemaine.enseignements["X01"].groupes["TP"]).join(), "1//2");
+    const horairesDifferents = chargerBaseFromRows([tp({ "Semaine": "A" }), tp({ "Semaine": "B", "Jour": "Mardi" })]);
+    assert.equal(resume(horairesDifferents.enseignements["X01"].groupes["TP"]).join(), "1//2");
+});
+
+test("UV dont les heures dépassent une semaine sur deux (ex. BM03) : A et B restent ensemble", () => {
+    const { enseignements } = chargerBaseFromRows([
+        tp({ "Code enseig.": "BM03", "Semaine": "A" }), tp({ "Code enseig.": "BM03", "Semaine": "B" }),
+    ]);
+    assert.equal(resume(enseignements["BM03"].groupes["TP"]).join(), "1//2");
+});

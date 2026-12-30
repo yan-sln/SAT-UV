@@ -1,13 +1,12 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("fs");
-const path = require("path");
-const { chargerModulesAvecSimulateur, RACINE } = require("./harness");
+const { chargerModulesAvecSimulateur, CSV_ACTUEL, CSV_FIGE } = require("./harness");
 const { parseCsv } = require("./csv_utils");
 
-function chargerBaseReelle() {
+function chargerBaseReelle(chemin = CSV_ACTUEL) {
     const ctx = chargerModulesAvecSimulateur();
-    const texte = fs.readFileSync(path.join(RACINE, "input", "input.csv"), "utf8");
+    const texte = fs.readFileSync(chemin, "utf8");
     const rows = parseCsv(texte);
     return { ctx, ...ctx.chargerBaseFromRows(rows) };
 }
@@ -83,12 +82,63 @@ test("simulateur : cohérent avec testeEnsemble sur des combinaisons réelles (�
     assert.ok(testes > 0);
 });
 
-test("RÉGRESSION : la combinaison CM11 + DI05 + MT02 + HT04 + SC22 est simulable (le simulateur trouve un EDT valide)", () => {
-    const { ctx, enseignements } = chargerBaseReelle();
+test("RÉGRESSION : la combinaison CM11 + DI05 + MT02 + HT04 + SC22 est simulable (le simulateur trouve un EDT valide) (données automne)", () => {
+    const { ctx, enseignements } = chargerBaseReelle(CSV_FIGE);
     ctx.enseignements = enseignements;
     const codes = ["CM11", "DI05", "MT02", "HT04", "SC22"];
     ctx.simConstruireEtat(codes);
     assert.equal(ctx.simEtat.simBaseCoherente, true);
     const assignation = ctx.simTrouverAssignation(false);
     assert.notEqual(assignation, null);
+});
+
+// --- Glisser-déposer ---
+
+test("simRepartirVoies : côte à côte si superposés, pleine largeur sinon", () => {
+    const ctx = chargerModulesAvecSimulateur();
+    const c = (jour, debut, fin, semaine = "") => new ctx.Creneau(jour, debut * 60, fin * 60, semaine);
+    const voies = ctx.simRepartirVoies([
+        c("Lundi", 8, 10, "A"), c("Lundi", 8, 10, "B"), // superposés
+        c("Lundi", 10, 12), // commence quand les précédents finissent
+        c("Mardi", 8, 10), // autre jour
+    ]);
+    assert.deepEqual(JSON.parse(JSON.stringify(voies)), [
+        { voie: 0, nbVoies: 2 }, { voie: 1, nbVoies: 2 }, { voie: 0, nbVoies: 1 }, { voie: 0, nbVoies: 1 },
+    ]);
+});
+
+test("simDestinations : propose les groupes compatibles, signale l'actuel et les conflits avec les autres choix", () => {
+    const ctx = chargerModulesAvecSimulateur();
+    const groupe = (code, lib, jour, debut) => {
+        const g = new ctx.Groupe(code, "TD", lib);
+        g.creneaux.push(new ctx.Creneau(jour, debut * 60, (debut + 2) * 60, ""));
+        return g;
+    };
+    const cours = [new ctx.Creneau("Lundi", 8 * 60, 10 * 60, "")];
+    ctx.enseignements = {
+        A: new ctx.Enseignement("A", cours, { TD: [groupe("A", "1", "Lundi", 8), groupe("A", "2", "Mardi", 8), groupe("A", "3", "Jeudi", 8)] }, "CS", 5),
+        B: new ctx.Enseignement("B", [], { TD: [groupe("B", "1", "Jeudi", 9), groupe("B", "2", "Vendredi", 8)] }, "CS", 5),
+    };
+    ctx.simConstruireEtat(["A", "B"]);
+    const choisis = [
+        { code: "A", creneau: cours[0] },
+        { cle: "A|TD", code: "A", creneau: ctx.simEtat.simOptionsValides["A|TD"][0].creneaux[0] },
+        { cle: "B|TD", code: "B", creneau: ctx.simEtat.simOptionsValides["B|TD"][0].creneaux[0] },
+    ];
+    const resume = ctx.simDestinations("A|TD", 0, choisis).map(d => [d.groupe.lib, d.actuel, d.conflit]);
+    // le groupe 1 chevauche le Cours imposé : il n'est jamais proposé
+    assert.deepEqual(JSON.parse(JSON.stringify(resume)), [["2", true, false], ["3", false, true]]);
+});
+
+test("semaines A et B : deux choix distincts dans le simulateur, déplaçables l'un vers l'autre (données automne)", () => {
+    const { ctx, enseignements } = chargerBaseReelle(CSV_FIGE);
+    ctx.enseignements = enseignements;
+    ctx.simConstruireEtat(["PS04"]); // un seul groupe de TP, en A et en B
+    const options = ctx.simEtat.simOptionsValides["PS04|TP"];
+    assert.equal(options.map(g => g.semaine).join(), "A,B");
+    assert.ok(ctx.simEtat.simClesLibres.includes("PS04|TP"), "le TP n'est plus fixe : on choisit sa semaine");
+    const choisis = [{ cle: "PS04|TP", code: "PS04", creneau: options[0].creneaux[0] },
+        { cle: "Z|TP", code: "Z", creneau: options[1].creneaux[0] }]; // la semaine B est déjà prise
+    const etats = ctx.simDestinations("PS04|TP", 0, choisis).map(d => `${d.actuel}/${d.conflit}`);
+    assert.equal(etats.join(), "true/false,false/true");
 });

@@ -1,15 +1,14 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("fs");
-const path = require("path");
-const { chargerModules, RACINE } = require("./harness");
+const { chargerModules, CSV_ACTUEL, CSV_FIGE } = require("./harness");
 const { parseCsv } = require("./csv_utils");
 
-const cheminCsv = path.join(RACINE, "input", "input.csv");
+const cheminCsv = CSV_ACTUEL;
 
-function chargerBaseReelle() {
+function chargerBaseReelle(chemin = cheminCsv) {
     const ctx = chargerModules();
-    const texte = fs.readFileSync(cheminCsv, "utf8");
+    const texte = fs.readFileSync(chemin, "utf8");
     const rows = parseCsv(texte);
     return { ctx, ...ctx.chargerBaseFromRows(rows) };
 }
@@ -42,8 +41,8 @@ test("RÉGRESSION : aucun groupe TD/TP ne fusionne anormalement plusieurs séanc
     assert.deepEqual(suspects, [], `Groupes suspects détectés (probable défaut d'étiquetage 'Lib. créneau') :\n${suspects.join("\n")}`);
 });
 
-test("RÉGRESSION : la combinaison CM11 + DI05 + MT02 + HT04 + SC22 est compatible (SAT)", () => {
-    const { ctx, enseignements } = chargerBaseReelle();
+test("RÉGRESSION : la combinaison CM11 + DI05 + MT02 + HT04 + SC22 est compatible (SAT) (données automne)", () => {
+    const { ctx, enseignements } = chargerBaseReelle(CSV_FIGE);
     const codes = ["CM11", "DI05", "MT02", "HT04", "SC22"];
     for (const c of codes) {
         assert.ok(enseignements[c], `le code ${c} doit exister dans la base`);
@@ -71,9 +70,10 @@ test("RÉGRESSION : un Cours imposé à plusieurs séances (même Lib. créneau)
     }
 });
 
-test("RÉGRESSION : la combinaison CM11 + MT02 + DI05 + HT04 + GE28 (et variantes) correspond à l'outil officiel de la DSI", () => {
+test("RÉGRESSION : la combinaison CM11 + MT02 + DI05 + HT04 + GE28 (et variantes) correspond à l'outil officiel de la DSI (données automne)", () => {
     // Résultats de référence obtenus sur https://webapplis.utc.fr/smeappli/testuvsetu/
-    const { ctx, enseignements } = chargerBaseReelle();
+    // pour les horaires d'automne : valables uniquement avec le CSV figé.
+    const { ctx, enseignements } = chargerBaseReelle(CSV_FIGE);
     const cas = [
         { codes: ["CM11", "MT02", "DI05", "HT04", "GE28"], satisfiable: false },
         { codes: ["PS04", "MT02", "DI05", "HT04", "GE28"], satisfiable: false },

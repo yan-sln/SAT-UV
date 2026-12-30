@@ -21,7 +21,39 @@
  *    lui-même compter plusieurs séances à suivre ensemble (ex. Cours "1" =
  *    Jeudi ET Lundi). Quand un seul groupe de Cours existe (cas standard,
  *    même s'il compte plusieurs séances), il reste imposé.
+ * 3. Un même Lib. créneau de TD/TP listé en semaine A ET en semaine B, au même
+ *    horaire, correspond à DEUX places différentes : on suit le TP une semaine
+ *    sur deux, soit en A, soit en B. On en fait donc deux groupes au choix.
+ *    Exception : les UV de UV_SEANCES_A_ET_B (voir ci-dessous).
  */
+
+// UV dont les heures du catalogue 2026-2027 dépassent ce que permet une séance
+// une semaine sur deux (8 séances sur un semestre de 16 semaines). Leurs lignes
+// A et B restent à suivre ensemble, par prudence. À revoir à chaque semestre.
+const UV_SEANCES_A_ET_B = new Set([
+    "BM03", // 64h de TP, séances de 4h : 16 séances, donc toutes les semaines
+    "CM11", // 48h de TP, séances de 4h : 12 séances
+    "SP11", // 24h de TP, séances de 2h : 12 séances
+    "TN23", // 144h de TP, séances de 4h : 36 séances
+    "UB09", // 42h de TP, séances de 4h : 10 à 11 séances
+]);
+
+// Sépare un groupe "semaine A + semaine B" en deux groupes au choix (règle 3).
+// Tout autre groupe (séances à des horaires différents, sans semaine...) est
+// rendu tel quel : ses séances sont à suivre ensemble.
+function separerSemaines(groupe) {
+    if (UV_SEANCES_A_ET_B.has(groupe.code)) return [groupe];
+    const horaires = semaine => groupe.creneaux.filter(c => c.semaine === semaine)
+        .map(c => `${c.jour}|${c.debut}|${c.fin}`).sort().join(";");
+    const horairesA = horaires("A");
+    if (!horairesA || horairesA !== horaires("B")) return [groupe];
+    if (groupe.creneaux.some(c => c.semaine !== "A" && c.semaine !== "B")) return [groupe];
+    return ["A", "B"].map(semaine => {
+        const moitie = new Groupe(groupe.code, groupe.activite, groupe.lib, semaine);
+        moitie.creneaux = groupe.creneaux.filter(c => c.semaine === semaine);
+        return moitie;
+    });
+}
 
 function parseHeure(hhmm) {
     const [heures, minutes] = hhmm.split(":");
@@ -123,7 +155,8 @@ function chargerBaseFromRows(rows) {
 
         const groupes = {};
         for (const [activite, parLib] of Object.entries(groupesParActivite)) {
-            groupes[activite] = Object.values(parLib);
+            const liste = Object.values(parLib);
+            groupes[activite] = activite === "Cours" ? liste : liste.flatMap(separerSemaines);
         }
         const categorie = (lignes[0]["Type UV"] || "").trim();
         const ectsBrut = lignes[0]["ECTS"];

@@ -12,6 +12,11 @@ const path = require("path");
 const vm = require("vm");
 
 const RACINE = path.join(__dirname, "..");
+// input.csv change à chaque semestre. Les tests qui citent des UV précises
+// utilisent donc cette copie figée du CSV d'automne (dernière version avant le
+// passage au printemps 2027), pour ne pas casser à chaque mise à jour.
+const CSV_ACTUEL = path.join(RACINE, "input", "input.csv");
+const CSV_FIGE = path.join(__dirname, "fixtures", "input_automne.csv");
 const FICHIERS = ["model.js", "parser.js", "sat_model.js", "search.js"];
 
 function chargerModules() {
@@ -46,4 +51,4 @@ function chargerModulesAvecSimulateur() {
     return ctx;
 }
 
-module.exports = { chargerModules, chargerModulesAvecSimulateur, RACINE };
+module.exports = { chargerModules, chargerModulesAvecSimulateur, RACINE, CSV_ACTUEL, CSV_FIGE };
