@@ -48,3 +48,15 @@ test("calculerCompatibilites : classe correctement compatibles/incompatibles", (
     assert.ok(compatibles.includes("B"), "B est compatible avec A");
     assert.ok(incompatibles.includes("C"), "C est incompatible avec A (même créneau)");
 });
+
+test("RÉGRESSION : deux TP au même horaire, chacun en semaine A ou B => SAT ; un troisième => UNSAT", () => {
+    const rows = ["X01", "X02", "X03"].flatMap(code => ["A", "B"].map(semaine => ({
+        "Code enseig.": code, "Activité": "TP", "Jour": "Lundi", "Heure début": "08:00", "Heure fin": "12:00",
+        "Semaine": semaine, "Lib. créneau": "1", "Type UV": "CS", "ECTS": "6",
+    })));
+    const { enseignements } = ctx.chargerBaseFromRows(rows);
+    assert.equal(ctx.testeEnsemble(enseignements, ["X01", "X02"]).satisfiable, true);
+    const { satisfiable, message } = ctx.testeEnsemble(enseignements, ["X01", "X02", "X03"], true);
+    assert.equal(satisfiable, false);
+    assert.ok(message.includes("X03"));
+});

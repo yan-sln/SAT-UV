@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Vérification compatibilités UVs</title>
 <link rel="icon" type="image/svg+xml" href="logo.svg" />
-<link rel="stylesheet" href="style.css?v=15" />
+<link rel="stylesheet" href="style.css?v=20" />
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 </head>
 <body>
@@ -20,7 +20,7 @@
     </p>
 
     <div class="carte" id="carteSelection">
-        <h2>1. Sélectionner des enseignements</h2>
+        <h2>Sélectionner des enseignements</h2>
         <p class="aide" id="infoChargement">Chargement en cours…</p>
         <p class="aide" id="infoExclus"></p>
 
@@ -124,26 +124,11 @@
 
         <p class="astuce-clic sim-avertissement">Clique sur une UV pour consulter sa fiche détaillée sur UVweb !<br><em>(Faudra que tu cliques deux fois si tu n'est pas connecté·e en amont.)</em></p>
     </div>
-
-    <div class="carte" id="zoneIncompatibles">
-        <h2>2. Tous les enseignements compatibles/incompatibles</h2>
-        <p class="aide" id="resumeCompatibilite"></p>
-        <div class="compatibles-ligne">
-            <div class="compatibles-colonne">
-                <label for="compatiblesTexte">Encore compatibles avec la sélection actuelle</label>
-                <textarea id="compatiblesTexte" readonly placeholder="Les UVs encore compatibles avec votre sélection apparaîtront ici au fur et à mesure."></textarea>
-            </div>
-            <div class="compatibles-colonne">
-                <label for="incompatiblesTexte">Incompatibles avec la sélection actuelle</label>
-                <textarea id="incompatiblesTexte" readonly placeholder="Les UVs incompatibles avec votre sélection apparaîtront ici au fur et à mesure."></textarea>
-            </div>
-        </div>
-    </div>
 </div>
 
 <div class="conteneur-simulateur">
     <div class="carte" id="carteSimulateur">
-        <h2>3. Simulateur d'emploi du temps provisoire</h2>
+        <h2>Simulateur d'emploi du temps provisoire</h2>
         <p class="aide">Essayez différentes combinaisons de créneaux pour votre sélection actuelle et visualisez à quoi pourrait ressembler votre semaine si tous vos vœux étaient accordés.</p>
         <p class="sim-avertissement">Les horaires affichés ici sont provisoires : ils peuvent encore être modifiés par l'administration de l'UTC. De plus, le résultat final ne dépend pas que de vos propres choix - il dépend aussi des choix des autres étudiant·es et du nombre de places disponibles dans chaque TD/TP. Ce simulateur donne un aperçu, pas une garantie.</p>
         <div id="simulateurContenu">
@@ -156,11 +141,11 @@
         </div>
     </div>
 </div>
-<script src="model.js?v=4"></script>
-<script src="parser.js?v=5"></script>
-<script src="sat_model.js?v=4"></script>
+<script src="model.js?v=5"></script>
+<script src="parser.js?v=6"></script>
+<script src="sat_model.js?v=5"></script>
 <script src="search.js?v=4"></script>
-<script src="simulateur.js?v=6"></script>
+<script src="simulateur.js?v=11"></script>
 <script>
 const CHEMIN_CSV = "./input/input.csv";
 const CLE_STOCKAGE = "sat-uv-selection-v1";
@@ -860,9 +845,6 @@ function calculerEtAfficher() {
 
     if (selection.length === 0) {
         avertissementsPrincipal = [];
-        resumeCompatibilite.textContent = "";
-        compatiblesTexte.value = "";
-        incompatiblesTexte.value = "";
         validesPrincipal = [];
         incompatiblesPrincipal = new Set();
         controleurPrincipal.rafraichir();
@@ -871,38 +853,40 @@ function calculerEtAfficher() {
         return;
     }
 
-    const { valides, inconnus, exclusRedemandes } = validerSelection(enseignements, codesExclus, selection);
+    const { valides, inconnus, exclusRedemandes } =
+        validerSelection(enseignements, codesExclus, selection);
+
     validesPrincipal = valides;
     avertissementsPrincipal = [];
-    if (inconnus.length) avertissementsPrincipal.push("Codes inconnus ignorés : " + inconnus.join(", "));
-    if (exclusRedemandes.length) avertissementsPrincipal.push("Codes ignorés (cas non pris en charge) : " + exclusRedemandes.join(", "));
 
-    // Compatibles/incompatibles et simulateur portent sur la sélection principale
-    // seule (indépendamment de ce qui est testé côté remplacement) ; le badge
-    // SAT/UNSAT, lui, est géré par calculerEtAfficherRemplacement() ci-dessous
-    // car il reflète la combinaison principal + remplacement.
+    if (inconnus.length) {
+        avertissementsPrincipal.push(
+            "Codes inconnus ignorés : " + inconnus.join(", ")
+        );
+    }
+
+    if (exclusRedemandes.length) {
+        avertissementsPrincipal.push(
+            "Codes ignorés (cas non pris en charge) : " +
+            exclusRedemandes.join(", ")
+        );
+    }
+
     const { satisfiable } = testeEnsemble(enseignements, valides);
+
     if (!satisfiable) {
-        resumeCompatibilite.textContent = "";
-        compatiblesTexte.value = "";
-        incompatiblesTexte.value = "";
-        // La base elle-même est déjà UNSAT : griser "en plus" n'a pas de sens
-        // (tout ajout resterait UNSAT), donc on ne modifie pas l'ensemble ici.
         mettreAJourSimulateur(valides, false);
         calculerEtAfficherRemplacement();
         return;
     }
 
-    const { compatibles, incompatibles } = calculerCompatibilites(enseignements, valides);
-    const totalRestant = compatibles.length + incompatibles.length;
-    resumeCompatibilite.textContent = totalRestant > 0
-        ? `${compatibles.length} UV encore compatible(s) sur ${totalRestant} restante(s) (hors sélection actuelle).`
-        : "";
-    compatiblesTexte.value = compatibles.length ? compatibles.map(c => libelleOption(c, branchesSelectionnees)).join("\n") : "Aucun code encore compatible avec la sélection actuelle.";
-    incompatiblesTexte.value = incompatibles.length ? incompatibles.map(c => libelleOption(c, branchesSelectionnees)).join("\n") : "Aucun code incompatible avec la sélection actuelle.";
+    const { incompatibles } = calculerCompatibilites(
+        enseignements,
+        valides
+    );
 
     incompatiblesPrincipal = new Set(incompatibles);
-    controleurPrincipal.rafraichir(); // reflète le nouveau grisage si le menu est ouvert
+    controleurPrincipal.rafraichir();
 
     mettreAJourSimulateur(valides, true);
     calculerEtAfficherRemplacement();

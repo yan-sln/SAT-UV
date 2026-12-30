@@ -3,18 +3,18 @@ const assert = require("node:assert");
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
-const { RACINE } = require("./harness");
+const { RACINE, CSV_ACTUEL, CSV_FIGE } = require("./harness");
 const { parseCsv } = require("./csv_utils");
 const { creerDomStub } = require("./dom_stub");
 
 /**
  * Charge le script inline de index.html dans un contexte vm équipé du stub
- * DOM, avec les vraies données de input.csv, et exécute initialiser() comme
+ * DOM, avec les données de `cheminCsv` (CSV figé par défaut), et exécute initialiser() comme
  * le ferait le navigateur — sans passer par fetch() ni par le rendu du
  * simulateur (mettreAJourSimulateur est stubbé : simulateur.js a sa propre
  * suite de tests dédiée, inutile de la refaire tourner ici).
  */
-function chargerPage() {
+function chargerPage(cheminCsv = CSV_FIGE) {
     const { document, window, localStorage, navigator, URL, Blob, elementsById } = creerDomStub();
     const ctx = {
         document, window, localStorage, navigator, URL, Blob, console, setTimeout, clearTimeout,
@@ -31,7 +31,7 @@ function chargerPage() {
     assert.ok(script, "le script inline de index.html doit être trouvable (balise <script>...</script> avant </body>)");
     vm.runInContext(script[1], ctx, { filename: "index.html (inline)" });
 
-    const texteCsv = fs.readFileSync(path.join(RACINE, "input", "input.csv"), "utf8");
+    const texteCsv = fs.readFileSync(cheminCsv, "utf8");
     const rows = parseCsv(texteCsv);
     const { enseignements, codesExclus } = vm.runInContext("chargerBaseFromRows", ctx)(rows);
     ctx._baseCargada = { enseignements, codesExclus };
@@ -54,15 +54,17 @@ function chargerPage() {
     };
 }
 
-// Fixtures réelles (vérifiées contre input.csv) :
-// AC01 (CS, 5 ECTS) et AC02 ont un Cours qui se chevauche directement (conflit
-// immédiat, sans même construire de SAT) ; AC03 (TM) est indépendante des deux.
-const CODE_A = "AC01";
-const CODE_CONFLIT = "AC02";
-const CODE_INDEPENDANT = "AC03";
+// Fixtures (vérifiées contre tests/fixtures/input_automne.csv) :
+// CM11 (CS, 6 ECTS) et CM12 ont un Cours qui se chevauche directement (conflit
+// immédiat, sans même construire de SAT) ; CM06 (TM) est compatible avec CM11.
+// Ce ne sont pas des UV d'apprentis : le filtre par défaut masquerait celles-ci.
+const CODE_A = "CM11";
+const CODE_CONFLIT = "CM12";
+const CODE_INDEPENDANT = "CM06";
+const CODE_APPRENTI = "AC01";
 
-test("chargement initial : base peuplée, badge neutre, ECTS à 0", () => {
-    const p = chargerPage();
+test("chargement initial avec le input.csv actuel : base peuplée, badge neutre, ECTS à 0", () => {
+    const p = chargerPage(CSV_ACTUEL);
     assert.ok(p.obtenir("toutesCodes").length > 0);
     p.appeler("calculerEtAfficher"); // "-" / "0 ECTS" viennent du JS (calculerEtAfficherRemplacement), pas de la marque statique que le stub ne reproduit pas
     const badge = p.elementsById["resultatBadge"];
@@ -72,12 +74,12 @@ test("chargement initial : base peuplée, badge neutre, ECTS à 0", () => {
     assert.equal(ectsBadge.textContent, "0 ECTS");
 });
 
-test("ajout côté principal : présent dans selection, chip rendue, badge SAT, ECTS à jour", () => {
+test("ajout côté principal : présent dans selection, chip rendue, badge SAT, ECTS à jour (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     assert.deepEqual(p.obtenir("selection"), [CODE_A]);
 
-    // la chip doit apparaître dans la colonne CS (catégorie réelle de AC01)
+    // la chip doit apparaître dans la colonne CS (catégorie réelle de CM11)
     const colonneCS = p.elementsById["colonneCS"];
     assert.equal(colonneCS._children.length, 1, "une chip doit être présente dans la colonne CS");
     assert.ok(colonneCS._children[0].textContent.includes(CODE_A));
@@ -85,10 +87,10 @@ test("ajout côté principal : présent dans selection, chip rendue, badge SAT, 
     p.appeler("calculerEtAfficher"); // court-circuite le debounce de 10ms pour un test synchrone
     const badge = p.elementsById["resultatBadge"];
     assert.equal(badge.textContent, "SAT");
-    assert.equal(p.elementsById["ectsBadge"].textContent, "5 ECTS");
+    assert.equal(p.elementsById["ectsBadge"].textContent, "6 ECTS");
 });
 
-test("sélection principale insatisfaisable (Cours en conflit) : badge UNSAT avec message explicite", () => {
+test("sélection principale insatisfaisable (Cours en conflit) : badge UNSAT avec message explicite (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     p.obtenir("controleurPrincipal").ajouter(CODE_CONFLIT);
@@ -99,7 +101,7 @@ test("sélection principale insatisfaisable (Cours en conflit) : badge UNSAT ave
     assert.match(p.elementsById["detailMessage"].textContent, /Conflit entre le Cours/);
 });
 
-test("exclusion croisée : ajouter au principal une UV déjà en remplacement la retire du remplacement", () => {
+test("exclusion croisée : ajouter au principal une UV déjà en remplacement la retire du remplacement (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurRemplacement").ajouter(CODE_A);
     assert.deepEqual(p.obtenir("selectionRemplacement"), [CODE_A]);
@@ -109,7 +111,7 @@ test("exclusion croisée : ajouter au principal une UV déjà en remplacement la
     assert.deepEqual(p.obtenir("selectionRemplacement"), [], "doit avoir été retirée automatiquement du remplacement");
 });
 
-test("badge combiné : SAT en principal seul, UNSAT dès qu'un remplacement incompatible est testé", () => {
+test("badge combiné : SAT en principal seul, UNSAT dès qu'un remplacement incompatible est testé (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     p.appeler("calculerEtAfficher");
@@ -121,10 +123,10 @@ test("badge combiné : SAT en principal seul, UNSAT dès qu'un remplacement inco
 
     // et la sélection/compteur ECTS du principal ne doivent pas bouger pour autant
     assert.deepEqual(p.obtenir("selection"), [CODE_A]);
-    assert.equal(p.elementsById["ectsBadge"].textContent, "5 ECTS");
+    assert.equal(p.elementsById["ectsBadge"].textContent, "6 ECTS");
 });
 
-test("switch principal/remplacement : bascule l'affichage des contrôles et le fond de la carte", () => {
+test("switch principal/remplacement : bascule l'affichage des contrôles et le fond de la carte (données automne)", () => {
     const p = chargerPage();
     const controlesPrincipal = p.elementsById["controlesPrincipal"];
     const controlesRemplacement = p.elementsById["controlesRemplacement"];
@@ -149,7 +151,7 @@ test("switch principal/remplacement : bascule l'affichage des contrôles et le f
     assert.equal(carteSelection.classList.contains("mode-remplacement"), false);
 });
 
-test("export : une seule sortie texte avec les deux sections, principale et remplacement", () => {
+test("export : une seule sortie texte avec les deux sections, principale et remplacement (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     p.obtenir("controleurRemplacement").ajouter(CODE_INDEPENDANT);
@@ -158,21 +160,23 @@ test("export : une seule sortie texte avec les deux sections, principale et remp
     assert.match(texte, /=== Sélection de remplacement ===/);
     assert.match(texte, new RegExp(CODE_A));
     assert.match(texte, new RegExp(CODE_INDEPENDANT));
-    // AC01 est catégorie CS : doit apparaître sous "CS :" et pas sous "TM :"
+    // CM11 est catégorie CS : doit apparaître sous "CS :" et pas sous "TM :"
     const indexCS = texte.indexOf("CS :");
-    const indexAC01 = texte.indexOf(CODE_A);
-    assert.ok(indexCS !== -1 && indexAC01 > indexCS);
+    const indexA = texte.indexOf(CODE_A);
+    assert.ok(indexCS !== -1 && indexA > indexCS);
 });
 
-test("localStorage : seule la sélection principale est persistée", () => {
+test("localStorage : sélections principale et de remplacement persistées séparément (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     p.obtenir("controleurRemplacement").ajouter(CODE_INDEPENDANT);
     const sauvegarde = JSON.parse(p.ctx.localStorage.getItem("sat-uv-selection-v1"));
     assert.deepEqual(sauvegarde, [CODE_A]);
+    const remplacement = JSON.parse(p.ctx.localStorage.getItem("sat-uv-selection-remplacement-v1"));
+    assert.deepEqual(remplacement, [CODE_INDEPENDANT]);
 });
 
-test("retrait et 'tout supprimer' : la sélection principale peut être vidée sans toucher au remplacement", () => {
+test("retrait et 'tout supprimer' : la sélection principale peut être vidée sans toucher au remplacement (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     p.obtenir("controleurRemplacement").ajouter(CODE_INDEPENDANT);
@@ -185,46 +189,65 @@ test("retrait et 'tout supprimer' : la sélection principale peut être vidée s
     assert.equal(infoSelection.textContent, "Aucun enseignement sélectionné.");
 });
 
-test("suggestions grisées : une UV incompatible avec la sélection actuelle apparaît grisée dans le menu", () => {
+test("suggestions grisées : une UV incompatible avec la sélection actuelle apparaît grisée dans le menu (données automne)", () => {
     const p = chargerPage();
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     p.appeler("calculerEtAfficher"); // court-circuite le debounce pour recalculer incompatiblesPrincipal
 
     const ajoutUv = p.elementsById["ajoutUv"];
-    ajoutUv.value = "AC0"; // fait remonter AC02 (incompatible) et d'autres AC0x (compatibles) dans les suggestions
+    ajoutUv.value = "CM"; // fait remonter CM12 (incompatible) et d'autres CMxx (compatibles) dans les suggestions
     ajoutUv.focus();
     p.obtenir("controleurPrincipal").rafraichir();
 
     const suggestionsEl = p.elementsById["suggestionsAjout"];
-    const itemAC02 = suggestionsEl._children.find(el => el.textContent.startsWith(CODE_CONFLIT));
-    assert.ok(itemAC02, "AC02 doit apparaître dans les suggestions (juste grisée, pas cachée)");
-    assert.ok(itemAC02.classList.contains("suggestion-incompatible"), "AC02 doit porter la classe de grisage");
+    const itemConflit = suggestionsEl._children.find(el => el.textContent.startsWith(CODE_CONFLIT));
+    assert.ok(itemConflit, "CM12 doit apparaître dans les suggestions (juste grisée, pas cachée)");
+    assert.ok(itemConflit.classList.contains("suggestion-incompatible"), "CM12 doit porter la classe de grisage");
 
     const itemIndependant = suggestionsEl._children.find(el => el.textContent.startsWith(CODE_INDEPENDANT));
-    assert.ok(itemIndependant, "AC03 doit aussi apparaître dans les suggestions");
-    assert.ok(!itemIndependant.classList.contains("suggestion-incompatible"), "AC03 est compatible : pas de grisage");
+    assert.ok(itemIndependant, "CM06 doit aussi apparaître dans les suggestions");
+    assert.ok(!itemIndependant.classList.contains("suggestion-incompatible"), "CM06 est compatible : pas de grisage");
 });
 
-test("suggestions grisées : le grisage se recalcule après un changement de sélection", () => {
+test("suggestions grisées : le grisage se recalcule après un changement de sélection (données automne)", () => {
     const p = chargerPage();
     const ajoutUv = p.elementsById["ajoutUv"];
-    ajoutUv.value = "AC02";
+    ajoutUv.value = CODE_CONFLIT;
     ajoutUv.focus();
     p.obtenir("controleurPrincipal").rafraichir();
     let suggestionsEl = p.elementsById["suggestionsAjout"];
-    let itemAC02 = suggestionsEl._children.find(el => el.textContent.startsWith(CODE_CONFLIT));
-    assert.ok(!itemAC02.classList.contains("suggestion-incompatible"), "rien de sélectionné encore : AC02 n'est pas grisée");
+    let itemConflit = suggestionsEl._children.find(el => el.textContent.startsWith(CODE_CONFLIT));
+    assert.ok(!itemConflit.classList.contains("suggestion-incompatible"), "rien de sélectionné encore : CM12 n'est pas grisée");
 
     p.obtenir("controleurPrincipal").ajouter(CODE_A);
     p.appeler("calculerEtAfficher");
     ajoutUv.focus();
     p.obtenir("controleurPrincipal").rafraichir();
     suggestionsEl = p.elementsById["suggestionsAjout"];
-    itemAC02 = suggestionsEl._children.find(el => el.textContent.startsWith(CODE_CONFLIT));
-    assert.ok(itemAC02.classList.contains("suggestion-incompatible"), "après ajout de AC01 : AC02 doit être grisée");
+    itemConflit = suggestionsEl._children.find(el => el.textContent.startsWith(CODE_CONFLIT));
+    assert.ok(itemConflit.classList.contains("suggestion-incompatible"), "après ajout de CM11 : CM12 doit être grisée");
 });
 
-test("boutons copier/télécharger : désactivés seulement quand les DEUX listes sont vides", () => {
+test("filtre apprenti : les UV d'apprentis sont masquées par défaut, puis seules affichées si le filtre est activé (données automne)", () => {
+    const p = chargerPage();
+    const suggestions = (texte) => {
+        const ajoutUv = p.elementsById["ajoutUv"];
+        ajoutUv.value = texte;
+        ajoutUv.focus();
+        p.obtenir("controleurPrincipal").rafraichir();
+        return p.elementsById["suggestionsAjout"]._children.map(el => el.textContent);
+    };
+    assert.equal(suggestions(CODE_APPRENTI).length, 0);
+    assert.equal(suggestions(CODE_A).length, 1);
+
+    const interrupteur = p.elementsById["filtreApprentiSwitch"];
+    interrupteur.checked = true;
+    interrupteur.dispatch("change");
+    assert.equal(suggestions(CODE_APPRENTI).length, 1);
+    assert.equal(suggestions(CODE_A).length, 0);
+});
+
+test("boutons copier/télécharger : désactivés seulement quand les DEUX listes sont vides (données automne)", () => {
     const p = chargerPage();
     const btnCopier = p.elementsById["btnCopierSelection"];
     assert.equal(btnCopier.disabled, true, "rien sélectionné au départ : désactivé");

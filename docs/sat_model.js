@@ -175,7 +175,7 @@ function unitesAChoix(enseignements, codes) {
 }
 
 function libelleGroupe(g) {
-    return g.lib ? `${g.activite} ${g.lib}` : g.activite;
+    return g.activite + (g.lib ? ` ${g.lib}` : "") + (g.semaine ? ` (semaine ${g.semaine})` : "");
 }
 
 function libelleCreneau(c) {

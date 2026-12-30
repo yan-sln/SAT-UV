@@ -22,7 +22,8 @@
  */
 
 const SIM_DAYS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"];
-const SIM_DAY_START = 8 * 60, SIM_DAY_END = 18 * 60 + 30;
+const SIM_NB_JOURS_DEFAUT = 5; // lundi à vendredi ; le samedi ne s'affiche que si nécessaire
+const SIM_DAY_START = 8 * 60, SIM_DAY_END = 18 * 60 + 30; // fin par défaut, repoussée si nécessaire
 const SIM_PX_PER_MIN = 0.72;
 const SIM_SEUIL_ENUMERATION = 20000; // au-delà, on ne compte plus exactement (trop cher)
 
@@ -52,6 +53,7 @@ let simOptionsValides = {}; // clé -> Groupe[] restants
 let simGroupeFixe = {}; // clé -> Groupe imposé de fait
 let simCoursImposes = []; // Creneau[] toujours présents (Cours imposé de chaque UV)
 let simCoursImposesParCode = {}; // code -> Creneau[] (un Cours imposé peut compter plusieurs séances)
+let simListeOuverte = false; // liste des créneaux (menus déroulants) dépliée ou non ; gardé quand la sélection change
 let simBaseCoherente = true; // false si des éléments sans choix possible (Cours imposés
                               // et/ou groupes réduits à une seule option) se contredisent déjà entre eux
 
@@ -216,11 +218,6 @@ function simConstruireControles(conteneur) {
         conteneur.appendChild(bloc);
     }
 
-    const boutons = document.createElement("div");
-    boutons.className = "sim-boutons";
-    boutons.innerHTML = `<button type="button" id="simBoutonAleatoire">Combinaison aléatoire valide</button>`;
-    conteneur.appendChild(boutons);
-
     document.getElementById("simBoutonAleatoire").addEventListener("click", () => {
         const assignation = simTrouverAssignation(true);
         if (!assignation) return; // ne devrait pas arriver : la sélection est garantie SAT
@@ -240,12 +237,34 @@ function simConstruireControles(conteneur) {
     }
 }
 
+// Replie ou déplie la liste. Les menus restent dans la page même repliés : ce
+// sont eux qui portent les choix lus par simSelectionCourante et le glisser-déposer.
+function simAfficherListe(ouverte) {
+    simListeOuverte = ouverte;
+    document.getElementById("simControles").hidden = !ouverte;
+    document.getElementById("simBoutonListe").setAttribute("aria-expanded", String(ouverte));
+}
+
+// Jours et heure de fin à afficher : du lundi au vendredi jusqu'à 18h30, étendus
+// si un créneau imposé ou encore possible tombe le samedi ou finit plus tard. On
+// compte aussi les créneaux possibles non choisis : ainsi on peut y glisser un
+// créneau, et la grille ne change pas de taille d'un choix à l'autre.
+function simPlageAffichee() {
+    const groupes = simCles.flatMap(cle => simGroupeFixe[cle] ? [simGroupeFixe[cle]] : simOptionsValides[cle]);
+    const creneaux = simCoursImposes.concat(groupes.flatMap(g => g.creneaux));
+    const nbJours = Math.max(SIM_NB_JOURS_DEFAUT, ...creneaux.map(c => SIM_DAYS.indexOf(c.jour) + 1));
+    const fin = Math.max(SIM_DAY_END, ...creneaux.map(c => Math.ceil(c.fin / 30) * 30)); // demi-heure supérieure
+    return { jours: SIM_DAYS.slice(0, nbJours), fin };
+}
+
 function simConstruireSquelette(conteneur) {
+    const { jours, fin } = simPlageAffichee();
+    const hauteur = (fin - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
     conteneur.innerHTML = "";
-    conteneur.style.gridTemplateColumns = `52px repeat(${SIM_DAYS.length}, 1fr)`;
-    conteneur.style.gridTemplateRows = `28px ${(SIM_DAY_END - SIM_DAY_START) * SIM_PX_PER_MIN}px`;
+    conteneur.style.setProperty("--sim-nb-jours", jours.length);
+    conteneur.style.gridTemplateRows = `28px ${hauteur}`;
     conteneur.appendChild(document.createElement("div")); // coin vide
-    for (const jour of SIM_DAYS) {
+    for (const jour of jours) {
         const entete = document.createElement("div");
         entete.className = "sim-cal-entete";
         entete.textContent = jour;
@@ -253,8 +272,8 @@ function simConstruireSquelette(conteneur) {
     }
     const colHeures = document.createElement("div");
     colHeures.className = "sim-col-heures";
-    colHeures.style.height = (SIM_DAY_END - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
-    for (let h = 8; h <= 18; h++) {
+    colHeures.style.height = hauteur;
+    for (let h = 8; h * 60 <= fin; h++) {
         const lbl = document.createElement("div");
         lbl.className = "sim-heure-label";
         lbl.style.top = (h * 60 - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
@@ -262,11 +281,11 @@ function simConstruireSquelette(conteneur) {
         colHeures.appendChild(lbl);
     }
     conteneur.appendChild(colHeures);
-    for (let j = 0; j < SIM_DAYS.length; j++) {
+    for (let j = 0; j < jours.length; j++) {
         const col = document.createElement("div");
         col.className = "sim-col-jour";
-        col.style.height = (SIM_DAY_END - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
-        for (let h = 8; h <= 18; h++) {
+        col.style.height = hauteur;
+        for (let h = 8; h * 60 <= fin; h++) {
             const ligne = document.createElement("div");
             ligne.className = "sim-ligne-heure";
             ligne.style.top = (h * 60 - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
@@ -293,10 +312,224 @@ function simSelectionCourante() {
         })();
         if (!groupe) continue;
         for (const creneau of groupe.creneaux) {
-            choisis.push({ code, activite, creneau, fixe: Boolean(simGroupeFixe[cle]) });
+            choisis.push({ cle, code, activite, creneau, fixe: Boolean(simGroupeFixe[cle]) });
         }
     }
     return choisis;
+}
+
+// Place chaque créneau dans la largeur de sa journée : la semaine A occupe la
+// moitié gauche, la semaine B la moitié droite, et un créneau de toutes les
+// semaines toute la largeur. En cas de conflit, les créneaux qui se superposent
+// se partagent la place (A à gauche, toutes les semaines au milieu, B à droite)
+// pour que chacun reste visible et attrapable.
+// Retourne, dans le même ordre, { gauche, largeur } en fractions de la journée.
+function simRepartirLargeurs(creneaux) {
+    const resultat = creneaux.map(() => ({ gauche: 0, largeur: 1 }));
+
+    function placerPaquet(paquet) {
+        // pour chaque type de semaine, autant de voies que de créneaux simultanés
+        const fins = { "A": [], "": [], "B": [] };
+        const voies = new Map();
+        for (const i of paquet) {
+            const c = creneaux[i];
+            const finsVoies = fins[c.semaine] || fins[""];
+            let voie = finsVoies.findIndex(fin => fin <= c.debut);
+            if (voie < 0) voie = finsVoies.length;
+            finsVoies[voie] = c.fin;
+            voies.set(i, voie);
+        }
+        const nbA = fins["A"].length, nbTout = fins[""].length, nbB = fins["B"].length;
+        const total = nbA + nbTout + nbB;
+        for (const i of paquet) {
+            const semaine = creneaux[i].semaine, voie = voies.get(i);
+            if (nbTout === 0) { // rien que des semaines A et B : chacune sa moitié
+                const largeur = 0.5 / (semaine === "A" ? nbA : nbB);
+                resultat[i] = { gauche: (semaine === "A" ? 0 : 0.5) + voie * largeur, largeur };
+            } else {
+                const avant = semaine === "A" ? 0 : semaine === "B" ? nbA + nbTout : nbA;
+                resultat[i] = { gauche: (avant + voie) / total, largeur: 1 / total };
+            }
+        }
+    }
+
+    for (const jour of SIM_DAYS) {
+        const indices = creneaux.map((c, i) => i)
+            .filter(i => creneaux[i].jour === jour)
+            .sort((a, b) => creneaux[a].debut - creneaux[b].debut || creneaux[a].fin - creneaux[b].fin);
+        let paquet = [], finPaquet = -1; // paquet : créneaux qui se superposent de proche en proche
+        for (const i of indices) {
+            if (creneaux[i].debut >= finPaquet) {
+                placerPaquet(paquet);
+                paquet = [];
+            }
+            finPaquet = Math.max(finPaquet, creneaux[i].fin);
+            paquet.push(i);
+        }
+        placerPaquet(paquet);
+    }
+    return resultat;
+}
+
+function simPlacer(div, creneau, { gauche, largeur }) {
+    div.style.top = (creneau.debut - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
+    div.style.height = Math.max((creneau.fin - creneau.debut) * SIM_PX_PER_MIN - 2, 16) + "px";
+    if (largeur < 1) {
+        div.className += " sim-etroit";
+        div.style.left = `calc(${gauche * 100}% + 2px)`;
+        div.style.right = `calc(${(1 - gauche - largeur) * 100}% + 2px)`;
+    }
+}
+
+// --- Glisser-déposer des créneaux non fixés ---
+// Pendant le glissement, tous les groupes possibles de l'activité s'affichent
+// dans la grille ; déposer sur l'un d'eux revient à le choisir dans le menu
+// déroulant correspondant, qui reste la seule source de vérité.
+const SIM_SEUIL_GLISSER = 5; // px avant de considérer un clic souris comme un glissement
+const SIM_APPUI_LONG = 250; // ms : au doigt, un appui long distingue glisser et faire défiler
+const SIM_BORD_DEFILEMENT = 40; // px : zone de défilement automatique au bord de l'écran
+
+// Groupes possibles pour une clé, avec leur état vis-à-vis des autres créneaux choisis.
+function simDestinations(cle, indexActuel, choisis) {
+    const autres = choisis.filter(item => item.cle !== cle).map(item => item.creneau);
+    return simOptionsValides[cle].map((groupe, index) => ({
+        index,
+        groupe,
+        actuel: index === indexActuel,
+        conflit: groupeConflitAvec(groupe, autres),
+    }));
+}
+
+function simAfficherCibles(calEl, item, destinations) {
+    const colonnesJour = Array.from(calEl.querySelectorAll(".sim-col-jour"));
+    const seances = destinations.flatMap(d => d.groupe.creneaux.map(creneau => ({ ...d, creneau })));
+    const places = simRepartirLargeurs(seances.map(s => s.creneau));
+    const cibles = [];
+    seances.forEach((s, i) => {
+        const col = colonnesJour[SIM_DAYS.indexOf(s.creneau.jour)];
+        if (!col) return;
+        const el = document.createElement("div");
+        el.className = "sim-cible" + (s.actuel ? " sim-cible-actuelle" : "") + (s.conflit ? " sim-cible-conflit" : "");
+        simPlacer(el, s.creneau, places[i]);
+        el.style.setProperty("--sim-couleur-uv", simCouleurs[item.code]);
+        el.innerHTML = `<div class="sim-creneau-titre">${s.groupe.lib ? "Gr. " + s.groupe.lib : item.activite}${s.creneau.semaine ? " · sem. " + s.creneau.semaine : ""}</div>`
+            + `<div class="sim-creneau-detail">${simFmt(s.creneau.debut)}-<wbr>${simFmt(s.creneau.fin)}</div>`
+            + (s.actuel ? `<div class="sim-creneau-detail">actuel</div>` : s.conflit ? `<div class="sim-creneau-detail">conflit</div>` : "");
+        col.appendChild(el);
+        cibles.push({ el, index: s.index });
+    });
+    return cibles;
+}
+
+function simCommencerGlisser(evt, div, item) {
+    if (evt.button !== 0 || !evt.isPrimary) return;
+    const calEl = document.getElementById("simCal");
+    const select = document.getElementById(simIdSelect(item.cle));
+    if (!calEl || !select) return;
+
+    const tactile = evt.pointerType !== "mouse";
+    const idPointeur = evt.pointerId;
+    const depart = { x: evt.clientX, y: evt.clientY };
+    let position = depart;
+    let actif = false, copie = null, decalage = null, cibles = [], survol = null, minuteur = null, image = null;
+
+    function activer() {
+        actif = true;
+        const rect = div.getBoundingClientRect();
+        decalage = { x: depart.x - rect.left, y: depart.y - rect.top };
+        copie = div.cloneNode(true);
+        copie.className += " sim-copie";
+        copie.style.width = rect.width + "px";
+        copie.style.height = rect.height + "px";
+        document.body.appendChild(copie);
+        cibles = simAfficherCibles(calEl, item,
+            simDestinations(item.cle, parseInt(select.value, 10), simSelectionCourante()));
+        calEl.classList.add("sim-glisser");
+        document.body.classList.add("sim-glisser-en-cours");
+        suivre();
+        image = requestAnimationFrame(defiler);
+    }
+
+    // Le groupe visé est celui dont une séance se trouve sous le pointeur.
+    function suivre() {
+        copie.style.left = position.x - decalage.x + "px";
+        copie.style.top = position.y - decalage.y + "px";
+        const cible = cibles.find(({ el }) => {
+            const r = el.getBoundingClientRect();
+            return position.x >= r.left && position.x <= r.right && position.y >= r.top && position.y <= r.bottom;
+        });
+        survol = cible ? cible.index : null;
+        cibles.forEach(c => c.el.classList.toggle("sim-cible-survol", c.index === survol));
+    }
+
+    // Fait défiler la page et la grille quand le pointeur approche d'un bord.
+    function defiler() {
+        const pas = (p, min, max) => p < min + SIM_BORD_DEFILEMENT ? -8 : p > max - SIM_BORD_DEFILEMENT ? 8 : 0;
+        const dx = pas(position.x, 0, window.innerWidth), dy = pas(position.y, 0, window.innerHeight);
+        const grille = calEl.parentElement, r = grille.getBoundingClientRect();
+        const dxGrille = pas(position.x, Math.max(r.left, 0), Math.min(r.right, window.innerWidth));
+        if (dx || dy) window.scrollBy(dx, dy);
+        if (dxGrille) grille.scrollLeft += dxGrille;
+        if (dx || dy || dxGrille) suivre();
+        image = requestAnimationFrame(defiler);
+    }
+
+    function terminer(deposer) {
+        clearTimeout(minuteur);
+        cancelAnimationFrame(image);
+        window.removeEventListener("pointermove", surMouvement);
+        window.removeEventListener("pointerup", surRelache);
+        window.removeEventListener("pointercancel", surAnnulation);
+        window.removeEventListener("blur", surAnnulation);
+        window.removeEventListener("keydown", surTouche);
+        div.removeEventListener("touchmove", bloquer);
+        div.removeEventListener("contextmenu", bloquer);
+        if (!actif) return;
+        actif = false;
+        copie.remove();
+        cibles.forEach(c => c.el.remove());
+        calEl.classList.remove("sim-glisser");
+        document.body.classList.remove("sim-glisser-en-cours");
+        if (deposer && survol !== null && String(survol) !== select.value) {
+            select.value = String(survol);
+            simRendre();
+        }
+    }
+
+    function surMouvement(e) {
+        if (e.pointerId !== idPointeur) return;
+        position = { x: e.clientX, y: e.clientY };
+        if (!actif) {
+            const distance = Math.hypot(position.x - depart.x, position.y - depart.y);
+            if (distance < SIM_SEUIL_GLISSER) return;
+            if (tactile) { terminer(false); return; } // le doigt bouge avant l'appui long : défilement normal
+            activer();
+            return;
+        }
+        suivre();
+    }
+    function surRelache(e) {
+        if (e.pointerId !== idPointeur) return;
+        if (actif) { position = { x: e.clientX, y: e.clientY }; suivre(); }
+        terminer(true);
+    }
+    function surAnnulation(e) {
+        if (e.type === "pointercancel" && e.pointerId !== idPointeur) return;
+        terminer(false);
+    }
+    function surTouche(e) { if (e.key === "Escape") terminer(false); }
+    function bloquer(e) { if ((actif || e.type === "contextmenu") && e.cancelable) e.preventDefault(); }
+
+    window.addEventListener("pointermove", surMouvement);
+    window.addEventListener("pointerup", surRelache);
+    window.addEventListener("pointercancel", surAnnulation);
+    window.addEventListener("blur", surAnnulation);
+    window.addEventListener("keydown", surTouche);
+    if (tactile) {
+        div.addEventListener("touchmove", bloquer, { passive: false });
+        div.addEventListener("contextmenu", bloquer);
+        minuteur = setTimeout(activer, SIM_APPUI_LONG);
+    }
 }
 
 function simRendre() {
@@ -317,23 +550,28 @@ function simRendre() {
     conflits.forEach(([a, b]) => { enConflit.add(a); enConflit.add(b); });
 
     const colonnesJour = Array.from(calEl.querySelectorAll(".sim-col-jour"));
-    choisis.forEach(item => {
+    const places = simRepartirLargeurs(choisis.map(item => item.creneau));
+    choisis.forEach((item, i) => {
         const idxJour = SIM_DAYS.indexOf(item.creneau.jour);
         if (idxJour < 0) return;
         const col = colonnesJour[idxJour];
         const div = document.createElement("div");
         div.className = "sim-creneau"
-            + (item.creneau.semaine ? " sim-quinzaine" : "")
             + (enConflit.has(item) ? " sim-conflit" : "")
             + (item.fixe ? " sim-fixe" : "")
             + (item.creneau.fin - item.creneau.debut < 75 ? " sim-court" : "");
-        div.style.top = (item.creneau.debut - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
-        div.style.height = Math.max((item.creneau.fin - item.creneau.debut) * SIM_PX_PER_MIN - 2, 16) + "px";
+        simPlacer(div, item.creneau, places[i]);
         div.style.background = simCouleurs[item.code];
         div.innerHTML = `<div class="sim-creneau-titre">${item.code} · ${item.activite}</div>`
-            + `<div class="sim-creneau-detail">${simFmt(item.creneau.debut)}-${simFmt(item.creneau.fin)}${simLibelleFrequence(item.creneau.semaine)}</div>`
-            + (item.creneau.salle ? `<div class="sim-creneau-salle">${item.creneau.salle}</div>` : "");
-        div.title = `${item.code} · ${item.activite}` + (item.creneau.salle ? ` · ${item.creneau.salle}` : "");
+            + `<div class="sim-creneau-detail">${simFmt(item.creneau.debut)}-<wbr>${simFmt(item.creneau.fin)}</div>`
+            + (item.creneau.salle ? `<div class="sim-creneau-salle">${item.creneau.salle}</div>` : "")
+            + (item.creneau.semaine ? `<div class="sim-creneau-detail">sem. ${item.creneau.semaine}</div>` : "");
+        div.title = `${item.code} · ${item.activite} · ${simFmt(item.creneau.debut)}-${simFmt(item.creneau.fin)}${simLibelleFrequence(item.creneau.semaine)}` + (item.creneau.salle ? ` · ${item.creneau.salle}` : "");
+        if (!item.fixe) {
+            div.className += " sim-deplacable";
+            div.title += " · à glisser vers un autre créneau";
+            div.addEventListener("pointerdown", evt => simCommencerGlisser(evt, div, item));
+        }
         col.appendChild(div);
     });
 
@@ -350,7 +588,7 @@ function simRendre() {
     const codesTries = Array.from(new Set(simCles.map(c => c.split("|")[0]).concat(Object.keys(simCoursImposesParCode)))).sort();
     document.getElementById("simLegende").innerHTML = codesTries.map(code =>
         `<span><span class="sim-dot" style="background:${simCouleurs[code]}"></span>${code}</span>`
-    ).join("") + `<span>▨ = créneau une semaine sur deux</span><span>bordure continue = créneau fixe</span><span>bordure pointillée = créneau modifiable</span>`;
+    ).join("") + `<span>moitié gauche = semaine A</span><span>moitié droite = semaine B</span><span>bordure continue = créneau fixe</span><span><b>bordure pointillée = créneau modifiable, à glisser-déposer</b></span>`;
 }
 
 function simMettreAJourCompteur() {
@@ -417,6 +655,10 @@ function mettreAJourSimulateur(codes, satisfiable) {
     simCodesActuels = cle;
 
     conteneur.innerHTML = `
+        <div class="sim-boutons">
+            <button type="button" id="simBoutonListe" class="bouton-secondaire" aria-controls="simControles">Liste des créneaux</button>
+            <button type="button" id="simBoutonAleatoire">Combinaison aléatoire valide</button>
+        </div>
         <div class="sim-layout">
             <div class="sim-controles" id="simControles"></div>
             <div class="sim-grille-conteneur">
@@ -429,6 +671,8 @@ function mettreAJourSimulateur(codes, satisfiable) {
 
     simConstruireEtat(codes);
     simConstruireControles(document.getElementById("simControles"));
+    simAfficherListe(simListeOuverte);
+    document.getElementById("simBoutonListe").addEventListener("click", () => simAfficherListe(!simListeOuverte));
     simConstruireSquelette(document.getElementById("simCal"));
     simMettreAJourCompteur();
     simRendre();
