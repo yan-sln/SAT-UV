@@ -22,7 +22,8 @@
  */
 
 const SIM_DAYS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"];
-const SIM_DAY_START = 8 * 60, SIM_DAY_END = 18 * 60 + 30;
+const SIM_NB_JOURS_DEFAUT = 5; // lundi à vendredi ; le samedi ne s'affiche que si nécessaire
+const SIM_DAY_START = 8 * 60, SIM_DAY_END = 18 * 60 + 30; // fin par défaut, repoussée si nécessaire
 const SIM_PX_PER_MIN = 0.72;
 const SIM_SEUIL_ENUMERATION = 20000; // au-delà, on ne compte plus exactement (trop cher)
 
@@ -244,12 +245,26 @@ function simAfficherListe(ouverte) {
     document.getElementById("simBoutonListe").setAttribute("aria-expanded", String(ouverte));
 }
 
+// Jours et heure de fin à afficher : du lundi au vendredi jusqu'à 18h30, étendus
+// si un créneau imposé ou encore possible tombe le samedi ou finit plus tard. On
+// compte aussi les créneaux possibles non choisis : ainsi on peut y glisser un
+// créneau, et la grille ne change pas de taille d'un choix à l'autre.
+function simPlageAffichee() {
+    const groupes = simCles.flatMap(cle => simGroupeFixe[cle] ? [simGroupeFixe[cle]] : simOptionsValides[cle]);
+    const creneaux = simCoursImposes.concat(groupes.flatMap(g => g.creneaux));
+    const nbJours = Math.max(SIM_NB_JOURS_DEFAUT, ...creneaux.map(c => SIM_DAYS.indexOf(c.jour) + 1));
+    const fin = Math.max(SIM_DAY_END, ...creneaux.map(c => Math.ceil(c.fin / 30) * 30)); // demi-heure supérieure
+    return { jours: SIM_DAYS.slice(0, nbJours), fin };
+}
+
 function simConstruireSquelette(conteneur) {
+    const { jours, fin } = simPlageAffichee();
+    const hauteur = (fin - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
     conteneur.innerHTML = "";
-    conteneur.style.gridTemplateColumns = `52px repeat(${SIM_DAYS.length}, 1fr)`;
-    conteneur.style.gridTemplateRows = `28px ${(SIM_DAY_END - SIM_DAY_START) * SIM_PX_PER_MIN}px`;
+    conteneur.style.setProperty("--sim-nb-jours", jours.length);
+    conteneur.style.gridTemplateRows = `28px ${hauteur}`;
     conteneur.appendChild(document.createElement("div")); // coin vide
-    for (const jour of SIM_DAYS) {
+    for (const jour of jours) {
         const entete = document.createElement("div");
         entete.className = "sim-cal-entete";
         entete.textContent = jour;
@@ -257,8 +272,8 @@ function simConstruireSquelette(conteneur) {
     }
     const colHeures = document.createElement("div");
     colHeures.className = "sim-col-heures";
-    colHeures.style.height = (SIM_DAY_END - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
-    for (let h = 8; h <= 18; h++) {
+    colHeures.style.height = hauteur;
+    for (let h = 8; h * 60 <= fin; h++) {
         const lbl = document.createElement("div");
         lbl.className = "sim-heure-label";
         lbl.style.top = (h * 60 - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
@@ -266,11 +281,11 @@ function simConstruireSquelette(conteneur) {
         colHeures.appendChild(lbl);
     }
     conteneur.appendChild(colHeures);
-    for (let j = 0; j < SIM_DAYS.length; j++) {
+    for (let j = 0; j < jours.length; j++) {
         const col = document.createElement("div");
         col.className = "sim-col-jour";
-        col.style.height = (SIM_DAY_END - SIM_DAY_START) * SIM_PX_PER_MIN + "px";
-        for (let h = 8; h <= 18; h++) {
+        col.style.height = hauteur;
+        for (let h = 8; h * 60 <= fin; h++) {
             const ligne = document.createElement("div");
             ligne.className = "sim-ligne-heure";
             ligne.style.top = (h * 60 - SIM_DAY_START) * SIM_PX_PER_MIN + "px";

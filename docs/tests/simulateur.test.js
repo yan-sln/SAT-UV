@@ -146,3 +146,26 @@ test("semaines A et B : deux choix distincts dans le simulateur, déplaçables l
     const etats = ctx.simDestinations("PS04|TP", 0, choisis).map(d => `${d.actuel}/${d.conflit}`);
     assert.equal(etats.join(), "true/false,false/true");
 });
+
+test("simPlageAffichee : lundi-vendredi jusqu'à 18h30, étendue seulement si un créneau possible le demande", () => {
+    const ctx = chargerModulesAvecSimulateur();
+    const plage = (cours, ...options) => {
+        const groupes = options.map(([jour, debut, fin], i) => {
+            const g = new ctx.Groupe("A", "TD", String(i + 1));
+            g.creneaux.push(new ctx.Creneau(jour, debut * 60, fin * 60, ""));
+            return g;
+        });
+        const imposes = cours.map(([jour, debut, fin]) => new ctx.Creneau(jour, debut * 60, fin * 60, ""));
+        ctx.enseignements = { A: new ctx.Enseignement("A", imposes, groupes.length ? { TD: groupes } : {}, "CS", 5) };
+        ctx.simConstruireEtat(["A"]);
+        const { jours, fin } = ctx.simPlageAffichee();
+        return `${jours.length} jours, ${fin / 60}h`;
+    };
+    assert.equal(plage([["Lundi", 16.5, 18.5]]), "5 jours, 18.5h");
+    assert.equal(plage([["Samedi", 8.5, 12.5]]), "6 jours, 18.5h");
+    assert.equal(plage([["Lundi", 18.75, 20.75]]), "5 jours, 21h");
+    // option du soir pas encore choisie, mais possible : la grille l'affiche
+    assert.equal(plage([], ["Mardi", 8, 10], ["Jeudi", 16.5, 19.5]), "5 jours, 19.5h");
+    // option du soir écartée d'office par un Cours imposé : pas d'extension
+    assert.equal(plage([["Jeudi", 16.5, 18.5]], ["Mardi", 8, 10], ["Mercredi", 8, 10], ["Jeudi", 16.5, 19.5]), "5 jours, 18.5h");
+});

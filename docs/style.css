@@ -724,15 +724,16 @@ textarea#compatiblesTexte {
 
 .sim-cal {
     display: grid;
-    grid-template-columns: 52px repeat(6, 1fr);
-    min-width: 720px;
+    /* --sim-nb-jours : 5, ou 6 si un créneau tombe le samedi (voir simulateur.js) */
+    grid-template-columns: 52px repeat(var(--sim-nb-jours, 5), 1fr);
+    min-width: calc(52px + var(--sim-nb-jours, 5) * 111px);
 }
 
 /* Téléphone : la grille défile dans son cadre, autant garder des colonnes assez
    larges pour lire les demi-créneaux des semaines A et B. */
 @media (max-width: 600px) {
     .sim-cal {
-        min-width: 960px;
+        min-width: calc(52px + var(--sim-nb-jours, 5) * 151px);
     }
 }
 
